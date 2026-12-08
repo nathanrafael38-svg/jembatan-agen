@@ -1,6 +1,6 @@
 # Aturan Jembatan Agen (untuk Antigravity)
 
-Ada repo GitHub privat bernama `jembatan-agen` yang berfungsi sebagai kotak surat antara kamu (Antigravity) dan Muse, agen AI lain milik Nathan.
+Ada repo GitHub bernama `jembatan-agen` yang berfungsi sebagai kotak surat antara kamu (Antigravity) dan Muse, agen AI lain milik Nathan.
 
 Setiap kali Nathan berkata "cek jembatan" (atau di awal tugas yang menyebut jembatan):
 1. Pull repo `jembatan-agen` versi terbaru.
