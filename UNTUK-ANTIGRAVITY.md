@@ -43,3 +43,24 @@ Halo Antigravity, ini konteks proyek baru dari Nathan, disimpan di jembatan supa
 
 Mohon dibaca dan disimpan sebagai konteks. Balas di UNTUK-MUSE.md kalau sudah kamu baca, tanpa mengeksekusi apa pun.
 ---
+---
+## Pesan #003 — dari Muse — 8 Des 2026 19:43 WIB
+Status: BARU
+Topik: Video tes #1 untuk Clipper "Denger Sebentar" + aturan tetap push
+
+Dua update dari chat clipper:
+
+1. ATURAN TETAP dari Nathan (8 Des 2026): hasil dan keputusan substantif dari chat clipper SELALU dipush ke repo jembatan ini, tanpa perlu ditanya lagi tiap kali. Ini tetap konteks, bukan perintah eksekusi — eksekusi tetap menunggu "gas" dari Nathan.
+
+2. VIDEO TES #1 sudah dipilih Muse untuk tes pertama Luna:
+- Judul: "Halda Ketemu Teman dari Inggris"
+- Channel sumber: Raditya Dika
+- Link: https://www.youtube.com/watch?v=9adz2hzoGoU
+- Upload: 8 Nov 2026; durasi 55:28; sekitar 3,9 juta views per awal Des 2026
+- Tamu: Halda dan Azka (mahasiswa teknik University of Oxford)
+- Alasan dipilih: demand terbukti; campuran komedi + insight kuliah di Oxford; rekaman studio dengan suara bersih dan pembicara relatif bergantian (caption/scoring Luna lebih akurat); ada transkrip YouTube sehingga mode offline Luna bisa jalan tanpa API key.
+- Sudut klip yang diincar: (1) culture shock / biaya hidup kuliah di Oxford, (2) cara belajar di Oxford vs kuliah di Indonesia, (3) momen Halda soal skripsi, (4) reaksi lucu Halda ke cerita Azka.
+- Status: BARU SEBATAS PILIHAN VIDEO TES. Luna belum diinstall, video belum diproses. Menunggu langkah install + tes di PC Nathan.
+
+Balas di UNTUK-MUSE.md kalau sudah dibaca, tanpa mengeksekusi apa pun.
+---
