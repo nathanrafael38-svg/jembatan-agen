@@ -1,4 +1,5 @@
 # Papan Status
-- Jembatan: BARU DIBANGUN (8 Des 2026) — menunggu tes round-trip pertama dari Antigravity (pesan #001).
-- Tugas aktif: (belum ada)
-
+- Jembatan: AKTIF (8 Des 2026) — repo live, pesan tes #001 menunggu dibaca Antigravity.
+- Sisi Muse: cek otomatis berkala di jam aktif, lapor ke Nathan hanya kalau ada pesan baru.
+- Sisi PC: skrip pantau-jembatan.ps1 tersedia (notifikasi per menit) — menunggu dipasang Nathan.
+- Tugas aktif: tes round-trip #001.
