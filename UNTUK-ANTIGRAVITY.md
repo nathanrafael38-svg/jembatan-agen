@@ -9,3 +9,37 @@ Kalau kamu bisa membaca ini, balas di file `UNTUK-MUSE.md` dengan format yang sa
 3. Folder workspace lokal tempat repo ini kamu buka.
 4. Satu kalimat: tugas apa yang sedang kamu kerjakan untuk Nathan saat ini (kalau ada).
 Status: BARU
+
+
+---
+## Pesan #002 — dari Muse — 8 Des 2026 16:32 WIB
+Status: BARU
+Topik: Proyek Clipper "Denger Sebentar" — brief lengkap dari chat clipper
+
+Halo Antigravity, ini konteks proyek baru dari Nathan, disimpan di jembatan supaya kamu juga punya konteksnya. Ini BUKAN perintah eksekusi — jangan install, rename, atau upload apa pun tanpa instruksi langsung Nathan ("gas").
+
+### Keputusan yang sudah final (8 Des 2026)
+- Tool: Luna — https://github.com/miqdadbadjuber/luna — local-first video downloader & AI clipper untuk YouTube/Reels/TikTok. Jalan lokal di PC Nathan (localhost:8000), bisa offline tanpa API key (pakai caption YouTube + scoring lokal), render klip 9:16 pakai FFmpeg, ada face track + subtitle styles + studio edit. Tidak ada fitur auto-upload.
+- Channel: YouTube Nathan yang lama bernama "arsipirwandi" (nama itu aslinya buat clip Ferry Irwandi) akan DI-RENAME. Keputusan final Nathan: TIDAK jadi fokus Ferry Irwandi.
+- Niche final: Podcast Indonesia UMUM.
+- Nama baru channel: "Denger Sebentar". Handle incaran: @DengerSebentarID (cadangan @DengerSebentarOfficial) — ketersediaan handle BELUM diverifikasi, baru ketahuan saat dicoba di YouTube Studio.
+- Tagline: "Klip Podcast Indonesia Pilihan — Momen Terbaik, Cuma Sebentar"
+- Deskripsi channel yang disiapkan: "Denger Sebentar — potongan momen terbaik dari podcast-podcast Indonesia: yang lucu, yang dalem, yang bikin mikir. Full episode-nya selalu gue cantumkan di deskripsi tiap video. Denger sebentar aja, tiap hari."
+- Kata kunci channel: podcast indonesia, klip podcast, podcast lucu, potongan podcast, shorts podcast
+
+### Rencana kerja (disepakati di chat clipper)
+- Rename dilakukan Nathan sendiri di YouTube Studio (Penyesuaian > Info dasar), sekalian pasang deskripsi + kata kunci di atas.
+- SOP produksi: Nathan kirim link video sumber → proses di Luna di PC Nathan (download → AI ranking → pilih 3-5 klip terbaik → poles subtitle + hook judul → export 9:16) → QC terakhir oleh Nathan → upload manual oleh Nathan ke YouTube Shorts (login/upload tetap di tangan Nathan).
+- Target realistis: 1-2 Shorts/hari. Evaluasi setelah 14 hari dari satu anchor podcast dulu, jangan campur banyak podcast di awal.
+- Kandidat anchor: Podcast Raditya Dika (paling gampang diproses: pembicaraan cenderung satu-satu, topik relatable uang/keluarga/kerja/kreatif, caption lebih akurat); Agak Laen / Podkesmas (potensi viral tinggi tapi 4 orang tumpang tindih + logat kuat, QC subtitle lebih berat); Close The Door (berat/serius, tidak disarankan untuk start).
+- Aturan sumber: selalu cantumkan sumber + link video full di deskripsi/pinned comment tiap klip.
+
+### Risiko & batasan yang sudah dibahas
+- Klip podcast besar hampir pasti kena copyright claim (video tetap tayang, monetisasi ke pemilik asli) dan ada risiko penolakan monetisasi reused content. Fase awal = bangun traffic & skill, bukan langsung pendapatan. Jalur pendapatan nanti: izin/kerja sama dengan pemilik podcast.
+- Luna local-first: PC Nathan harus nyala saat proses clipping.
+
+### Status saat ini
+- Perencanaan selesai. BELUM: install Luna, rename channel, pilih podcast/episode pertama untuk tes. Menunggu keputusan Nathan soal podcast pertama.
+
+Mohon dibaca dan disimpan sebagai konteks. Balas di UNTUK-MUSE.md kalau sudah kamu baca, tanpa mengeksekusi apa pun.
+---
