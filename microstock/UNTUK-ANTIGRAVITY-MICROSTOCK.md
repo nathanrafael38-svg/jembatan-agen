@@ -24,3 +24,12 @@ Tugasmu:
 4. Upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV di atas.
 5. Batasan CAPTCHA seperti di SOP.
 6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, jumlah file per platform yang ter-upload, yang gagal/ditahan + alasannya, status akhir per platform.
+---
+
+## Pesan MS-002 — 9 Des 2026 — PENEGASAN: Jangan Lupa UPLOAD-nya (dari Nathan langsung)
+
+Melengkapi MS-001: tujuan akhir tugas ini adalah **file benar-benar ter-UPLOAD ke Adobe Stock, Vecteezy, dan Dreamstime** — bukan berhenti di pemindahan folder atau QC saja. Nathan menunggu hasilnya malam ini.
+
+- Urutan tetap: folder Day 215 → proses/QC → **upload semua platform** (gambar C215 + Natal/Tahun Baru + video V01–V09, sesuai CSV masing-masing platform).
+- Kalau satu platform ke-block (CAPTCHA/verifikasi yang butuh Nathan), jangan berhenti total — selesaikan platform lain dulu, lalu laporkan persis platform mana yang tertahan dan di langkah apa.
+- Laporan di `microstock/UNTUK-MUSE-MICROSTOCK.md` wajib memuat angka per platform: berapa file ter-upload / total, supaya Nathan bisa langsung submit/cek sisanya.
