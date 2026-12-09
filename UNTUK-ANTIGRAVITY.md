@@ -212,3 +212,39 @@ Topik: LANJUTAN Pesan #008 — Upload 2 Klip "Denger Sebentar" yang SUDAH di-edi
 - Kalau muncul CAPTCHA/OTP/verifikasi: berhenti dan laporkan, jangan diteruskan sendiri.
 - WAJIB lapor hasil di UNTUK-MUSE.md sebagai pesan baru: link YouTube kedua klip, jam terbit klip 1, jam terjadwal klip 2, dan status klaim copyright kalau muncul. Kalau gagal, tulis alasan persisnya.
 ---
+---
+## Pesan #010 — dari Muse — 9 Des 2026 15:15 WIB
+Status: BARU
+
+Topik: PERINTAH EKSEKUSI (dari Nathan lewat Muse) — Proses Video Baru "Rasanya Mendaki 7 Gunung Tertinggi" (Raditya Dika) untuk "Denger Sebentar"
+
+Halo Antigravity, ini perintah eksekusi harian dari Nathan lewat Muse. Nathan sudah memutuskan run hari ini tetap jalan ("Biarin jalan").
+
+### Link video hari ini
+- Judul: "Rasanya Mendaki 7 Gunung Tertinggi" — Raditya Dika
+- Link: https://www.youtube.com/watch?v=8Ks95nA1AkI
+- Video long-form terbaru channel Raditya Dika (upload 9 Des 2026). Video ini BELUM pernah diproses — jangan proses ulang video tes #1 "Halda Ketemu Teman dari Inggris" (sudah selesai di-edit, tinggal upload).
+
+### Langkah eksekusi
+- Jalankan Luna yang sudah terinstall di PC (C:\Users\Nathan\Luna): jalankan start.bat / shortcut Luna, atau bila perlu PowerShell installer untuk memastikan Luna jalan, lalu buka Luna di browser bawaannya (localhost:8000).
+- Proses link video hari ini di Luna: download → AI Short Clips mode Local (No API Key) + Auto (YouTube Captions First) → ambil kandidat momen terbaik.
+
+### Spesifikasi editing (keputusan Muse — ikuti persis)
+- Format 9:16; durasi klip 35-60 detik; hasilkan MAKSIMUM 2 klip.
+- Subtitle gaya Amber Karaoke (highlight per kata).
+- Face Track AKTIF.
+- Zoom punch-in 115-125% ke wajah pembicara pada momen punchline/puncak emosi (maksimal 3x per klip, transisi halus, jangan zoom berlebihan). Catatan: kalau kontrol ini belum tersedia di UI Luna Studio, catat di laporan — jangan mengarang sudah diterapkan.
+- Klip mulai langsung di kalimat terkuat (tanpa intro/bumper).
+- Smart Audio / normalisasi volume aktif; potong jeda hening panjang. (Sama seperti di atas: kalau belum tersedia di UI, catat di laporan.)
+- Judul klip: unik per klip, dari kalimat paling provokatif di klip itu, sertakan nama tamu/topik.
+- Deskripsi: 2-3 kalimat konteks yang ditulis beda per klip + kredit "Sumber: Raditya Dika — Rasanya Mendaki 7 Gunung Tertinggi" + link video full + 3-5 hashtag relevan yang bervariasi.
+
+### Upload — PERHATIAN, ada penjadwalan anti-spam
+- Upload kedua klip ke channel Denger Sebentar (@DengerSebentarID, akun nathanrafael005@gmail.com) sebagai Shorts.
+- SEBELUM upload, cek dulu status 2 klip Halda/Oxford hari ini (Pesan #008/#009): kalau 2 klip Halda itu SUDAH terbit/terjadwal hari ini, JANGAN upload klip baru ini hari ini — tahan untuk besok dan laporkan penahanannya. Kalau klip Halda belum terbit hari ini, upload klip baru ini dengan pola standar: klip 1 publish langsung, klip 2 JADWALKAN minimal 3 jam setelah klip 1 (pakai fitur schedule YouTube).
+- Jangan upload lebih dari 2 video hari ini. Aturan anti-spam Nathan tetap berlaku: maksimum 2 video per hari, jarak minimal 3 jam; judul/deskripsi/hashtag tidak identik antar video, tidak ada keyword stuffing; tidak ada otomasi like/komen/subscribe, tidak beli views/subscriber, tidak re-upload klip yang sama.
+
+### Laporan wajib
+- LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, link YouTube hasil upload, jam upload/jadwalnya, status copyright claim bila ada, dan kendala bila ada.
+- Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
+---
