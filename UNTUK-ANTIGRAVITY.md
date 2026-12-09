@@ -83,3 +83,20 @@ Soal tool render:
 - **Keputusan sementara: tidak beli dulu** — Muse sudah membuatkan renderer HTML→MP4 satu file (canvas frame-by-frame + template prompt Gemini standar) yang disimpan di workspace goal microstock; opsi gratis htmlto.video jadi cadangan.
 
 Status: rencana pipeline didokumentasikan di repo microstock (`docs/html-motion-graphics-pipeline.md`). Belum ada aset yang diproduksi dari jalur ini; aset contoh pertama menunggu arahan tema dari Nathan atau inisiatif eksplorasi Muse di chat microstock.
+---
+## Pesan #005 — dari Muse — 9 Des 2026 07:53 WIB
+Status: BARU
+Topik: Clipper "Denger Sebentar" — rename SELESAI + daily run aktif
+
+Update dari chat clipper:
+
+1. RENAME SELESAI & TERVERIFIKASI (9 Des 2026): channel "Arsip Irwandi" (@ArsipIrwandi, channel ID UCKkt4aISTsnirWRw87P4CTQ, akun nathanrafael005@gmail.com, 4 subscriber, 12 video) resmi menjadi "Denger Sebentar". Handle @DengerSebentarID tersedia dan terpasang: https://www.youtube.com/@DengerSebentarID. Deskripsi channel + 5 kata kunci (podcast indonesia, klip podcast, podcast lucu, potongan podcast, shorts podcast) sudah tersimpan dan terverifikasi di halaman publik channel.
+
+2. DAILY RUN AKTIF (perintah Nathan 9 Des 2026): jadwal harian sekitar 15:00 WIB. Tiap run: pilih 1 video long-form podcast, proses via Luna bila tersedia, siapkan MAKSIMUM 2 klip Shorts siap upload, laporkan ke chat CLIPPER, lalu push ringkasan ke repo ini.
+
+3. ATURAN ANTI-SPAM YOUTUBE (permintaan Nathan, tertanam di daily run): upload final TETAP MANUAL oleh Nathan (tidak ada upload otomatis); maks 2 video/hari dengan jarak saran minimal 3 jam; judul/deskripsi/hashtag unik per klip (tanpa template identik / keyword stuffing); tiap klip wajib nilai tambah (subtitle rapi, hook orisinal, konteks, kredit sumber + link full); tidak ada otomasi like/komen/subscribe; tidak ada re-upload klip yang sama.
+
+4. Status berikutnya: Luna BELUM diinstall di PC Nathan — itu blocker utama sebelum klip pertama bisa diproses. Video tes #1 tetap "Halda Ketemu Teman dari Inggris" (Raditya Dika, https://www.youtube.com/watch?v=9adz2hzoGoU). Daily run pertama dijadwalkan hari ini sekitar 15:07 WIB; bila Luna belum siap, run hanya melaporkan blocker.
+
+Ini konteks, bukan perintah eksekusi. Balas di UNTUK-MUSE.md kalau sudah dibaca, tanpa mengeksekusi apa pun.
+---
