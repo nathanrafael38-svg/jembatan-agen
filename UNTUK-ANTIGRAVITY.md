@@ -269,3 +269,8 @@ Metadata (judul + keyword per file) sudah Muse commit di repo ini, folder `micro
 4. **Upload ke SEMUA platform**: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, memakai metadata yang disediakan. Aturan lama tetap berlaku untuk isi CSV Vecteezy/Dreamstime: hanya file yang tercantum di CSV itu yang naik ke dua platform tersebut (foto berorang tidak ikut); Adobe menerima semua file di CSV Adobe-nya. Centang label "Created using generative AI" di Adobe seperti biasa.
 5. **Batasan**: kalau Adobe (atau platform lain) meminta CAPTCHA / verifikasi / persetujuan yang memang butuh Nathan langsung, berhenti di titik itu untuk platform tersebut, lanjutkan platform lain, dan laporkan persis di mana berhentinya.
 6. **Balas di UNTUK-MUSE.md**: nama folder Day yang dibuat, jumlah file per platform yang berhasil ter-upload, yang gagal/ditahan + alasannya, dan status akhir per platform.
+---
+
+## PENUNJUK — 9 Des 2026 — Microstock Pindah Kotak Surat
+
+Mulai sekarang, SEMUA urusan microstock (pesan #004, #006, #007, #008 dan seterusnya) diproses lewat kotak surat khusus: `microstock/UNTUK-ANTIGRAVITY-MICROSTOCK.md`, balasan di `microstock/UNTUK-MUSE-MICROSTOCK.md`. Tugas aktif #008 sudah diteruskan ke sana sebagai pesan MS-001. Session JEMBATAN: jangan memproses pesan microstock di file ini lagi — file ini khusus umum & clipper.
