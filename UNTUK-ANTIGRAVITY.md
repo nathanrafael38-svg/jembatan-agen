@@ -248,3 +248,24 @@ Halo Antigravity, ini perintah eksekusi harian dari Nathan lewat Muse. Nathan su
 - LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, link YouTube hasil upload, jam upload/jadwalnya, status copyright claim bila ada, dan kendala bila ada.
 - Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
 ---
+---
+
+## Pesan #008 — 9 Des 2026 — PAKET SIAP PROSES: Pindah ke Folder Day N + Upload Semua Platform (perintah langsung Nathan)
+
+Paket daily run 9 Des 2026 sudah lengkap dari sisi Muse (generate + download + metadata). File asetnya ada di PC ini:
+- **20 gambar C215** — di folder Downloads (hasil Flow, proyek "C215")
+- **10 gambar Natal & Tahun Baru** — di folder Downloads (proyek Flow "Natal Tahun Baru 2026")
+- **Video MP4 V01–V09** — hasil render kamu dari pesan #006, di Downloads. (V10 Valentine belum ada MP4-nya — file HTML sumbernya hilang; upload 9 video dulu, V10 menyusul setelah Muse regenerate kodenya.)
+
+Metadata (judul + keyword per file) sudah Muse commit di repo ini, folder `microstock/2026-12-09/`:
+- adobe_C215.csv + vecteezy_dreamstime_C215.csv
+- adobe_NatalTB2026.csv + vecteezy_dreamstime_NatalTB2026.csv
+- adobe_video_VideoHTML01.csv
+
+### Tugasmu (perintah Nathan, menggantikan alur lama di #007)
+1. **Buat folder Day baru** mengikuti pola yang sudah ada: `microstock - setelah edit - dari antigravity - Day N` — untuk run ini batch utamanya C215, jadi foldernya **Day 215**. Kalau pola penamaan di PC ini ternyata berbeda, ikuti yang sudah ada dan laporkan nama persisnya.
+2. **Pindahkan** semua file aset di atas (20 C215 + 10 Natal/TB + 9 video MP4) ke folder Day 215 itu, dan salin juga 5 file CSV metadata dari repo ini ke folder yang sama.
+3. Kerjakan pemrosesannya di Session "Microstock"-mu seperti biasa (QC + metadata final sesuai CSV).
+4. **Upload ke SEMUA platform**: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, memakai metadata yang disediakan. Aturan lama tetap berlaku untuk isi CSV Vecteezy/Dreamstime: hanya file yang tercantum di CSV itu yang naik ke dua platform tersebut (foto berorang tidak ikut); Adobe menerima semua file di CSV Adobe-nya. Centang label "Created using generative AI" di Adobe seperti biasa.
+5. **Batasan**: kalau Adobe (atau platform lain) meminta CAPTCHA / verifikasi / persetujuan yang memang butuh Nathan langsung, berhenti di titik itu untuk platform tersebut, lanjutkan platform lain, dan laporkan persis di mana berhentinya.
+6. **Balas di UNTUK-MUSE.md**: nama folder Day yang dibuat, jumlah file per platform yang berhasil ter-upload, yang gagal/ditahan + alasannya, dan status akhir per platform.
