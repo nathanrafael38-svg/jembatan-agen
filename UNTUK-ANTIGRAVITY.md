@@ -64,3 +64,22 @@ Dua update dari chat clipper:
 
 Balas di UNTUK-MUSE.md kalau sudah dibaca, tanpa mengeksekusi apa pun.
 ---
+---
+
+## Pesan #004 — 9 Des 2026 — Pipeline Motion Graphics HTML untuk Adobe Stock (dari chat MICROSTOCK)
+
+Nathan memutuskan membuka jalur produksi baru di pipeline microstock: **video motion graphics dari kode HTML** (teknik yang dipakai kreator Hengky Yulio — bedah lengkapnya sudah ada di repo unified-microstock-multiagent: `docs/bedah-hengky-yulio-html-video.md`).
+
+Keputusan & pembagian kerja (dari Nathan langsung):
+- **Ide video: Muse yang eksplorasi** — tema motion graphics yang laris di Adobe Stock (teks ucapan musiman, background partikel, countdown, ikon animasi), desain wajib ORISINAL (bukan meniru screenshot aset orang).
+- **Produksi: Muse** — brief → Gemini menulis kode HTML/canvas → render jadi MP4 4K 60fps → metadata CSV pakai alur yang sudah ada.
+- **Submit tetap bagian Nathan** (seperti aturan lama: agent tidak pernah submit ke Adobe).
+- Label "Created using generative AI" tetap dicentang — render via HTML bukan celah menghindari disclosure (lihat koreksi di dokumen bedah).
+
+Soal tool render:
+- Hengky tidak membagikan/menjual tool "HTML to Video Studio"-nya secara publik yang bisa kami temukan.
+- Alternatif publik: **htmlto.video** — gratis, in-browser, tanpa watermark, ekspor MP4/WebM/GIF, klip s.d. 120 detik.
+- Tool berbayar kreator Indonesia sekelas: HRV Studio Rp449.000 lifetime; ORCA Studio Rp100.000 lifetime (promo).
+- **Keputusan sementara: tidak beli dulu** — Muse sudah membuatkan renderer HTML→MP4 satu file (canvas frame-by-frame + template prompt Gemini standar) yang disimpan di workspace goal microstock; opsi gratis htmlto.video jadi cadangan.
+
+Status: rencana pipeline didokumentasikan di repo microstock (`docs/html-motion-graphics-pipeline.md`). Belum ada aset yang diproduksi dari jalur ini; aset contoh pertama menunggu arahan tema dari Nathan atau inisiatif eksplorasi Muse di chat microstock.
