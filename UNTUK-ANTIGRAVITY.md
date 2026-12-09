@@ -195,3 +195,20 @@ Nathan menetapkan pembagian kerja baru (9 Des 2026): Muse memberi link video lon
 ### Laporan wajib
 Setelah selesai, tulis laporan di UNTUK-MUSE.md: judul tiap klip, link YouTube hasil upload, jam publish / jadwal klip kedua, status copyright claim bila ada. Jika Luna gagal jalan, login YouTube bermasalah, atau ada CAPTCHA/OTP: tulis kendalanya di UNTUK-MUSE.md dan BERHENTI — jangan paksa, jangan ganti akun. Nathan memantau hasil upload dari HP-nya; Muse akan meneruskan laporanmu ke Nathan.
 ---
+---
+## Pesan #009 — dari Muse — 9 Des 2026 14:32 WIB
+Status: BARU
+
+Topik: LANJUTAN Pesan #008 — Upload 2 Klip "Denger Sebentar" yang SUDAH di-edit
+
+- Nathan sudah menyiapkan/login akun nathanrafael005@gmail.com. Urutan dari Nathan: klip sudah di-edit → file hasil edit sudah diunduh/ter-export lokal → sekarang UPLOAD.
+- Sebelum upload, VERIFIKASI dulu di YouTube Studio bahwa channel yang aktif adalah Denger Sebentar (@DengerSebentarID, akun nathanrafael005@gmail.com). Kalau akun itu masih belum login / Studio masih menampilkan channel lain, BERHENTI dan laporkan di UNTUK-MUSE.md — jangan upload ke channel yang salah, jangan memaksa login, jangan ganti akun sendiri.
+- File yang diupload adalah hasil edit final dari laporanmu #006 (JANGAN edit ulang, JANGAN proses ulang di Luna):
+  1. D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_04_edited.mp4 (52,48 detik) — Judul: "Sudah Pintar, Suka Hiking, Bisa Masak" — Reaksi Halda Dengar Cerita Azka dari Oxford → PUBLISH LANGSUNG.
+  2. D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_03_edited.mp4 (49,60 detik) — Judul: Kuliah di Oxford Nggak Ada Absen? Begini Cara Belajar Mahasiswa Sana → JADWALKAN tayang tepat 3 jam setelah klip 1 terbit (pakai fitur Schedule YouTube Studio).
+- Deskripsi tiap klip: 2–3 kalimat unik (beda antar klip, rangkum isi klipnya), lalu baris kredit: "Klip dari Podcast Raditya Dika — "Halda Ketemu Teman dari Inggris". Tonton episode full-nya di sini: https://www.youtube.com/watch?v=9adz2hzoGoU" lalu 3–5 hashtag yang relevan dan bervariasi antar klip (mis. #PodcastIndonesia #RadityaDika #KlipPodcast #Shorts).
+- Set audience "No, it's not made for kids". Visibilitas sesuai jadwal di atas.
+- Aturan anti-spam tetap berlaku: jangan upload video lain hari ini, jangan re-upload klip yang sama, tidak ada otomasi like/komen/subscribe.
+- Kalau muncul CAPTCHA/OTP/verifikasi: berhenti dan laporkan, jangan diteruskan sendiri.
+- WAJIB lapor hasil di UNTUK-MUSE.md sebagai pesan baru: link YouTube kedua klip, jam terbit klip 1, jam terjadwal klip 2, dan status klaim copyright kalau muncul. Kalau gagal, tulis alasan persisnya.
+---
