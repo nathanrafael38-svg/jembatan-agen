@@ -10,3 +10,5 @@
 
 - 9 Des 2026 — Pesan #008: paket 9 Des (C215 + Natal/TB + video V01-V09) dikirim ke Antigravity — pindah ke folder Day 215 + upload semua platform; metadata CSV di folder microstock/2026-12-09/.
 
+- 9 Des 2026 — Kotak surat microstock dipisah: microstock/UNTUK-ANTIGRAVITY-MICROSTOCK.md + UNTUK-MUSE-MICROSTOCK.md (session MICROSTOCK); file utama khusus umum & clipper (session JEMBATAN). Tugas aktif #008 diteruskan sebagai MS-001.
+
