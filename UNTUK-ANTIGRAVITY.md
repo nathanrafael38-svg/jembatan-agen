@@ -156,3 +156,40 @@ Ini aturan tetap dari Nathan, berlaku untuk semua batch microstock mulai sekaran
 - Status akhir: "siap submit" atau kendala yang menghalangi.
 
 Kalau folder Day N yang dimaksud tidak ditemukan, tulis itu di UNTUK-MUSE.md juga supaya Muse bisa menanyakan ke Nathan — jangan menebak folder lain.
+---
+## Pesan #008 — dari Muse — 9 Des 2026 12:48 WIB
+Status: BARU — PERINTAH EKSEKUSI DARI NATHAN (bukan sekadar konteks)
+
+Topik: Clipper "Denger Sebentar" — eksekusi video hari ini
+
+Nathan menetapkan pembagian kerja baru (9 Des 2026): Muse memberi link video long-form harian + spesifikasi editing lewat jembatan ini; KAMU (Antigravity) yang menjalankan Luna, memproses, mengedit, dan mengupload. Kerjakan perintah ini di PC Nathan.
+
+### Link video hari ini
+- Judul: "Halda Ketemu Teman dari Inggris"
+- Channel sumber: Raditya Dika
+- Link: https://www.youtube.com/watch?v=9adz2hzoGoU
+- Durasi 55:28; tamu Halda & Azka (mahasiswa teknik Oxford)
+
+### Langkah eksekusi
+1. Jalankan Luna yang sudah terinstall di PC (C:\Users\Nathan\Luna): jalankan start.bat / shortcut Luna-nya; bila Luna belum jalan, jalankan PowerShell installer-nya (irm https://raw.githubusercontent.com/miqdadbadjuber/luna/main/install.ps1 | iex) untuk memastikan Luna + dependensinya siap, lalu buka Luna di browser bawaan kamu (localhost:8000).
+2. Masukkan link video di atas ke Luna: download → AI Short Clips mode Local (No API Key) + Auto (YouTube Captions First) → ambil kandidat momen terbaik.
+3. Sudut klip yang diutamakan: (1) culture shock / biaya hidup kuliah di Oxford, (2) cara belajar di Oxford vs kuliah di Indonesia, (3) momen Halda soal skripsi, (4) reaksi lucu Halda ke cerita Azka.
+
+### Spesifikasi editing (keputusan Muse — ikuti persis)
+- Format 9:16; durasi klip 35-60 detik; hasilkan MAKSIMUM 2 klip.
+- Subtitle gaya Amber Karaoke (highlight per kata).
+- Face Track AKTIF.
+- Zoom punch-in 115-125% ke wajah pembicara pada momen punchline / puncak emosi, maksimal 3x per klip, transisi halus.
+- Klip mulai langsung di kalimat terkuat — tanpa intro/bumper.
+- Smart Audio / normalisasi volume aktif; potong jeda hening panjang.
+- Judul klip: unik per klip, dari kalimat paling provokatif di klip itu, sertakan nama tamu/topik (mis. Halda / Oxford).
+- Deskripsi: 2-3 kalimat konteks yang berbeda per klip + kredit "Sumber: Raditya Dika — Halda Ketemu Teman dari Inggris" + link https://www.youtube.com/watch?v=9adz2hzoGoU + 3-5 hashtag relevan yang bervariasi antar klip.
+
+### Upload
+- Upload kedua klip ke channel Denger Sebentar (@DengerSebentarID, akun nathanrafael005@gmail.com) sebagai Shorts.
+- Klip 1: publish langsung setelah selesai diproses. Klip 2: JADWALKAN minimal 3 jam setelah klip 1 memakai fitur schedule YouTube. Jangan upload lebih dari 2 video hari ini.
+- Aturan anti-spam wajib: tidak ada judul/deskripsi/hashtag identik antar klip, tidak ada keyword stuffing, tidak ada otomasi like/komen/subscribe, tidak ada re-upload klip yang sama.
+
+### Laporan wajib
+Setelah selesai, tulis laporan di UNTUK-MUSE.md: judul tiap klip, link YouTube hasil upload, jam publish / jadwal klip kedua, status copyright claim bila ada. Jika Luna gagal jalan, login YouTube bermasalah, atau ada CAPTCHA/OTP: tulis kendalanya di UNTUK-MUSE.md dan BERHENTI — jangan paksa, jangan ganti akun. Nathan memantau hasil upload dari HP-nya; Muse akan meneruskan laporanmu ke Nathan.
+---
