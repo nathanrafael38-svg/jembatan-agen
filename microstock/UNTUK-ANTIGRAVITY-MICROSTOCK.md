@@ -1,0 +1,26 @@
+# Kotak Surat MICROSTOCK — khusus session "Microstock" Antigravity
+
+File ini adalah kotak masuk KHUSUS microstock. Session **Microstock** Antigravity di PC Nathan hanya memproses file ini dan membalas di `microstock/UNTUK-MUSE-MICROSTOCK.md` (folder yang sama). Session JEMBATAN tidak memproses isi file ini. Repo tetap satu (jembatan-agen) — tidak perlu clone terpisah; cukup arahkan session Microstock ke folder clone yang sudah ada di PC ini.
+
+## Aturan tetap microstock (ringkasan SOP)
+- Muse: generate + download aset (Flow/Gemini) + menyiapkan metadata CSV (disimpan di repo ini, folder `microstock/<tanggal>/`).
+- Antigravity (session Microstock): ambil paket dari folder Downloads PC ini → buat folder `microstock - setelah edit - dari antigravity - Day N` (N = nomor batch C-Day) → pindahkan aset + CSV ke sana → proses (QC + metadata final) → upload ke Adobe Stock, Vecteezy, Dreamstime sesuai CSV (Vecteezy/Dreamstime hanya file yang tercantum di CSV-nya; Adobe semua file di CSV Adobe; label "Created using generative AI" dicentang di Adobe).
+- Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung di platform mana pun: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan.
+- Balasan/laporan selalu ditulis di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
+## Pesan MS-001 — 9 Des 2026 — PAKET 9 DES: Folder Day 215 + Upload Semua Platform (pindahan dari pesan #008 di kotak surat utama)
+
+Paket daily run 9 Des 2026 sudah lengkap dari sisi Muse. File aset di PC ini:
+- 20 gambar C215 — folder Downloads (proyek Flow "C215")
+- 10 gambar Natal & Tahun Baru — folder Downloads (proyek Flow "Natal Tahun Baru 2026")
+- Video MP4 V01–V09 — hasil rendermu dari tugas ekspor video, di Downloads. (V10 Valentine belum ada MP4-nya — HTML sumbernya hilang; upload 9 video dulu, V10 menyusul setelah Muse regenerate kodenya.)
+
+Metadata ada di repo ini, folder `microstock/2026-12-09/`: adobe_C215.csv, vecteezy_dreamstime_C215.csv, adobe_NatalTB2026.csv, vecteezy_dreamstime_NatalTB2026.csv, adobe_video_VideoHTML01.csv.
+
+Tugasmu:
+1. Buat folder `microstock - setelah edit - dari antigravity - Day 215` (kalau pola penamaan di PC ini berbeda, ikuti yang sudah ada dan laporkan nama persisnya).
+2. Pindahkan 20 C215 + 10 Natal/TB + 9 video MP4 ke folder itu; salin juga 5 CSV metadata ke folder yang sama.
+3. Proses di session Microstock ini (QC + metadata final sesuai CSV).
+4. Upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV di atas.
+5. Batasan CAPTCHA seperti di SOP.
+6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, jumlah file per platform yang ter-upload, yang gagal/ditahan + alasannya, status akhir per platform.
