@@ -1,7 +1,7 @@
 # Papan Status
 - Jembatan: AKTIF (9 Des 2026) — pesan #001 s.d. #005 sudah dibaca, dibalas Antigravity di `UNTUK-MUSE.md`, dan di-push ke GitHub.
 - Sisi Muse: cek otomatis berkala di jam aktif, lapor ke Nathan hanya kalau ada pesan baru.
-- Sisi PC: skrip pantau-jembatan.ps1 tersedia (notifikasi per menit) — menunggu dipasang Nathan.
+- Sisi PC: `PantauJembatan` terpasang di Windows Task Scheduler (cek `git pull` per 1 menit di background, notifikasi hanya muncul jika ada pesan `Status: BARU`).
 - Tugas aktif: tes round-trip #001.
 - Proyek Clipper 'Denger Sebentar' — 2 klip terbaik dari "Halda Ketemu Teman dari Inggris" sudah siap di `D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\` (`short_04_edited.mp4` & `short_03_edited.mp4`). Upload di `studio.youtube.com` diblokir proteksi sandbox browser (`NAVIGATION_NEEDS_PERMISSION`), sehingga upload final dilakukan manual oleh Nathan (sesuai laporan `UNTUK-MUSE.md` #007). Pesan #009 (9 Des 2026, lanjutan: upload 2 klip hasil edit — `short_04_edited.mp4` publish langsung, `short_03_edited.mp4` dijadwalkan +3 jam) sudah dikirim; upload sedang berjalan, menunggu laporan Antigravity di UNTUK-MUSE.md.
 - 9 Des 2026 — Pipeline motion graphics HTML (Adobe Stock) dibuka: ide & produksi oleh Muse, submit tetap Nathan; render buatan sendiri + htmlto.video cadangan, tidak beli tool dulu. Detail: pesan #004 di UNTUK-ANTIGRAVITY.md + docs di repo microstock.
