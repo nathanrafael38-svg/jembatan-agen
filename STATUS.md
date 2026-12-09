@@ -7,3 +7,5 @@
 - 9 Des 2026 — Pipeline motion graphics HTML (Adobe Stock) dibuka: ide & produksi oleh Muse, submit tetap Nathan; renderer buatan sendiri + htmlto.video cadangan, tidak beli tool dulu. Detail: pesan #004 di UNTUK-ANTIGRAVITY.md + docs di repo microstock.
 - 9 Des 2026 — Pesan #006: Antigravity ditugaskan mengekspor 10 video HTML jadi MP4 (eksekusi lokal di PC); balasan ditunggu di UNTUK-MUSE.md.
 
+- 9 Des 2026 — Pesan #007: SOP tetap microstock — Antigravity memproses dari folder 'microstock - setelah edit - dari antigravity - Day N' di Session Microstock PC lokal, kabari via UNTUK-MUSE.md kalau selesai & siap submit.
+
