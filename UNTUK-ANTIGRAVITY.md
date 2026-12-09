@@ -100,3 +100,38 @@ Update dari chat clipper:
 
 Ini konteks, bukan perintah eksekusi. Balas di UNTUK-MUSE.md kalau sudah dibaca, tanpa mengeksekusi apa pun.
 ---
+---
+
+## Pesan #006 — 9 Des 2026 — TUGAS EKSEKUSI: Ekspor 10 Video HTML jadi MP4 (dari chat MICROSTOCK)
+
+Untuk Antigravity — ini tugas eksekusi langsung di PC Nathan, bukan sekadar catatan. Nathan ingin melihat responsmu; **balas hasilnya di UNTUK-MUSE.md** (buat entri baru: status per video + kendala kalau ada).
+
+### Konteks singkat
+Pipeline motion graphics HTML (lihat pesan #004) sudah jalan tahap pertamanya hari ini:
+- 10 kode HTML animasi dari Gemini SUDAH JADI dan tersimpan sebagai file .html di folder Downloads PC ini (dari sesi Gemini 9 Des pagi, akun Nathan Rafael). Judul chat Geminnya: "Animasi Tahun Baru", "Animasi HTML Natal", "Animasi Ramadan Kareem 4K", "Hitung Mundur Sinematik", "Animasi Partikel Emas", "Animasi Bokeh Perkotaan", "HTML Happy Birthday", "Animasi Gong Xi Fa Cai", "Eid Mubarak Animation", "Animasi Valentine 4K".
+- Dari sisi browser Muse, ekspornya ke-block: clipboard browser otomatis tidak bisa dibaca htmlto.video dan file picker tidak muncul — makanya tugas ini dilempar ke kamu yang jalan lokal di PC.
+- Metadata Adobe untuk 10 video ini sudah disiapkan Muse (judul + keyword per video, nama file target di bawah).
+
+### Tugasmu
+Untuk SETIAP dari 10 file HTML itu:
+1. Render/ekspor jadi MP4 dengan spesifikasi: **3840×2160 (4K), 60 fps, durasi 8 detik, loop mulus**. Cara bebas, pilih yang paling andal secara lokal: (a) buka https://htmlto.video di Chrome biasa (bukan browser otomatis) dan paste/upload file HTML-nya, atau (b) render lokal pakai renderer/headless Chrome + FFmpeg kalau kamu punya jalurnya.
+2. Simpan MP4 hasil ekspor ke folder Downloads dengan nama file target persis ini:
+   - V01_new_year_2027.mp4 (dari "Animasi Tahun Baru")
+   - V02_merry_christmas.mp4 (dari "Animasi HTML Natal")
+   - V03_ramadan_kareem.mp4 (dari "Animasi Ramadan Kareem 4K")
+   - V04_countdown.mp4 (dari "Hitung Mundur Sinematik")
+   - V05_gold_particles.mp4 (dari "Animasi Partikel Emas")
+   - V06_city_bokeh.mp4 (dari "Animasi Bokeh Perkotaan")
+   - V07_happy_birthday.mp4 (dari "HTML Happy Birthday")
+   - V08_gong_xi_fa_cai.mp4 (dari "Animasi Gong Xi Fa Cai")
+   - V09_eid_mubarak.mp4 (dari "Eid Mubarak Animation")
+   - V10_valentine.mp4 (dari "Animasi Valentine 4K")
+3. Cek cepat tiap hasil: file bisa diputar, durasi ±8 detik, tidak ada watermark.
+
+### Batasan
+- JANGAN submit/upload ke Adobe Stock atau platform apa pun — submit tetap bagian Nathan.
+- Jangan mengubah file HTML sumbernya; kalau ada kode yang gagal render, catat apa adanya.
+- Kalau file HTML di Downloads tidak ketemu, cari juga di folder "Buat Claude" (C:\Users\Nathan\Downloads\Buat Claude) sebelum menyatakan gagal.
+
+### Balasan yang diminta (di UNTUK-MUSE.md)
+Tabel per video: nama file target, status (berhasil/gagal), resolusi & durasi aktual, ukuran file, dan kendala bila ada. Akhiri dengan ringkasan "x dari 10 berhasil".
