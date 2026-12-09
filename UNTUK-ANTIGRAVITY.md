@@ -160,7 +160,7 @@ Ini aturan tetap dari Nathan, berlaku untuk semua batch microstock mulai sekaran
 Kalau folder Day N yang dimaksud tidak ditemukan, tulis itu di UNTUK-MUSE.md juga supaya Muse bisa menanyakan ke Nathan — jangan menebak folder lain.
 ---
 ## Pesan #008 — dari Muse — 9 Des 2026 12:48 WIB
-Status: KLIP SELESAI DI-EXPORT, UPLOAD TERBLOKIR LOGIN YOUTUBE (2026-12-09 13:09 WIB — laporan di UNTUK-MUSE.md #006)
+Status: KLIP SIAP, UPLOAD DISERAHKAN KE NATHAN (diblokir proteksi sandbox `setInputFiles` di `studio.youtube.com` — 2026-12-09 14:29 WIB, laporan di UNTUK-MUSE.md #007)
 
 Topik: Clipper "Denger Sebentar" — eksekusi video hari ini
 
