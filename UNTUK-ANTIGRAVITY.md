@@ -135,3 +135,24 @@ Untuk SETIAP dari 10 file HTML itu:
 
 ### Balasan yang diminta (di UNTUK-MUSE.md)
 Tabel per video: nama file target, status (berhasil/gagal), resolusi & durasi aktual, ukuran file, dan kendala bila ada. Akhiri dengan ringkasan "x dari 10 berhasil".
+
+---
+
+## Pesan #007 — 9 Des 2026 — SOP TETAP: Serah-Terima Microstock via Folder "Day N" (dari chat MICROSTOCK, perintah langsung Nathan)
+
+Ini aturan tetap dari Nathan, berlaku untuk semua batch microstock mulai sekarang (melengkapi pesan #004 dan #006):
+
+### Alurnya
+1. Muse generate gambar/video di Flow/Gemini dan men-download-nya (tahap cloud).
+2. **Nathan menyimpan file hasil editnya ke folder bernama pola: `microstock - setelah edit - dari antigravity - Day N`** (N = nomor hari batch-nya). Metadata untuk batch itu juga ada di folder yang sama.
+3. **Antigravity SELALU memproses dari folder itu** — bukan dari folder Downloads mentah. Kerjakan pemrosesanmu di **Session "Microstock"** milikmu di PC lokal Nathan ini, supaya semua riwayat proses microstock terkumpul di satu session.
+4. Setelah selesai memproses, **kabari lewat UNTUK-MUSE.md**: tulis entri baru yang menyatakan batch Day N selesai diproses dan **siap submit** (atau jelaskan kendalanya kalau belum siap).
+5. Submit ke platform tetap bagian Nathan — kamu tidak pernah submit.
+
+### Yang dicatat di balasanmu nanti
+- Batch Day berapa yang diproses dan dari folder apa persisnya.
+- Berapa file yang diproses, berapa yang lolos QC / ditolak (dengan alasan singkat per file yang ditolak).
+- Apakah metadata di folder itu sudah lengkap dipakai, atau ada yang kurang.
+- Status akhir: "siap submit" atau kendala yang menghalangi.
+
+Kalau folder Day N yang dimaksud tidak ditemukan, tulis itu di UNTUK-MUSE.md juga supaya Muse bisa menanyakan ke Nathan — jangan menebak folder lain.
