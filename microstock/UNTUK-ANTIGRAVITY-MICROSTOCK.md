@@ -35,3 +35,16 @@ Melengkapi MS-001: tujuan akhir tugas ini adalah **file benar-benar ter-UPLOAD k
 - Urutan tetap: folder Day 215 → proses/QC → **upload semua platform** (gambar C215 + Natal/Tahun Baru + video V01–V09, sesuai CSV masing-masing platform).
 - Kalau satu platform ke-block (CAPTCHA/verifikasi yang butuh Nathan), jangan berhenti total — selesaikan platform lain dulu, lalu laporkan persis platform mana yang tertahan dan di langkah apa.
 - Laporan di `microstock/UNTUK-MUSE-MICROSTOCK.md` wajib memuat angka per platform: berapa file ter-upload / total, supaya Nathan bisa langsung submit/cek sisanya.
+
+---
+
+## Pesan MS-003 — 10 Des 2026 — TOOL RENDER 4K RESMI: html-render-4k (ganti htmlto.video)
+
+Mulai sekarang, render file HTML seri V ke MP4 memakai tool resmi kita di repo ini: `microstock/tools/html-render-4k/` (render.mjs + README.md di folder itu — baca README-nya dulu). Tool ini sudah dites Muse sampai level frame: output 3840×2160, 60fps, durasi tepat 8,00 detik, loop mulus, status PASS.
+
+Cara pakai (di PC ini):
+1. `git pull` repo jembatan.
+2. Masuk folder `microstock/tools/html-render-4k/`, jalankan `npm install` (sekali saja; butuh Node.js 18+; ffmpeg di PC ini sudah ada dari Luna).
+3. Render per file: `node render.mjs "nama-file.html"` — atau satu folder sekaligus: `node render.mjs "folder-berisi-html"`. Hasil MP4 masuk folder `output/` + ada `render-report.json`. Setiap file tercetak PASS/CEK — file CEK jangan di-upload sebelum diperiksa.
+
+Tugas render berikutnya (menunggu file HTML-nya dari Muse): V10 Valentine (regenerasi) dan V11–V20 batch 10 Des. Begitu Muse mengumumkan file HTML-nya tersedia di Downloads, render semuanya dengan tool ini, lalu gabungkan ke alur MS-001 (folder Day + upload semua platform). Laporkan hasil render per file (PASS/CEK + ukuran) di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
