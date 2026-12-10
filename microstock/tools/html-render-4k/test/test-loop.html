@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin:0; padding:0; background:#0b1026; overflow:hidden; }
+  canvas { display:block; }
+  #sq {
+    position:absolute; right:220px; top:180px; width:260px; height:260px;
+    background:#ffd34d; border-radius:24px;
+    animation: spin 8s linear infinite;
+  }
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<canvas id="c" width="3840" height="2160"></canvas>
+<div id="sq"></div>
+<script>
+  const ctx = document.getElementById('c').getContext('2d');
+  const W = 3840, H = 2160, LOOP = 8000;
+  function draw(now) {
+    const t = now % LOOP;               // ms dalam satu loop 8 detik
+    const ph = (t / LOOP) * Math.PI * 2;
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#0b1026'); g.addColorStop(1, '#1d2a52');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    // bola bergerak periodik (halus, loop mulus)
+    const bx = W/2 + Math.sin(ph) * 1100;
+    const by = H/2 + Math.cos(ph * 2) * 320;
+    ctx.beginPath(); ctx.arc(bx, by, 170, 0, Math.PI * 2);
+    ctx.fillStyle = '#ff5d8f'; ctx.fill();
+    // penghitung waktu virtual — untuk verifikasi frame-accurate
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 300px Arial';
+    ctx.textAlign = 'center';
+    ctx.fillText((t / 1000).toFixed(2) + 's', W / 2, 500);
+    ctx.font = 'bold 120px Arial';
+    ctx.fillText('TEST LOOP 4K 60FPS', W / 2, H - 260);
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+</script>
+</body>
+</html>
