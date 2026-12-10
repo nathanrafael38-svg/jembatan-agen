@@ -77,3 +77,14 @@ Tugasmu:
 4. Proses (QC + metadata final sesuai CSV), lalu upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV (Vecteezy/Dreamstime hanya file yang tercantum di CSV-nya; Adobe semua; label "Created using generative AI" dicentang di Adobe).
 5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung di platform mana pun: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
 6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload, yang gagal/ditahan + alasannya. Catatan: laporan untuk paket 9 Des (MS-001) juga masih ditunggu di file yang sama.
+
+---
+
+## Pesan MS-005 — 10 Des 2026 — KEPUTUSAN NATHAN: Hapus V09 dari Draft Adobe (Day 215)
+
+Nathan sudah memutuskan soal warning kuning Adobe pada V09_eid_mubarak.mp4 ("Video quality may be too low"): **DELETE video-nya** — jangan di-proceed, jangan ikut ter-submit.
+
+Tugasmu:
+1. Di Adobe Stock contributor (draft Day 215, 39 file), hapus V09_eid_mubarak.mp4 dari draft. Sisa draft harus 38 file (30 JPG + 8 MP4).
+2. JANGAN klik Submit — Submit Adobe/Vecteezy/Dreamstime tetap dilakukan Nathan manual.
+3. Laporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md` begitu V09 terhapus dan draft Adobe tinggal 38, supaya Nathan tahu kapan aman Submit.
