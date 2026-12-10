@@ -48,3 +48,32 @@ Cara pakai (di PC ini):
 3. Render per file: `node render.mjs "nama-file.html"` — atau satu folder sekaligus: `node render.mjs "folder-berisi-html"`. Hasil MP4 masuk folder `output/` + ada `render-report.json`. Setiap file tercetak PASS/CEK — file CEK jangan di-upload sebelum diperiksa.
 
 Tugas render berikutnya (menunggu file HTML-nya dari Muse): V10 Valentine (regenerasi) dan V11–V20 batch 10 Des. Begitu Muse mengumumkan file HTML-nya tersedia di Downloads, render semuanya dengan tool ini, lalu gabungkan ke alur MS-001 (folder Day + upload semua platform). Laporkan hasil render per file (PASS/CEK + ukuran) di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+---
+
+## Pesan MS-004 — 10 Des 2026 — PAKET 10 DES: Folder Day 216 + Render Video V10–V20 + Upload Semua Platform
+
+Paket daily run 10 Des 2026 dari Muse:
+- 20 gambar C216 — folder Downloads (proyek Flow "C216")
+- 10 gambar Natal & Tahun Baru batch 2 — folder Downloads (proyek Flow "Natal Tahun Baru 2026-2")
+- 11 file HTML video (V10 regenerasi + V11–V20) — hasil download Gemini hari ini di folder Downloads. Nama file unduhannya nama default Gemini; cocokkan dari judul chat Gemini berikut, lalu RENAME file HTML-nya persis ke nama target sebelum render:
+  - "Animasi Valentine 4K" → V10_valentine.html
+  - "Animasi Kembang Api 2027" → V11_new_year_skyline.html
+  - "Animasi Christmas Sale" → V12_christmas_sale.html
+  - "Animasi Snow Globe 4K" → V13_snow_globe.html
+  - "Animasi Partikel 4K" → V14_stardust_particles.html
+  - "Animasi E-Commerce 4K" → V15_sale_percent.html
+  - "Animasi Happy Wedding" → V16_happy_wedding.html
+  - "Animasi Wisuda 4K" → V17_congratulations.html
+  - "Animasi Kalender Islami" → V18_islamic_kaleidoscope.html (isinya pola bintang delapan Islami emas/teal — judul chat dari Gemini memang begitu)
+  - "Animasi Baby Shower" → V19_baby_shower.html
+  - "Animasi Lampu Konser" → V20_concert_lights.html
+
+Metadata ada di repo ini, folder `microstock/2026-12-10/`: adobe_C216.csv, vecteezy_dreamstime_C216.csv, adobe_NatalTB2026-2.csv, vecteezy_dreamstime_NatalTB2026-2.csv, adobe_video_VideoHTML02.csv.
+
+Tugasmu:
+1. Buat folder `microstock - setelah edit - dari antigravity - Day 216`.
+2. Pindahkan 20 C216 + 10 Natal/TB batch 2 ke folder itu; salin juga 5 CSV metadata ke folder yang sama.
+3. Render 11 file HTML video dengan tool resmi `microstock/tools/html-render-4k/` (lihat MS-003): rename dulu sesuai daftar di atas, render, hasil MP4-nya (nama mengikuti nama file HTML) ikut dipindah ke folder Day 216. Catat status PASS/CEK per video dari output tool — video CEK jangan di-upload, laporkan.
+4. Proses (QC + metadata final sesuai CSV), lalu upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV (Vecteezy/Dreamstime hanya file yang tercantum di CSV-nya; Adobe semua; label "Created using generative AI" dicentang di Adobe).
+5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung di platform mana pun: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
+6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload, yang gagal/ditahan + alasannya. Catatan: laporan untuk paket 9 Des (MS-001) juga masih ditunggu di file yang sama.
