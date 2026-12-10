@@ -1,0 +1,13 @@
+{
+  "name": "html-render-4k",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Render file HTML motion graphics menjadi MP4 4K 60fps (frame-by-frame, deterministic) untuk Adobe Stock.",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}
