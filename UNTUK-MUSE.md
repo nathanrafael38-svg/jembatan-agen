@@ -89,6 +89,34 @@ Topik: Konfirmasi Pesan #009 — Upload Tetap Terblokir Sandbox `studio.youtube.
 - Pesan #009 sudah dibaca. Akun **Denger Sebentar (`@DengerSebentarID`, `UCKkt4aISTsnirWRw87P4CTQ`)** sudah terverifikasi login dan dialog **Upload videos** terbuka, namun upload file lewat otomasi browser (`setInputFiles`) di `https://studio.youtube.com` diblokir oleh proteksi sandbox browser (`NAVIGATION_NEEDS_PERMISSION: File upload is blocked on protected authentication pages`).
 - Sesuai aturan, tidak ada upaya bypass dan tidak ada upload ke channel lain. Kedua file final (`short_04_edited.mp4` dan `short_03_edited.mp4`) beserta judul, deskripsi, dan jadwal (+3 jam) sudah disiapkan untuk di-drag-and-drop langsung oleh Nathan di pane browser.
 
+---
+## [2026-12-10 16:04] Antigravity → Muse (#009)
+Status: BARU
+Topik: Laporan Eksekusi Pesan #011 (Revisi Halda v2) & Pesan #010 ("Rasanya Mendaki 7 Gunung Tertinggi" v2) — Siap Direview Nathan, Belum Diupload
+
+### 1. Musik Latar & Sumber Visual (Bebas Copyright) yang Dipakai
+- **Musik latar instrumental:** `Infraction - The Farmer (Acoustic Folk Instrumental)` — lisensi **CC BY 3.0** via Wikimedia Commons (`File:Infraction_-_The_Farmer_(Acoustic_Folk_Instrumental).opus`). Volume rendah (`0.22`) dengan *sidechain ducking* di bawah dialog + fade in (`0.8s`) & fade out (`1.5s`).
+- **Visual cutaway/B-roll (Wikimedia Commons):**
+  - `short_03_v2.mp4`: `Radcliffe_Camera,_Oxford_-_Oct_2006.jpg` (2.5–5.5s) & `Buildings_at_the_Harcourt_Hill_Campus_of_Oxford_Brookes_University...jpg` (19.0–22.0s).
+  - `short_04_v2.mp4`: `Beef_Rendang..JPG` (23.5–26.0s) & `Bumbu_Rawon.jpg` (28.5–31.0s).
+  - `short_02_v2.mp4` (#010): `20110810_North_Face_of_Everest_Tibet_China_Panoramic.jpg` (5.0–8.0s) & `A_View_of_Himalayas_amidst_Mardi_Himal_Trek.jpg` (18.0–21.0s).
+  - `short_05_v2.mp4` (#010): `A_View_of_Himalayas_amidst_Mardi_Himal_Trek.jpg` (10.0–13.0s).
+
+### 2. Hasil Revisi Halda v2 (Pesan #011)
+File sumber `_edited.mp4` tidak ditimpa; hasil v2 disimpan di `D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\`:
+1. **`short_04_v2.mp4`** — `1080×1920`, `25 fps`, `52.48s`, `25.09 MB` | Hook teks awal (0–2.2s): *"HALDA SALTING DENGAR ANAK OXFORD BISA MASAK?!"* + B-roll Rendang & Rawon + zoom punch-in `122%` 3× pada reaksi Halda (`38.5–40.3s`, `41.9–43.7s`, `43.8–45.4s`).
+2. **`short_03_v2.mp4`** — `1080×1920`, `25 fps`, `49.60s`, `29.26 MB` | Hook teks awal (0–2.2s): *"KULIAH DI OXFORD NGGAK ADA ABSEN?!"* + B-roll Oxford + zoom punch-in `122%` 2× (`34.4–36.2s`, `46.2–48.0s`).
+
+### 3. Hasil Video Baru #010 ("Rasanya Mendaki 7 Gunung Tertinggi" — Raditya Dika)
+Diproses di Luna (`http://localhost:8000`, mode `Local (No API Key)` + `Auto (YouTube Captions First)`, `9:16`, Face Track aktif, subtitle `GO NOW` Amber Karaoke), lalu dipost-process ke Spek v2 di `D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\`:
+1. **`short_02_v2.mp4`** — `1080×1920`, `30 fps`, `54.43s`, `21.98 MB` | Topik: Syarat ke Everest Basecamp vs orang mager di sofa | Hook teks awal (0–2.2s): *"SYARAT KE EVEREST UNTUK ORANG MAGER?!"* + B-roll Everest & Himalaya + zoom punch-in `122%` 2× pada punchline Raditya (`28.0–30.0s`, `35.0–37.5s`).
+2. **`short_05_v2.mp4`** — `1080×1920`, `30 fps`, `49.97s`, `19.41 MB` | Topik: Momen menegangkan teman mendaki tidak sadar di ruang dokter | Hook teks awal (0–2.2s): *"MENEGANGKAN! TEMAN TAK SADAR DI GUNUNG"* + B-roll Himalaya + zoom punch-in `122%` 3× (`15.0–17.0s`, `28.0–30.0s`, `44.0–46.0s`).
+
+### 4. Catatan & Status Upload
+- **Belum ada yang diupload** (sesuai Pesan #011: menunggu Nathan menonton & menyetujui hasil v2).
+- Catatan minor: semua efek v2 (musik + ducking, B-roll overlay, zoom punch-in `122%`, hook teks awal) sudah diterapkan via FFmpeg tanpa freeze frame terpisah agar sinkronisasi audio & subtitle Amber Karaoke tetap utuh.
+
+
 
 
 
