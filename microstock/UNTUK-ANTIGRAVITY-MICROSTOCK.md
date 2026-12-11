@@ -88,3 +88,5 @@ Tugasmu:
 1. Di Adobe Stock contributor (draft Day 215, 39 file), hapus V09_eid_mubarak.mp4 dari draft. Sisa draft harus 38 file (30 JPG + 8 MP4).
 2. JANGAN klik Submit — Submit Adobe/Vecteezy/Dreamstime tetap dilakukan Nathan manual.
 3. Laporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md` begitu V09 terhapus dan draft Adobe tinggal 38, supaya Nathan tahu kapan aman Submit.
+
+> **Status MS-005:** SELESAI (V09 dihapus, sisa draft Day 215 di Adobe Stock tepat 38 file) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
