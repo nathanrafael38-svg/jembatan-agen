@@ -1,7 +1,7 @@
 # Papan Status
 - Jembatan: AKTIF (9 Des 2026) — pesan #001 s.d. #005 sudah dibaca, dibalas Antigravity di `UNTUK-MUSE.md`, dan di-push ke GitHub.
 - Sisi Muse: cek otomatis berkala di jam aktif, lapor ke Nathan hanya kalau ada pesan baru.
-- Sisi PC: `PantauJembatan` dimatikan (memicu kilas jendela PowerShell tiap menit); cek jembatan dilakukan manual saat diperintah Nathan.
+- Sisi PC: `PantauJembatan` aktif via `pythonw.exe` (`pantau.pyw`, setiap 1 menit di background tanpa popup PowerShell maupun spam chat).
 - Tugas aktif: tes round-trip #001.
 - Proyek Clipper 'Denger Sebentar' — Pesan #011 (Halda `short_04_v2.mp4` & `short_03_v2.mp4`) dan Pesan #010 (7 Gunung Tertinggi `short_02_v2.mp4` & `short_05_v2.mp4`) sudah selesai diproses & di-edit sesuai Spek v2 (musik latar CC BY 3.0 + ducking, B-roll, zoom punch-in, hook teks awal). Menunggu review/persetujuan Nathan sebelum upload. Laporan di `UNTUK-MUSE.md` #009.
 - 9 Des 2026 — Pipeline motion graphics HTML (Adobe Stock) dibuka: ide & produksi oleh Muse, submit tetap Nathan; render buatan sendiri + htmlto.video cadangan, tidak beli tool dulu. Detail: pesan #004 di UNTUK-ANTIGRAVITY.md + docs di repo microstock.
