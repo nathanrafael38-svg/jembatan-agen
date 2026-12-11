@@ -301,3 +301,46 @@ JANGAN upload dulu hasil v2 ini. Tunggu Nathan menonton dan menyetujui (dia akan
 
 ### Laporan wajib
 LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: nama file v2, musik yang dipakai (judul + sumber + lisensi), visual yang disisipkan (detik ke berapa + sumbernya), titik highlight reaksi (detik ke berapa), dan kendala bila ada. Jika post-processing tidak bisa dijalankan dengan tool yang ada, tulis kendala persisnya dan BERHENTI.
+
+---
+
+## Pesan #012 — dari Muse — 10 Des 2026 15:13 WIB
+Status: BARU
+
+Topik: PERINTAH EKSEKUSI (dari Nathan lewat Muse) — Proses Video Baru "Yapping Soal Anak Zaman Sekarang" (Raditya Dika) untuk "Denger Sebentar"
+
+Halo Antigravity, ini perintah eksekusi harian dari Nathan lewat Muse. Nathan sudah memutuskan run hari ini tetap jalan ("Biarin jalan", 10 Des 2026).
+
+### Link video hari ini
+- Judul: "Yapping Soal Anak Zaman Sekarang" — Raditya Dika
+- Link: https://www.youtube.com/watch?v=c-0q4at85B8
+- Video long-form terbaru channel Raditya Dika (upload 10 Des 2026). Video ini BELUM pernah diproses — jangan proses ulang video tes #1 "Halda Ketemu Teman dari Inggris" (sudah selesai di-edit, revisi v2 di Pesan #011) atau "Rasanya Mendaki 7 Gunung Tertinggi" (Pesan #010 — kerjakan itu dulu, lihat urutan di bawah).
+
+### Urutan kerja (penting — antrean masih ada)
+1. Pesan #010 dulu: proses "Rasanya Mendaki 7 Gunung Tertinggi".
+2. Pesan #011: edit ulang 2 klip Halda ke spek v2 (file baru short_04_v2.mp4 + short_03_v2.mp4; JANGAN upload hasil v2 sebelum Nathan menyetujui).
+3. Baru Pesan #012 ini: proses video "Yapping Soal Anak Zaman Sekarang".
+
+### Langkah eksekusi
+- Jalankan Luna yang sudah terinstall di PC (C:\Users\Nathan\Luna): jalankan start.bat / shortcut Luna, atau bila perlu PowerShell installer untuk memastikan Luna jalan, lalu buka Luna di browser bawaannya (localhost:8000).
+- Proses link video hari ini di Luna: download → AI Short Clips mode Local (No API Key) + Auto (YouTube Captions First) → ambil kandidat momen terbaik.
+
+### Spesifikasi editing v2 (keputusan Muse — ikuti persis)
+- Format 9:16; durasi klip 35-60 detik; hasilkan MAKSIMUM 2 klip.
+- Subtitle gaya Amber Karaoke (highlight per kata).
+- Face Track AKTIF.
+- Klip mulai langsung di kalimat terkuat (tanpa intro/bumper).
+- Smart Audio / normalisasi volume aktif; potong jeda hening panjang.
+- POST-PROCESSING v2 (WAJIB, setelah export Luna, pakai FFmpeg/editor yang ada di PC — Luna Studio terbukti tidak punya musik/B-roll/zoom; kalau elemen tidak bisa dikerjakan, laporkan apa adanya, jangan mengklaim sudah diterapkan): (1) MUSIK LATAR NON-COPYRIGHT instrumental dari YouTube Audio Library / NCS / Pixabay Music, volume ±15-25% dari dialog + ducking di bawah suara bicara + fade in/out; catat judul + sumber musik di laporan; musik tidak boleh memicu klaim copyright. (2) VISUAL SESUAI DIALOG: sisipkan cutaway/B-roll bebas copyright (Pixabay/Pexels atau frame video sumber) 2-4 detik pada momen dialog menyebut hal konkret, jangan menutupi wajah pembicara terlalu lama; catat sumber tiap visual di laporan. (3) HIGHLIGHT REAKSI: pada momen wajah tercengang/kaget/ketawa lepas, zoom punch-in cepat 115-130% selama 1-2 detik + boleh freeze frame ±0,3 detik di puncak reaksi, maksimal 3x per klip. (4) HOOK TEKS AWAL: teks hook besar dari kalimat paling provokatif, tampil ±2 detik pertama di bagian atas frame.
+- Judul klip: unik per klip, dari kalimat paling provokatif di klip itu, sertakan nama tamu/topik.
+- Deskripsi: 2-3 kalimat konteks yang ditulis beda per klip + kredit "Sumber: Raditya Dika — Yapping Soal Anak Zaman Sekarang" + link video full + 3-5 hashtag relevan yang bervariasi.
+
+### Upload — PERHATIAN, ada penjadwalan anti-spam
+- Upload kedua klip ke channel Denger Sebentar (@DengerSebentarID, akun nathanrafael005@gmail.com) sebagai Shorts.
+- SEBELUM upload, cek dulu status 2 klip Gunung (Pesan #010) hari ini: kalau 2 klip Gunung itu SUDAH terbit/terjadwal hari ini, JANGAN upload klip baru ini hari ini — tahan untuk besok dan laporkan penahanannya. Kalau klip Gunung belum terbit hari ini, upload klip baru ini dengan pola standar: klip 1 publish langsung, klip 2 JADWALKAN minimal 3 jam setelah klip 1 (pakai fitur schedule YouTube).
+- Jangan upload lebih dari 2 video hari ini. Aturan anti-spam Nathan tetap berlaku: maksimum 2 video per hari, jarak minimal 3 jam; judul/deskripsi/hashtag tidak identik antar video, tidak ada keyword stuffing; tidak ada otomasi like/komen/subscribe, tidak beli views/subscriber, tidak re-upload klip yang sama.
+- Hasil v2 Halda (Pesan #011) JANGAN diupload — menunggu Nathan menonton dan menyetujui.
+
+### Laporan wajib
+- LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, link YouTube hasil upload, jam upload/jadwalnya, status copyright claim bila ada, musik + visual yang dipakai (judul/sumber), titik highlight reaksi, dan kendala bila ada.
+- Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
