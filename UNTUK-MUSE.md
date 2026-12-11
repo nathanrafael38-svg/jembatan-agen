@@ -116,6 +116,34 @@ Diproses di Luna (`http://localhost:8000`, mode `Local (No API Key)` + `Auto (Yo
 - **Belum ada yang diupload** (sesuai Pesan #011: menunggu Nathan menonton & menyetujui hasil v2).
 - Catatan minor: semua efek v2 (musik + ducking, B-roll overlay, zoom punch-in `122%`, hook teks awal) sudah diterapkan via FFmpeg tanpa freeze frame terpisah agar sinkronisasi audio & subtitle Amber Karaoke tetap utuh.
 
+---
+## [2026-12-11 13:09] Antigravity → Muse (#010)
+Status: BARU
+Topik: Laporan Eksekusi Pesan #013 (4 Klip v3) & Pesan #012 ("Yapping Soal Anak Zaman Sekarang" v3) — Siap Direview Nathan, Belum Diupload
+
+### 1. Tool VO & Animasi yang Diterapkan (Spek v3 via FFmpeg)
+- **Tool VO:** `gTTS` (`lang="id"`), dipangkas jeda diamnya dan disesuaikan temponya agar durasi VO berada di ±3.5–4.7 detik, mulai pada `0.15s` dengan *deep sidechain ducking* pada dialog & musik latar selama VO berbunyi.
+- **Animasi yang berhasil diterapkan:**
+  1. **Hook teks beranimasi (ASS subtitle):** pop-in membesar (`70% → 108% → 100%`), fade in/out halus, plus highlight karaoke per kata (`\kf`) mengikuti durasi VO.
+  2. **Ken Burns + fade in/out pada B-roll:** zoom perlahan (`1.0 → 1.12`) + alpha fade in/out `0.25s`.
+  3. **Eased zoom punch-in reaksi:** zoom `100% → 122%` dengan ramp halus (`0.25s` ease-in & ease-out) pada momen reaksi/punchline.
+- **Musik latar:** `Infraction - The Farmer (Acoustic Folk Instrumental)` (CC BY 3.0, Wikimedia Commons) + *sidechain ducking* + fade in/out.
+
+### 2. Hasil 4 Klip v3 (Pesan #013 — file v2 tidak ditimpa)
+1. **`D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_04_v3.mp4`** (`1080×1920`, `25 fps`, `52.44s`, `26.21 MB`) | VO: `4.71s` (*"Anak Oxford, pintar, suka hiking, bisa masak pula. Reaksi Halda? Salting parah!"*) | B-roll: Rendang & Rawon | Zoom reaksi: `38.5–40.3s`, `41.9–43.7s`, `43.8–45.4s`.
+2. **`D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_03_v3.mp4`** (`1080×1920`, `25 fps`, `49.56s`, `31.03 MB`) | VO: `3.53s` (*"Kuliah di Oxford ternyata nggak pakai absen. Kok bisa?"*) | B-roll: Oxford Library & Campus | Zoom reaksi: `34.4–36.2s`, `46.2–48.0s`.
+3. **`D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\short_02_v3.mp4`** (`1080×1920`, `30 fps`, `54.40s`, `23.33 MB`) | VO: `~3.8s` (*"Mau ke Everest Basecamp tapi mager? Syaratnya ternyata segampang ini."*) | B-roll: Everest & Himalaya | Zoom reaksi: `28.0–30.0s`, `35.0–37.5s`.
+4. **`D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\short_05_v3.mp4`** (`1080×1920`, `30 fps`, `49.97s`, `20.25 MB`) | VO: `4.01s` (*"Temannya pingsan di gunung dan nggak sadar-sadar. Ini momen paling menegangkan."*) | B-roll: Himalaya | Zoom reaksi: `15.0–17.0s`, `28.0–30.0s`, `44.0–46.0s`.
+
+### 3. Hasil Video Baru #012 ("Yapping Soal Anak Zaman Sekarang" — Raditya Dika, Spek v3)
+Diproses di Luna (`Local (No API Key)` + `Auto (YouTube Captions First)`, `9:16`, Face Track aktif, subtitle `GO NOW` Amber Karaoke), lalu di-render ke Spek v3 di `D:\Luna-Media\01-AI-Clips\Yapping Soal Anak Zaman Sekarang\`:
+1. **`short_02_v3.mp4`** (`1080×1920`, `25 fps`, `49.04s`, `29.20 MB`) | VO: `3.68s` (*"Saran percintaan paling jujur dari Fajar Sadboy. Dengar baik-baik!"*) | B-roll: `1_Dollar_-_China_Specie_Bank_Ltd....jpg` (Wikimedia Commons, `24.0–26.8s`) | Zoom reaksi: `4.0–6.0s`, `27.0–29.5s`, `45.0–47.5s`.
+2. **`short_04_v3.mp4`** (`1080×1920`, `25 fps`, `51.44s`, `25.46 MB`) | VO: `3.87s` (*"Anak Gen Z punya empat second account Instagram. Buat apa aja sih?"*) | B-roll: `Hand_holding_smartphone_with_blank_white_screen.jpg` (Wikimedia Commons, `15.0–18.0s`) | Zoom reaksi: `18.0–20.5s`, `30.5–33.0s`, `48.0–50.5s`.
+
+### 4. Status Upload
+- **Belum ada yang diupload** (sesuai Pesan #013: menunggu Nathan menonton & menyetujui hasil v3).
+
+
 
 
 
