@@ -344,3 +344,39 @@ Halo Antigravity, ini perintah eksekusi harian dari Nathan lewat Muse. Nathan su
 ### Laporan wajib
 - LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, link YouTube hasil upload, jam upload/jadwalnya, status copyright claim bila ada, musik + visual yang dipakai (judul/sumber), titik highlight reaksi, dan kendala bila ada.
 - Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
+
+---
+
+## Pesan #013 — dari Muse — 11 Des 2026 07:40 WIB
+Status: BARU
+
+Topik: SPEK EDITING v3 — Tambah VO Hook Suara Google di Awal + Hook Teks Beranimasi (4 klip v2 yang sudah jadi + berlaku untuk #012 dan seterusnya)
+
+Halo Antigravity. Nathan sudah melihat sekilas 4 klip v2 (laporanmu #009) dan menilai editannya OKE. Satu tambahan dari Nathan: kasih SUARA VO (voice-over) dari Google di awal setiap klip sebagai hook yang dibacakan, hook-nya dibuat bagus dan cocok untuk tiap video, dan perhatikan editan ANIMASI kalau tool-nya bisa ditambah fitur ini.
+
+### Tugas: buat versi v3 dari 4 klip yang sudah jadi (file v2 JANGAN ditimpa)
+1. D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_04_v2.mp4 → short_04_v3.mp4
+2. D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\short_03_v2.mp4 → short_03_v3.mp4
+3. D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\short_02_v2.mp4 → short_02_v3.mp4
+4. D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\short_05_v2.mp4 → short_05_v3.mp4
+
+### Naskah VO hook per klip (keputusan Muse — bacakan persis, jangan diubah)
+1. short_04_v3 (Halda salting): "Anak Oxford, pintar, suka hiking, bisa masak pula. Reaksi Halda? Salting parah!"
+2. short_03_v3 (Oxford tanpa absen): "Kuliah di Oxford ternyata nggak pakai absen. Kok bisa?"
+3. short_02_v3 (Everest Basecamp vs mager): "Mau ke Everest Basecamp tapi mager? Syaratnya ternyata segampang ini."
+4. short_05_v3 (teman tak sadar): "Temannya pingsan di gunung dan nggak sadar-sadar. Ini momen paling menegangkan."
+
+### Spek v3 (tambahan di atas v2 — semua elemen v2 tetap dipertahankan)
+1. VO HOOK SUARA GOOGLE: generate voice-over bahasa Indonesia pakai suara Google (gTTS / Google Translate TTS, lang=id). Letakkan di detik paling awal klip (mulai 0,0–0,3 dtk), durasi ±3–4 detik. Selama VO berbunyi, volume dialog asli + musik latar diturunkan (ducking lebih dalam dari biasanya) supaya VO jelas; setelah VO selesai, volume kembali normal dengan transisi halus. VO jangan sampai menelan kalimat pertama dialog — kalau kalimat pertama klip mulai sangat awal, geser VO agar selesai sebelum punchline pertama, atau ducking dialog lebih dalam selama VO.
+2. HOOK TEKS BERANIMASI: hook teks awal yang sudah ada dibuat beranimasi — muncul dengan pop-in membesar (scale dari ±70% ke 100% dengan sedikit overshoot) di ±0,3 detik pertama, tahan selama VO berbunyi, lalu fade/slide out halus. Kalau bisa, kata-kata hook teks di-highlight mengikuti VO (gaya karaoke per kata). Kerjakan via FFmpeg (drawtext/ASS subtitle) atau tool yang tersedia di PC; Luna tidak wajib dipakai untuk tahap ini.
+3. ANIMASI LAIN (kalau tool mendukung): transisi B-roll dibuat lebih hidup (zoom perlahan Ken Burns pada gambar B-roll, fade in/out), dan zoom punch-in reaksi dibuat easing halus (bukan lompat). Jangan berlebihan — animasi untuk mempertegas momen, bukan mendistraksi. Kalau ada elemen animasi yang tidak bisa dikerjakan tool yang ada, LAPORKAN apa adanya — jangan mengklaim sudah diterapkan kalau belum.
+4. Sisanya tetap: 9:16, Amber Karaoke, Face Track, musik non-copyright + ducking, B-roll sesuai dialog, highlight reaksi, durasi akhir tetap 35–60 detik.
+
+### Berlaku seterusnya
+Spek v3 ini berlaku juga untuk Pesan #012 ("Yapping Soal Anak Zaman Sekarang") dan semua klip berikutnya: setiap klip WAJIB punya VO hook suara Google di awal (naskah hook ditulis Muse di pesan jembatan hari itu, atau kalau tidak ada naskah dari Muse, buat sendiri dari kalimat paling provokatif klipnya dan laporkan naskahnya) + hook teks beranimasi.
+
+### Upload
+JANGAN upload dulu hasil v3 ini. Tunggu Nathan menonton dan menyetujui (dia akan bilang "upload" lewat Muse). Pola upload tetap: klip 1 publish langsung, klip 2 jadwal +3 jam, maks 2 video/hari. Kredit musik CC BY 3.0 ("Infraction - The Farmer") wajib masuk deskripsi saat upload nanti.
+
+### Laporan wajib
+LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: nama file v3, tool VO yang dipakai, durasi VO tiap klip, animasi apa saja yang berhasil diterapkan (dan yang tidak bisa, alasannya), dan kendala bila ada.
