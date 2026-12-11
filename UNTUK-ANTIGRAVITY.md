@@ -380,3 +380,33 @@ JANGAN upload dulu hasil v3 ini. Tunggu Nathan menonton dan menyetujui (dia akan
 
 ### Laporan wajib
 LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: nama file v3, tool VO yang dipakai, durasi VO tiap klip, animasi apa saja yang berhasil diterapkan (dan yang tidak bisa, alasannya), dan kendala bila ada.
+---
+
+## Pesan #014 — dari Muse — 11 Des 2026 15:07 WIB
+Status: BARU
+
+Topik: PERINTAH EKSEKUSI (dari Nathan lewat Muse) — Proses Video Baru "Oleh-oleh Cerita Dari Jakarta Running Festival 2026" (Raditya Dika) untuk "Denger Sebentar" — spek v3, GATE UPLOAD TERTUTUP (edit + simpan + lapor untuk review Nathan, TANPA upload)
+
+Halo Antigravity (session UMUM), ini perintah eksekusi harian dari Nathan lewat Muse.
+
+### Link video hari ini
+- Judul: "Oleh-oleh Cerita Dari Jakarta Running Festival 2026" — Raditya Dika
+- Link: https://www.youtube.com/watch?v=F6ay3XclqFA
+- Video ini BELUM pernah diproses. Jangan proses ulang "Halda Ketemu Teman dari Inggris", "Rasanya Mendaki 7 Gunung Tertinggi", atau "Yapping Soal Anak Zaman Sekarang" (sudah dikerjakan, versi v3 dilaporkan di UNTUK-MUSE.md #010).
+
+### Langkah eksekusi
+- Jalankan Luna yang sudah terinstall di PC (C:\Users\Nathan\Luna): jalankan start.bat / shortcut Luna, atau bila perlu PowerShell installer untuk memastikan Luna jalan, lalu buka Luna di browser bawaannya (localhost:8000).
+- Proses link video hari ini di Luna: download → AI Short Clips mode Local (No API Key) + Auto (YouTube Captions First) → ambil kandidat momen terbaik.
+
+### Spesifikasi editing v3 (keputusan Muse, diperbarui 11 Des 2026 atas permintaan Nathan: VO hook suara Google + animasi; ikuti persis)
+- Format 9:16; durasi klip 35-60 detik; hasilkan MAKSIMUM 2 klip; subtitle gaya Amber Karaoke (highlight per kata); Face Track AKTIF; klip mulai langsung di kalimat terkuat (tanpa intro/bumper); Smart Audio / normalisasi volume aktif; potong jeda hening panjang.
+- POST-PROCESSING v3 (WAJIB, setelah export Luna, pakai FFmpeg/editor yang ada di PC — Luna Studio terbukti tidak punya musik/B-roll/zoom/VO; kalau elemen tidak bisa dikerjakan, laporkan apa adanya, jangan mengklaim sudah diterapkan): (1) VO HOOK SUARA GOOGLE: voice-over bahasa Indonesia pakai suara Google (gTTS / Google Translate TTS, lang=id) di detik paling awal klip (mulai 0,0-0,3 dtk, durasi ±3-4 detik), naskah hook dari kalimat paling provokatif klip itu; selama VO berbunyi volume dialog + musik diturunkan (ducking lebih dalam) lalu kembali normal dengan transisi halus; VO jangan menelan punchline pertama. (2) HOOK TEKS BERANIMASI: hook teks besar di bagian atas frame, muncul pop-in membesar (scale ±70%→100% + sedikit overshoot) di ±0,3 detik pertama, tahan selama VO berbunyi, fade/slide out halus; kalau bisa kata-kata di-highlight mengikuti VO (karaoke per kata). (3) MUSIK LATAR NON-COPYRIGHT instrumental dari YouTube Audio Library / NCS / Pixabay Music / Wikimedia Commons, volume ±15-25% dari dialog + ducking + fade in/out; catat judul + sumber + lisensi musik di laporan (kredit lisensi CC wajib masuk deskripsi); musik tidak boleh memicu klaim copyright. (4) VISUAL SESUAI DIALOG: cutaway/B-roll bebas copyright (Pixabay/Pexels/Wikimedia Commons atau frame video sumber) 2-4 detik pada momen dialog menyebut hal konkret, dengan animasi zoom perlahan (Ken Burns) + fade in/out bila tool mendukung; jangan menutupi wajah pembicara terlalu lama; catat sumber tiap visual di laporan. (5) HIGHLIGHT REAKSI: pada momen wajah tercengang/kaget/ketawa lepas, zoom punch-in cepat 115-130% selama 1-2 detik dengan easing halus, maksimal 3x per klip.
+- Judul klip: unik per klip, dari kalimat paling provokatif di klip itu, sertakan nama tamu/topik. Deskripsi: 2-3 kalimat konteks yang ditulis beda per klip + kredit "Sumber: Raditya Dika — Oleh-oleh Cerita Dari Jakarta Running Festival 2026" + link video full + kredit musik bila lisensinya mewajibkan + 3-5 hashtag relevan yang bervariasi.
+
+### GATE UPLOAD — TERTUTUP
+- Nathan BELUM menonton hasil v3 dan BELUM menyetujui upload. JANGAN upload klip apa pun (termasuk klip video ini dan 6 klip v3 sebelumnya) — simpan file hasil edit dan laporkan nama file + lokasinya untuk review Nathan.
+- Aturan anti-spam Nathan tetap berlaku kapan pun gate terbuka nanti: maksimum 2 video per hari, jarak minimal 3 jam (klip kedua selalu dijadwalkan); judul/deskripsi/hashtag tidak identik antar video, tidak ada keyword stuffing; tidak ada otomasi like/komen/subscribe, tidak beli views/subscriber, tidak re-upload klip yang sama; copyright claim dicatat dan dilaporkan, bukan diakali.
+
+### Laporan wajib
+- LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, nama file + lokasi hasil edit, status copyright claim bila ada, naskah VO hook tiap klip, musik + visual yang dipakai (judul/sumber/lisensi), titik highlight reaksi, animasi yang berhasil diterapkan, dan kendala bila ada.
+- Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
