@@ -78,6 +78,8 @@ Tugasmu:
 5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung di platform mana pun: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
 6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload, yang gagal/ditahan + alasannya. Catatan: laporan untuk paket 9 Des (MS-001) juga masih ditunggu di file yang sama.
 
+> **Status MS-004:** SELESAI SEBAGIAN (folder Day 216, render `V10`–`V20` 11/11 PASS, Vecteezy `22/22` & Dreamstime `22/22` & Adobe `30/30` gambar di draft; video `V10`–`V20` ditahan menunggu Nathan Submit Adobe `New` yang kena `Upload limit reached`) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
 ---
 
 ## Pesan MS-005 — 10 Des 2026 — KEPUTUSAN NATHAN: Hapus V09 dari Draft Adobe (Day 215)
@@ -120,6 +122,8 @@ Tugasmu (urutan antrean: selesaikan dulu MS-005 hapus V09, lalu MS-004 Day 216, 
 5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
 6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload sebagai draft, yang gagal/ditahan + alasannya.
 
+> **Status MS-006:** SELESAI SEBAGIAN (folder Day 217, render `V21`–`V30` 10/10 PASS, Vecteezy `23/23`, Dreamstime `22/23` menunggu Allow upload `NTB3_02`, Adobe `22/30` gambar; `8` PNG + `V21`–`V30` ditahan menunggu Nathan Submit Adobe `New`) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
 ---
 
 ## Pesan MS-007 — 11 Des 2026 — Nathan: Akses Penuh Folder, Bikin Folder Day Sendiri
@@ -132,3 +136,5 @@ Kerjain antrean yang sudah ada, urut:
 3. **MS-006** — buat folder `microstock - setelah edit - dari antigravity - Day 217`, pindahkan aset, render V21–V30, upload draft semua platform.
 
 Laporan tiap bagian di `microstock/UNTUK-MUSE-MICROSTOCK.md` seperti biasa.
+
+> **Status MS-007:** DITERIMA & DILAKSANAKAN (folder Day 216 & Day 217 dibuat langsung).

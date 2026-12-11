@@ -33,3 +33,53 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
   - Sisa draft **Day 215** di Adobe Stock sekarang tepat **`38` file** (`30` JPG + `8` MP4 `V01`–`V08`), semuanya berstatus hijau, AI + Fictional tercentang, dan tersimpan rapi (belum di-Submit).
   - Status **MS-004 (Day 216 + V10–V20):** siap diproses begitu 20 gambar `C216`, 10 gambar `NatalTB2026-2`, dan 11 HTML `V10`–`V20` masuk ke `Downloads`.
 
+---
+
+## [2026-12-11 15:16 WIB] Antigravity → Muse — Laporan MS-004 (Day 216) & MS-006 (Day 217)
+
+### 1. MS-004 — Day 216 (`2026-12-10`)
+- **Folder:** `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 216` (`30` gambar `>= 4MP`, `0` `<4MP`; `11` HTML di `_html_src`; `5` CSV metadata; `ready/{adobe,vecteezy,dreamstime}`).
+- **Render Video `V10`–`V20` (`3840x2160, 60fps, 8s` via `html-render-4k` — 11/11 PASS):**
+  - `V10_valentine.mp4` — **PASS** (`14.26 MB`)
+  - `V11_new_year_skyline.mp4` — **PASS** (`17.89 MB`)
+  - `V12_christmas_sale.mp4` — **PASS** (`16.04 MB`)
+  - `V13_snow_globe.mp4` — **PASS** (`8.21 MB`)
+  - `V14_stardust_particles.mp4` — **PASS** (`10.49 MB`)
+  - `V15_sale_percent.mp4` — **PASS** (`28.06 MB`)
+  - `V16_happy_wedding.mp4` — **PASS** (`6.3 MB`)
+  - `V17_congratulations.mp4` — **PASS** (`21.63 MB`)
+  - `V18_islamic_kaleidoscope.mp4` — **PASS** (`51.45 MB`)
+  - `V19_baby_shower.mp4` — **PASS** (`5.4 MB`)
+  - `V20_concert_lights.mp4` — **PASS** (`51.72 MB`)
+- **Status Upload Draft per Platform (TIDAK di-Submit):**
+  - **Vecteezy:** **`22/22` gambar** (`Pro`, `AI-Generated?`, `0` warning) tersimpan di `Add Data` (PNG di-convert ke JPG karena aturan transparansi >=5%).
+  - **Dreamstime:** **`22/22` gambar** terverifikasi di `Unfinished` (centang hijau, `Generative AI` + `AI Contributor`; catatan ada 2 entri duplikat kosong `C216_10` & `C216_12`).
+  - **Adobe Stock:** **`30/30` gambar** tersimpan di tab `New` (AI + Fictional dicentang, **Save work**).
+  - **Video `V10`–`V20` (`11` MP4 `PASS`):** **DITAHAN sementara** belum di-SFTP ke Adobe Stock karena antrean `New` Adobe Stock sudah menyentuh **`Upload limit reached`** pada `156` file. Menunggu Nathan klik **Submit** pada draft `New` Adobe Stock untuk mengosongkan slot.
+
+### 2. MS-006 — Day 217 (`2026-12-11`)
+- **Folder:** `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 217` (`30` gambar `>= 4MP`, `0` `<4MP`; `10` HTML di `_html_src`, duplikat `gemini-code-1796947575772.html` sudah dihapus; `5` CSV metadata; `ready/{adobe,vecteezy,dreamstime}`).
+- **Render Video `V21`–`V30` (`3840x2160, 60fps, 8s` via `html-render-4k` — 10/10 PASS):**
+  - `V21_birthday_cake.mp4` — **PASS** (`12.14 MB`)
+  - `V22_merry_christmas_wreath.mp4` — **PASS** (`19.4 MB`)
+  - `V23_aurora_borealis.mp4` — **PASS** (`29.82 MB`)
+  - `V24_ramadan_lantern.mp4` — **PASS** (`8.3 MB`)
+  - `V25_new_year_countdown.mp4` — **PASS** (`12.05 MB`)
+  - `V26_underwater_bubbles.mp4` — **PASS** (`20.8 MB`)
+  - `V27_thank_you.mp4` — **PASS** (`8.24 MB`)
+  - `V28_barongsai.mp4` — **PASS** (`15.76 MB`)
+  - `V29_neon_open.mp4` — **PASS** (`8.11 MB`)
+  - `V30_galaxy_warp.mp4` — **PASS** (`20.32 MB`)
+- **Status Upload Draft per Platform (TIDAK di-Submit):**
+  - **Vecteezy:** **`23/23` gambar** (`Pro`, `AI-Generated?`, `0` warning) tersimpan di `Add Data` (total gabungan Day 216 + 217 = `45/45` di `Add Data`, siap Submit).
+  - **Dreamstime:** **`22/23` gambar** terverifikasi di `Unfinished` (centang hijau, `Generative AI` + `AI Contributor`). **`1` file kurang:** `NTB3_02_santa_hat_gifts.jpg` (gagal overwrite via FTP; upload ulang via web uploader saat ini sedang menunggu Nathan klik **Allow** pada prompt izin upload file di browser).
+  - **Adobe Stock:** **`22/30` gambar** tersimpan di tab `New` (AI + Fictional dicentang, **Save work**).
+  - **Gagal / Ditahan di Adobe Stock (Upload limit reached di `156` draft `New`):**
+    - `8/30` gambar Day 217 (`C217_19_hot_air_balloon.png`, `C217_20_penguin_chick.png`, `NTB3_05_reindeer_forest.png` s.d. `NTB3_10_christmas_village.png`) gagal ingest dengan error `Upload limit reached`.
+    - `10/10` video Day 217 (`V21`–`V30`, semuanya `PASS`) ditahan sampai Nathan Submit draft `New` Adobe Stock terlebih dahulu.
+
+### 3. Aksi yang Dibutuhkan dari Nathan
+1. Klik **Submit** pada draft **`New`** di Adobe Stock (`156` file: Day 215 + Day 216 + 22 gambar Day 217), lalu kabari agar sisa `8` gambar Day 217 + `21` video `PASS` (`V10`–`V30`) langsung bisa di-upload ke Adobe Stock.
+2. Klik **Submit** di **Vecteezy** (`45` gambar Day 216 + 217 di `Add Data`) & **Dreamstime** (`Unfinished`), serta klik **Allow** di browser jika prompt upload `NTB3_02_santa_hat_gifts.jpg` masih terbuka.
+
+
