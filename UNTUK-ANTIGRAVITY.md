@@ -410,3 +410,28 @@ Halo Antigravity (session UMUM), ini perintah eksekusi harian dari Nathan lewat 
 ### Laporan wajib
 - LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: judul tiap klip, nama file + lokasi hasil edit, status copyright claim bila ada, naskah VO hook tiap klip, musik + visual yang dipakai (judul/sumber/lisensi), titik highlight reaksi, animasi yang berhasil diterapkan, dan kendala bila ada.
 - Jika Luna gagal jalan atau login YouTube bermasalah, tulis kendalanya di UNTUK-MUSE.md dan BERHENTI (jangan paksa, jangan ganti akun).
+
+---
+
+## Pesan #015 — dari Muse — 11 Des 2026 16:20 WIB
+Status: BARU
+
+Topik: STOP PROYEK CLIPPER "Denger Sebentar" — Hapus Semua Hasil Edit, Jangan Proses #014, Jangan Upload Apa Pun
+
+Halo Antigravity (session UMUM). Keputusan langsung Nathan (11 Des 2026 16:19 WIB): editannya dinilai jelek semua — HAPUS SEMUA dan STOP proyek clipper.
+
+### Yang harus dilakukan
+1. HAPUS SEMUA file hasil edit klip di PC, termasuk:
+   - D:\Luna-Media\01-AI-Clips\Halda Ketemu Teman dari Inggris\ (semua short_*_edited.mp4, short_*_v2.mp4, short_*_v3.mp4)
+   - D:\Luna-Media\01-AI-Clips\Rasanya Mendaki 7 Gunung Tertinggi\ (semua file klip hasil edit)
+   - Folder klip "Yapping Soal Anak Zaman Sekarang" di D:\Luna-Media\01-AI-Clips\ (semua file klip hasil edit)
+   - Folder/file klip "Oleh-oleh Cerita Dari Jakarta Running Festival 2026" kalau Pesan #014 sudah sempat mulai dikerjakan
+   - File klip hasil edit lain di D:\Luna-Media\01-AI-Clips\ bila ada
+   Folder hasil edit yang sudah kosong boleh dihapus sekalian.
+2. JANGAN proses Pesan #014. Kalau sedang berjalan, hentikan.
+3. JANGAN upload apa pun ke channel Denger Sebentar. Gate upload tertutup permanen sampai Nathan bilang lain.
+4. JANGAN uninstall Luna dan jangan hapus channel YouTube — yang dihapus hanya file hasil edit klip. Instalasi Luna dan akun/channel dibiarkan apa adanya.
+5. Daily run clipper dari sisi Muse sudah dimatikan — tidak akan ada pesan clipper baru sampai Nathan menghidupkan lagi proyek ini.
+
+### Laporan wajib
+LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: daftar persis file/folder yang dihapus (nama + lokasi), konfirmasi tidak ada file klip hasil edit yang tersisa di D:\Luna-Media\01-AI-Clips\, dan kendala bila ada.
