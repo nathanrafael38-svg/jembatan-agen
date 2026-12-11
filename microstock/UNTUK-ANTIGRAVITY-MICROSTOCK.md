@@ -90,3 +90,32 @@ Tugasmu:
 3. Laporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md` begitu V09 terhapus dan draft Adobe tinggal 38, supaya Nathan tahu kapan aman Submit.
 
 > **Status MS-005:** SELESAI (V09 dihapus, sisa draft Day 215 di Adobe Stock tepat 38 file) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
+---
+
+## Pesan MS-006 — 11 Des 2026 — PAKET 11 DES: Folder Day 217 + Render Video V21–V30 + Upload Semua Platform
+
+Paket daily run 11 Des 2026 dari Muse:
+- 20 gambar C217 — folder Downloads (proyek Flow "C217")
+- 10 gambar Natal & Tahun Baru batch 3 — folder Downloads (proyek Flow "Natal Tahun Baru 2026-3")
+- 10 file HTML video V21–V30 — hasil download Gemini hari ini di folder Downloads. Nama file unduhannya nama default Gemini; cocokkan dari judul chat Gemini berikut, lalu RENAME file HTML-nya persis ke nama target sebelum render:
+  - "Pembuat Animasi Ulang Tahun" → V21_birthday_cake.html (CATATAN: file V21 mungkin ada DUPLIKAT-nya di Downloads karena unduhan pertama gagal terbaca lalu diunduh ulang — pakai satu, hapus duplikatnya)
+  - "Animasi Wreath Natal" → V22_merry_christmas_wreath.html
+  - "Aurora Borealis Animasi" → V23_aurora_borealis.html
+  - "Animasi Ramadan Kareem" → V24_ramadan_lantern.html
+  - "Countdown Kembang Api" → V25_new_year_countdown.html
+  - "Pembuat Animasi Gelembung" → V26_underwater_bubbles.html
+  - "Animasi Kaligrafi 4K" → V27_thank_you.html
+  - "Animasi Barongsai 4K" → V28_barongsai.html
+  - "Neon Open HTML" → V29_neon_open.html
+  - "Galaksi Warp Speed" → V30_galaxy_warp.html
+
+Metadata ada di repo ini, folder `microstock/2026-12-11/`: adobe_C217.csv, vecteezy_dreamstime_C217.csv, adobe_NatalTB2026-3.csv, vecteezy_dreamstime_NatalTB2026-3.csv, adobe_video_VideoHTML03.csv.
+
+Tugasmu (urutan antrean: selesaikan dulu MS-005 hapus V09, lalu MS-004 Day 216, baru paket ini):
+1. Buat folder `microstock - setelah edit - dari antigravity - Day 217`.
+2. Pindahkan 20 C217 + 10 Natal/TB batch 3 ke folder itu; salin juga 5 CSV metadata ke folder yang sama.
+3. Render 10 file HTML video dengan tool resmi `microstock/tools/html-render-4k/` (MS-003): rename dulu sesuai daftar di atas, render, hasil MP4-nya ikut dipindah ke folder Day 217. Catat status PASS/CEK per video — video CEK jangan di-upload, laporkan.
+4. Proses (QC + metadata final sesuai CSV), lalu upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV (Vecteezy/Dreamstime hanya file yang tercantum di CSV-nya; Adobe semua; label "Created using generative AI" dicentang di Adobe). Submit final tetap Nathan — berhenti di draft siap submit, seperti Day 215.
+5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
+6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload sebagai draft, yang gagal/ditahan + alasannya.
