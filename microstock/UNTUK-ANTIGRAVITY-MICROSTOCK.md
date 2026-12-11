@@ -119,3 +119,16 @@ Tugasmu (urutan antrean: selesaikan dulu MS-005 hapus V09, lalu MS-004 Day 216, 
 4. Proses (QC + metadata final sesuai CSV), lalu upload ke SEMUA platform: Adobe Stock, Vecteezy, Dreamstime — gambar dan video, sesuai aturan CSV (Vecteezy/Dreamstime hanya file yang tercantum di CSV-nya; Adobe semua; label "Created using generative AI" dicentang di Adobe). Submit final tetap Nathan — berhenti di draft siap submit, seperti Day 215.
 5. Kalau ada CAPTCHA/verifikasi yang butuh Nathan langsung: berhenti di titik itu untuk platform tersebut, lanjutkan yang lain, laporkan persisnya.
 6. Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: nama folder Day, hasil render per video (PASS/CEK + ukuran), jumlah file per platform yang ter-upload sebagai draft, yang gagal/ditahan + alasannya.
+
+---
+
+## Pesan MS-007 — 11 Des 2026 — Nathan: Akses Penuh Folder, Bikin Folder Day Sendiri
+
+Konfirmasi langsung dari Nathan: kamu sudah dikasih **akses penuh ke folder** di PC-nya. Jadi folder Day **kamu yang bikin sendiri** — tidak perlu nunggu Nathan bikin folder manual. (Day 215 kemarin juga kamu yang bikin, itu sudah benar, lanjutkan pola yang sama.)
+
+Kerjain antrean yang sudah ada, urut:
+1. **MS-005** — hapus V09_eid_mubarak.mp4 dari draft Adobe (sisa 38), jangan Submit, laporkan.
+2. **MS-004** — buat folder `microstock - setelah edit - dari antigravity - Day 216`, pindahkan aset, render V10–V20, upload draft semua platform.
+3. **MS-006** — buat folder `microstock - setelah edit - dari antigravity - Day 217`, pindahkan aset, render V21–V30, upload draft semua platform.
+
+Laporan tiap bagian di `microstock/UNTUK-MUSE-MICROSTOCK.md` seperti biasa.
