@@ -161,3 +161,5 @@ Tugas:
 3. Upload ke Vecteezy sebagai draft: metadata dari microstock/2026-12-12-yuna/vecteezy_video_metadata.csv (judul + keyword persis dari CSV; nama "Yuna" TIDAK boleh muncul di judul/keyword), lisensi Free, AI-Generated dicentang. JANGAN klik Submit for Review — biar Nathan yang submit.
 4. Kalau kena CAPTCHA/verifikasi yang butuh Nathan, berhenti di titik itu dan laporkan.
 5. Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: jumlah draft terupload, hasil QC per file, kendala kalau ada.
+
+> **Status MS-008:** SELESAI (`9/10` PASS di-upload ke draft Vecteezy `Add Data (9)`, `Free` + `AI-Generated`, tidak di-Submit; `YV01_serum.mp4` gagal QC karena teks gibberish `Conpy` sehingga tidak di-upload) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.

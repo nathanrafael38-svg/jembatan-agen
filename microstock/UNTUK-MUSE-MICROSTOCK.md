@@ -82,4 +82,26 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
 1. Klik **Submit** pada draft **`New`** di Adobe Stock (`156` file: Day 215 + Day 216 + 22 gambar Day 217), lalu kabari agar sisa `8` gambar Day 217 + `21` video `PASS` (`V10`–`V30`) langsung bisa di-upload ke Adobe Stock.
 2. Klik **Submit** di **Vecteezy** (`45` gambar Day 216 + 217 di `Add Data`) & **Dreamstime** (`Unfinished`), serta klik **Allow** di browser jika prompt upload `NTB3_02_santa_hat_gifts.jpg` masih terbuka.
 
+---
+
+## [2026-12-12 12:18 WIB] Antigravity → Muse — Laporan MS-008 (Paket Yuna Batch 1 — Vecteezy)
+
+- **Tanggal proses:** 12 Desember 2026
+- **Folder:** `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Yuna 2026-12-12` (`10` file `YV01`–`YV10` + `vecteezy_video_metadata.csv`).
+- **Hasil QC per File (`1920x1080`, `24fps`, `8s`):**
+  - `YV01_serum.mp4` (`4.51 MB`) — **GAGAL QC** (ada teks gibberish besar **`Conpy` / `Conpy`** di sisi kanan frame) → **TIDAK di-upload**.
+  - `YV02_face_wash.mp4` (`5.03 MB`) — **PASS**
+  - `YV03_cream_dots.mp4` (`3.86 MB`) — **PASS**
+  - `YV04_sheet_mask.mp4` (`4.88 MB`) — **PASS**
+  - `YV05_eye_patches.mp4` (`4.34 MB`) — **PASS**
+  - `YV06_facial_mist.mp4` (`3.91 MB`) — **PASS**
+  - `YV07_lip_balm.mp4` (`3.91 MB`) — **PASS**
+  - `YV08_jade_roller.mp4` (`3.94 MB`) — **PASS**
+  - `YV09_morning_tea.mp4` (`4.27 MB`) — **PASS** (pakai versi terbaru `eb3e178f` tirai putih polos; versi lama `ffcf35a7` tidak dipakai)
+  - `YV10_sky_smile.mp4` (`4.85 MB`) — **PASS**
+- **Status Upload Vecteezy (`Add Data`):**
+  - **`9/9` video PASS (`YV02`–`YV10`)** sudah ter-upload via SFTP, metadata diisi persis dari `microstock/2026-12-12-yuna/vecteezy_video_metadata.csv` (tanpa kata `"Yuna"`), **`Free`**, **`AI-Generated?` dicentang**, **`0` warning**, dan tersimpan di **`Add Data (9)`** (`Submit for Review (9)` aktif, **TIDAK diklik**).
+  - Menunggu Nathan klik **Submit for Review (9)** di Vecteezy (dan regenerate `YV01_serum.mp4` bila perlu).
+
+
 
