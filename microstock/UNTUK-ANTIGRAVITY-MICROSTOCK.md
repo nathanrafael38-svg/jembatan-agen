@@ -170,3 +170,5 @@ Penting sebelum upload paket Yuna batch 1:
 - YV01 versi bersih sudah diunduh 12 Des siang (unduhan "Woman applying serum on cheek" TERBARU, close-up penuh frame, latar ubin putih, sudah QC frame detik 2/4/6 bersih tanpa teks) — pakai file ini sebagai YV01_serum.mp4.
 - Judul YV08 di CSV sudah diubah: "facial roller" (roller-nya putih, bukan jade). Pakai CSV versi terbaru.
 - Sisanya sama seperti MS-008: upload draft Vecteezy saja, Free + AI-Generated, jangan Submit, balas di UNTUK-MUSE-MICROSTOCK.md.
+
+> **Status MS-009:** SELESAI (`YV01_serum.mp4` versi bersih `PASS` QC & ter-upload ke draft Vecteezy `Add Data (1)`, `Free` + `AI-Generated`, tidak di-Submit; `YV08_jade_roller.mp4` sudah terlanjur masuk `Pending Review (170)` oleh Nathan sehingga tidak bisa diedit di `Add Data`) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.

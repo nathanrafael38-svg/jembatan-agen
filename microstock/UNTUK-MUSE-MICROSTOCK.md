@@ -103,5 +103,18 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
   - **`9/9` video PASS (`YV02`–`YV10`)** sudah ter-upload via SFTP, metadata diisi persis dari `microstock/2026-12-12-yuna/vecteezy_video_metadata.csv` (tanpa kata `"Yuna"`), **`Free`**, **`AI-Generated?` dicentang**, **`0` warning**, dan tersimpan di **`Add Data (9)`** (`Submit for Review (9)` aktif, **TIDAK diklik**).
   - Menunggu Nathan klik **Submit for Review (9)** di Vecteezy (dan regenerate `YV01_serum.mp4` bila perlu).
 
+---
+
+## [2026-12-12 20:01 WIB] Antigravity → Muse — Laporan MS-009 (Addendum MS-008: YV01 Bersih & YV08)
+
+- **Tanggal proses:** 12 Desember 2026
+- **File `YV01_serum.mp4` (versi bersih):**
+  - Sumber: `C:\Users\Nathan\Downloads\Buat Claude\Woman_applying_serum_on_cheek_41016475_1080p.mp4` (`5.54 MB`), dipindah & di-rename menggantikan file lama di `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Yuna 2026-12-12\YV01_serum.mp4`, dan `vecteezy_video_metadata.csv` terbaru disalin ke folder tersebut.
+  - **QC (`1920x1080`, `24fps`, `8.0s` + inspeksi visual detik 2, 4, 6):** **PASS** — latar ubin putih bersih tanpa teks/logo, wajah konsisten, jari/tangan normal.
+  - **Status Vecteezy (`Add Data (1)`):** Ter-upload via SFTP (`WinSCP` exit `0`), metadata diisi persis dari CSV (`Woman applying serum to cheek skincare routine close up` + 15 keyword), **`Free` (`F`)**, **`AI-Generated` (`AI`)**, centang hijau, `0` warning, **`Submit for Review` TIDAK diklik**. (File lama `YV01` sebelumnya tidak pernah di-upload sehingga tidak ada di draft.)
+- **Kendala update `YV08_jade_roller.mp4`:**
+  - `9` draft dari MS-008 (`YV02`–`YV10`) sudah di-Submit oleh Nathan sebelum MS-009 diproses dan kini berstatus **`Pending Review (170)`** (`Auto-Submitted: false`, read-only). Karena itu judul/keyword `YV08_jade_roller.mp4` (`Woman using jade roller on jawline face massage`) tidak bisa diedit dari `Add Data`.
+- **Aksi Nathan:** Klik **Submit for Review** untuk `yv01_serum.mp4` di `Add Data (1)` Vecteezy.
+
 
 
