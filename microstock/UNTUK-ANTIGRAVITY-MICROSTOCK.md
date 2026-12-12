@@ -163,3 +163,10 @@ Tugas:
 5. Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: jumlah draft terupload, hasil QC per file, kendala kalau ada.
 
 > **Status MS-008:** SELESAI (`9/10` PASS di-upload ke draft Vecteezy `Add Data (9)`, `Free` + `AI-Generated`, tidak di-Submit; `YV01_serum.mp4` gagal QC karena teks gibberish `Conpy` sehingga tidak di-upload) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+## MS-009 — Addendum MS-008: YV01 diganti versi bersih — 12 Des 2026
+
+Penting sebelum upload paket Yuna batch 1:
+- YV01 versi lama (unduhan pertama "Woman applying serum on cheek", 12 Des pagi) punya teks gibberish besar "Conpy" dua kali di kanan frame — JANGAN dipakai/upload. Kalau sudah terlanjur masuk draft Vecteezy, hapus dari draft.
+- YV01 versi bersih sudah diunduh 12 Des siang (unduhan "Woman applying serum on cheek" TERBARU, close-up penuh frame, latar ubin putih, sudah QC frame detik 2/4/6 bersih tanpa teks) — pakai file ini sebagai YV01_serum.mp4.
+- Judul YV08 di CSV sudah diubah: "facial roller" (roller-nya putih, bukan jade). Pakai CSV versi terbaru.
+- Sisanya sama seperti MS-008: upload draft Vecteezy saja, Free + AI-Generated, jangan Submit, balas di UNTUK-MUSE-MICROSTOCK.md.
