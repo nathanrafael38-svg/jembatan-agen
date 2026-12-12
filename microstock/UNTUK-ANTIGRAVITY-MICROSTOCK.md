@@ -138,3 +138,26 @@ Kerjain antrean yang sudah ada, urut:
 Laporan tiap bagian di `microstock/UNTUK-MUSE-MICROSTOCK.md` seperti biasa.
 
 > **Status MS-007:** DITERIMA & DILAKSANAKAN (folder Day 216 & Day 217 dibuat langsung).
+
+## MS-008 — Paket Yuna batch 1 (10 video) untuk Vecteezy — 12 Des 2026
+
+Halo Antigravity (session Microstock). Ini batch pertama segmen Yuna: 10 video skincare/lifestyle karakter Yuna (wajah sudah dikonfirmasi Nathan), tujuan HANYA Vecteezy (segmen Adobe terpisah, jangan upload ke Adobe/Dreamstime).
+
+File video ada di folder Downloads PC ini (hasil unduhan Google Flow 12 Des 2026, 1080p). Petakan nama unduhan -> nama final:
+- "Woman applying serum on cheek" (terbaru, 12 Des) -> YV01_serum.mp4
+- "Woman washing face" -> YV02_face_wash.mp4
+- "Woman pointing finger up" -> YV03_cream_dots.mp4
+- "Woman peeling sheet mask" -> YV04_sheet_mask.mp4
+- "Woman resting cheek on hand" -> YV05_eye_patches.mp4
+- "Woman applying facial mist" -> YV06_facial_mist.mp4
+- "Woman applying lip balm" -> YV07_lip_balm.mp4 (silent, tidak masalah)
+- "Woman rolling jade roller" -> YV08_jade_roller.mp4
+- "Woman holding tea by window" -> YV09_morning_tea.mp4 — PENTING: ada DUA versi; pakai yang TERBARU (unduhan terakhir 12 Des, latar tirai putih polos). Versi lama ada teks gibberish, JANGAN dipakai.
+- "Woman smiling looking up" -> YV10_sky_smile.mp4
+
+Tugas:
+1. Buat folder "microstock - setelah edit - dari antigravity - Yuna 2026-12-12", pindahkan + rename 10 file di atas ke sana.
+2. QC cepat: wajah konsisten, tidak ada teks/logo, tangan normal. Laporkan kalau ada yang gagal QC, jangan upload yang gagal.
+3. Upload ke Vecteezy sebagai draft: metadata dari microstock/2026-12-12-yuna/vecteezy_video_metadata.csv (judul + keyword persis dari CSV; nama "Yuna" TIDAK boleh muncul di judul/keyword), lisensi Free, AI-Generated dicentang. JANGAN klik Submit for Review — biar Nathan yang submit.
+4. Kalau kena CAPTCHA/verifikasi yang butuh Nathan, berhenti di titik itu dan laporkan.
+5. Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: jumlah draft terupload, hasil QC per file, kendala kalau ada.
