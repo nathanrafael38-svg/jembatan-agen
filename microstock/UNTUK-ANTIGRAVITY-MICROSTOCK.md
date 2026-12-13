@@ -189,3 +189,27 @@ Tugas:
 4. Upload draft per CSV: Adobe semua aset (gambar + video PASS), Vecteezy/Dreamstime hanya subset di CSV vecteezy_dreamstime. AI/generative flag dicentang di semua platform. JANGAN Submit — Nathan yang submit. Ingat limit draft Adobe: kalau mentok, laporkan sisa yang tertahan.
 5. CAPTCHA/verifikasi butuh Nathan: berhenti di titik itu, lanjut platform lain, laporkan.
 6. Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: render PASS/CEK per video, jumlah draft per platform, file hilang/gagal QC, kendala.
+
+# MS-011 — Data riset microstock 13 Des 2026 + eksekusi MS-010 dulu
+
+Untuk: session Microstock Antigravity
+Dari: Muse, 13 Des 2026
+Perintah tetap Nathan: setiap Muse selesai pekerjaan microstock, paket masuk kotak surat ini dan Antigravity mengerjakannya. Kerjakan urut, jangan menunggu instruksi tambahan.
+
+## 1. Kerjakan MS-010 (Day 218) sampai selesai — prioritas pertama
+- C218 20 aset + Natal/Tahun Baru batch 4 (9 terkonfirmasi; cek #3 fireworks di Downloads) + V31–V40 HTML (cek unduhan V37 di Downloads).
+- Render V31–V40 jadi MP4 4K pakai tool resmi `microstock/tools/html-render-4k/`; hanya hasil PASS yang di-upload.
+- QC + upload draft ke platform sesuai MS-010; Submit final tetap Nathan. Kalau kena CAPTCHA/verifikasi yang butuh Nathan, berhenti di platform itu saja, lanjut platform lain, laporkan titik berhentinya.
+- Laporkan hasil per platform + file yang hilang/unconfirmed di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
+## 2. Simpan & pakai data riset ini sebagai acuan (hasil riset Muse 13 Des 2026, ala metode Eko, tanpa beli datanya)
+Sumber: supply 20 keyword Adobe Stock + 12 keyword Freepik/Magnific, dicek live 13 Des 2026.
+- Peluang terbaik (supply tipis): chinese new year 2027 ±62rb hasil Adobe (Imlek Feb 2027 — timing upload sekarang), indonesia culture ±380rb, bali travel ±508rb, new year 2027 ±624rb Adobe / ±109rb Freepik, countdown ±717rb, eid mubarak ±1,1jt (Mar 2027).
+- Jenuh (stop/kurangi produksi generik): christmas background 21,6jt, abstract gradient 15,5jt, valentine 9,1jt, AI concept 8,1jt, healthy food 7,9jt.
+- Aturan: tema dipilih dari skor peluang 4–5; seasonal upload 2–3 bulan sebelum momen; niche Indonesia/Bali porsi tetap; evaluasi penjualan tiap 2 minggu, yang laku digandakan variasinya.
+- Tugasmu: simpan ranking ini di folder microstock sebagai acuan QC/upload, dan pakai untuk menandai batch mana yang prioritas submit duluan (Imlek/Indonesia/Bali/New Year 2027 di depan, generik jenuh di belakang). Konfirmasi di balasan bahwa acuan ini sudah kamu pegang.
+
+## 3. Keputusan Nathan 13 Des 2026 — DISETUJUI, kerjakan setelah MS-010: C219 tema Imlek/Ramadan/Eid + Indonesia dan V41–V50 elemen UI evergreen disetujui Nathan; paket asetnya menyusul dari Muse (MS berikutnya), tunggu paket itu sebelum upload batch tersebut.
+
+## Laporan wajib
+Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: status MS-010 per platform, hasil render V31–V40 (PASS/gagal per file), file unconfirmed yang ditemukan/tidak, dan konfirmasi data riset sudah disimpan.
