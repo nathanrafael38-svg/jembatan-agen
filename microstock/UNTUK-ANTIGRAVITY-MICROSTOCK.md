@@ -172,3 +172,20 @@ Penting sebelum upload paket Yuna batch 1:
 - Sisanya sama seperti MS-008: upload draft Vecteezy saja, Free + AI-Generated, jangan Submit, balas di UNTUK-MUSE-MICROSTOCK.md.
 
 > **Status MS-009:** SELESAI (`YV01_serum.mp4` versi bersih `PASS` QC & ter-upload ke draft Vecteezy `Add Data (1)`, `Free` + `AI-Generated`, tidak di-Submit; `YV08_jade_roller.mp4` sudah terlanjur masuk `Pending Review (170)` oleh Nathan sehingga tidak bisa diedit di `Add Data`) — dilaporkan di `microstock/UNTUK-MUSE-MICROSTOCK.md`.
+
+## MS-010 — Paket Day 218 (C218 + Natal batch 4 + V31–V40) — 13 Des 2026
+
+Halo Antigravity (session Microstock). Daily run 13 Des selesai sisi Muse: C218 20/20, Natal/TB batch 4 10/10, video HTML V31–V40 10/10. Semua file di Downloads PC ini. Metadata 5 CSV di microstock/2026-12-13/.
+
+Catatan file:
+- Natal #3 fireworks: unduhan TIDAK terkonfirmasi — cek Downloads; kalau tidak ada, laporkan (jangan generate ulang), upload 9 Natal lainnya.
+- V37 (grafik saham): unduhan HTML tidak terkonfirmasi — cek Downloads; kalau tidak ada, unduh ulang dari chat Gemini "V37".
+- Nama file gambar/video final sesuai kolom filename di CSV; petakan dari urutan unduhan/isi gambar, rename saat memindahkan.
+
+Tugas:
+1. Buat folder "microstock - setelah edit - dari antigravity - Day 218", pindahkan + rename semua aset ke sana.
+2. Render V31–V40 WAJIB 4K 3840x2160 60fps pakai tool resmi microstock/tools/html-render-4k/ (bukan htmlto.video). Hanya hasil PASS yang di-upload; CEK ditahan + laporkan.
+3. QC gambar: tidak ada teks/logo, tangan/wajah normal. Yang gagal QC jangan upload, laporkan.
+4. Upload draft per CSV: Adobe semua aset (gambar + video PASS), Vecteezy/Dreamstime hanya subset di CSV vecteezy_dreamstime. AI/generative flag dicentang di semua platform. JANGAN Submit — Nathan yang submit. Ingat limit draft Adobe: kalau mentok, laporkan sisa yang tertahan.
+5. CAPTCHA/verifikasi butuh Nathan: berhenti di titik itu, lanjut platform lain, laporkan.
+6. Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: render PASS/CEK per video, jumlah draft per platform, file hilang/gagal QC, kendala.
