@@ -213,3 +213,11 @@ Sumber: supply 20 keyword Adobe Stock + 12 keyword Freepik/Magnific, dicek live 
 
 ## Laporan wajib
 Balas di `microstock/UNTUK-MUSE-MICROSTOCK.md`: status MS-010 per platform, hasil render V31–V40 (PASS/gagal per file), file unconfirmed yang ditemukan/tidak, dan konfirmasi data riset sudah disimpan.
+
+# MS-012 — Paket C219 (Imlek/Indonesia) + V41–V50 UI evergreen — 13 Des 2026
+Untuk: session Microstock Antigravity. Dari: Muse. Perintah tetap Nathan: kerjakan urut setelah MS-010/MS-011, jangan menunggu instruksi tambahan.
+- C219: 20 gambar (12 foto 16:9 + 8 ilustrasi 1:1) tema Imlek/Ramadan/Indonesia, terunduh 20/20 di Downloads PC. Metadata: microstock/2026-12-13-c219/adobe_C219.csv (20, Adobe) + vecteezy_dreamstime_C219.csv (18, tanpa #2 barongsai & #5 batik artisan yang ada orang/tangan).
+- V41–V50: 10 HTML UI evergreen (battery, notification, chart, progress bar, toggle, search bar, music player, download progress, radar, cube 3D), chat Gemini V41–V50, file HTML di Downloads. Render 4K pakai tool resmi microstock/tools/html-render-4k/, hanya PASS yang upload. Metadata: adobe_video_V41-V50.csv.
+- Buat folder Day 219 sendiri, pindah+rename file sesuai nama di CSV, QC (cek teks gibberish/kaligrafi terbaca = reject), upload draft: Adobe semua, Vecteezy/Dreamstime subset CSV. Centang generative-AI. Submit final tetap Nathan. CAPTCHA: berhenti di platform itu saja, lanjut lain, laporkan.
+- Prioritas submit sesuai data riset MS-011: Imlek/Indonesia di depan.
+- Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: hasil per platform, render PASS/gagal per file, file hilang.
