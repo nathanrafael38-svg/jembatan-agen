@@ -33,3 +33,4 @@
 - 12 Des 2026 — MS-008: paket Yuna batch 1 (10 video) terkirim untuk Vecteezy; metadata di `microstock/2026-12-12-yuna/`; 
 - 12 Des 2026 — MS-009: addendum YV01 versi bersih terkirim (YV01 lama "Conpy" jangan dipakai; judul YV08 di CSV jadi "facial roller").
 
+- MS-010 Day 218 package sent 13 Dec 2026 awaiting pull
