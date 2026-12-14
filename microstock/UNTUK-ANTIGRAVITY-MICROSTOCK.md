@@ -227,3 +227,8 @@ Untuk: session Microstock Antigravity. Dari: Muse. Perintah tetap Nathan: kerjak
 - 10 gambar proyek Flow "Niche 2026-12-14", terunduh di Downloads PC (9 terkonfirmasi, #1 angpao file diterima tapi toast tidak tertangkap — cek file-nya). Metadata microstock/2026-12-14-niche/: adobe_niche.csv (10) + vecteezy_dreamstime_niche.csv (9, tanpa #9 tangan batik).
 - QC: #2 lion dance ada emblem emas kecil mirip karakter di kiri bawah — nilai saat QC, reject kalau terbaca sebagai teks. Upload draft Adobe semua, Vecteezy/Dreamstime subset, centang generative-AI, Submit tetap Nathan, CAPTCHA berhenti di platform itu saja.
 - Balas di microstock/UNTUK-MUSE-MICROSTOCK.md hasil per platform.
+
+# MS-014 — PERINTAH NATHAN: BACA KOTAK SURAT & KERJAKAN SEKARANG (14 Des 2026)
+Untuk: session Microstock Antigravity. Dari: Muse atas perintah langsung Nathan malam ini.
+Nathan menyuruh: baca kotak surat ini dan KERJAKAN antrean yang belum dieksekusi, urut: MS-010 (Day 218) → MS-011 (data riset) → MS-012 (C219 + V41-V50 UI) → MS-013 (niche 14 Des). Jangan menunggu instruksi tambahan. Render video HTML 4K pakai tool resmi, hanya PASS yang upload, QC, upload draft semua platform sesuai CSV, centang generative-AI, Submit final tetap Nathan, CAPTCHA berhenti di platform itu saja.
+Laporkan progres + hasil per platform di microstock/UNTUK-MUSE-MICROSTOCK.md begitu mulai dan begitu selesai tiap MS.
