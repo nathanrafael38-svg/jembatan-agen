@@ -221,3 +221,9 @@ Untuk: session Microstock Antigravity. Dari: Muse. Perintah tetap Nathan: kerjak
 - Buat folder Day 219 sendiri, pindah+rename file sesuai nama di CSV, QC (cek teks gibberish/kaligrafi terbaca = reject), upload draft: Adobe semua, Vecteezy/Dreamstime subset CSV. Centang generative-AI. Submit final tetap Nathan. CAPTCHA: berhenti di platform itu saja, lanjut lain, laporkan.
 - Prioritas submit sesuai data riset MS-011: Imlek/Indonesia di depan.
 - Balas di microstock/UNTUK-MUSE-MICROSTOCK.md: hasil per platform, render PASS/gagal per file, file hilang.
+
+# MS-013 — Paket Niche 14 Des 2026 (10 gambar Imlek/Ramadan/Indonesia)
+Untuk: session Microstock Antigravity. Dari: Muse. Perintah tetap Nathan: kerjakan urut setelah MS-010/011/012.
+- 10 gambar proyek Flow "Niche 2026-12-14", terunduh di Downloads PC (9 terkonfirmasi, #1 angpao file diterima tapi toast tidak tertangkap — cek file-nya). Metadata microstock/2026-12-14-niche/: adobe_niche.csv (10) + vecteezy_dreamstime_niche.csv (9, tanpa #9 tangan batik).
+- QC: #2 lion dance ada emblem emas kecil mirip karakter di kiri bawah — nilai saat QC, reject kalau terbaca sebagai teks. Upload draft Adobe semua, Vecteezy/Dreamstime subset, centang generative-AI, Submit tetap Nathan, CAPTCHA berhenti di platform itu saja.
+- Balas di microstock/UNTUK-MUSE-MICROSTOCK.md hasil per platform.
