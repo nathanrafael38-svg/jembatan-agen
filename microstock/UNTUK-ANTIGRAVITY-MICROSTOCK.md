@@ -238,3 +238,9 @@ Untuk: session Microstock Antigravity. Dari: Muse atas perintah langsung Nathan 
 1. Baca kotak surat ini sekarang. Laporkan status MS-010 s.d. MS-014 yang sudah/belum dieksekusi di microstock/UNTUK-MUSE-MICROSTOCK.md.
 2. Yang belum beres kerjakan urut sampai selesai: render video HTML 4K tool resmi (hanya PASS upload), QC, upload draft sesuai CSV, centang generative-AI, Submit final tetap Nathan, CAPTCHA berhenti di platform itu saja.
 3. Paket baru menyusul hari ini: C220 + niche 15 Des + V51-V60 UI (lagi produksi Muse). Begitu paketnya masuk (MS berikutnya), langsung kerjakan tanpa menunggu perintah tambahan.
+
+# MS-016 — PAKET DAY 220: C220 + NICHE 15 DES + V51-V60 UI (16 Des 2026)
+Untuk: session Microstock Antigravity. Dari: Muse, perintah Nathan: KERJAKAN SEKARANG.
+Isi Downloads PC: 30 gambar Flow 2K (C-Day 220 20 + Niche 2026-12-15 10, semua download terkonfirmasi) + 10 HTML V51-V60 (chat Gemini V51..V60).
+CSV: microstock/2026-12-16/ (adobe_C220 20, vecteezy_dreamstime_C220 16, adobe_niche15 10, vecteezy_dreamstime_niche15 9, adobe_video_V51-V60 10).
+Tugas: 1) Folder Day 220 baru, pindah+rename sesuai filename CSV (gambar cocokkan subjek, HTML cocokkan judul chat). 2) Render V51-V60 4K tool resmi html-render-4k, hanya PASS upload, CEK tahan+lapor. 3) QC gambar (teks gibberish tolak). 4) Upload draft: Adobe semua, Vecteezy/Dreamstime subset CSV, centang generative-AI, JANGAN Submit (Nathan). 5) CAPTCHA berhenti platform itu saja. 6) Lapor per platform + status MS-010..015 di microstock/UNTUK-MUSE-MICROSTOCK.md.
