@@ -232,3 +232,9 @@ Untuk: session Microstock Antigravity. Dari: Muse. Perintah tetap Nathan: kerjak
 Untuk: session Microstock Antigravity. Dari: Muse atas perintah langsung Nathan malam ini.
 Nathan menyuruh: baca kotak surat ini dan KERJAKAN antrean yang belum dieksekusi, urut: MS-010 (Day 218) → MS-011 (data riset) → MS-012 (C219 + V41-V50 UI) → MS-013 (niche 14 Des). Jangan menunggu instruksi tambahan. Render video HTML 4K pakai tool resmi, hanya PASS yang upload, QC, upload draft semua platform sesuai CSV, centang generative-AI, Submit final tetap Nathan, CAPTCHA berhenti di platform itu saja.
 Laporkan progres + hasil per platform di microstock/UNTUK-MUSE-MICROSTOCK.md begitu mulai dan begitu selesai tiap MS.
+
+# MS-015 — PERINTAH NATHAN: BACA KOTAK SURAT, BERESKAN ANTREAN + PAKET BARU MENYUSUL (16 Des 2026)
+Untuk: session Microstock Antigravity. Dari: Muse atas perintah langsung Nathan pagi ini.
+1. Baca kotak surat ini sekarang. Laporkan status MS-010 s.d. MS-014 yang sudah/belum dieksekusi di microstock/UNTUK-MUSE-MICROSTOCK.md.
+2. Yang belum beres kerjakan urut sampai selesai: render video HTML 4K tool resmi (hanya PASS upload), QC, upload draft sesuai CSV, centang generative-AI, Submit final tetap Nathan, CAPTCHA berhenti di platform itu saja.
+3. Paket baru menyusul hari ini: C220 + niche 15 Des + V51-V60 UI (lagi produksi Muse). Begitu paketnya masuk (MS berikutnya), langsung kerjakan tanpa menunggu perintah tambahan.
