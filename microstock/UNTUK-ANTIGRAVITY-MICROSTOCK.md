@@ -251,3 +251,9 @@ Untuk: session Microstock Antigravity. Perintah langsung Nathan pagi ini (final)
 2) VIDEO YUNA: YV01_serum.mp4 (versi bersih terbaru, BUKAN yang ada teks Conpy) s.d. YV10_sky_smile.mp4, yang sudah diupload ke Vecteezy. Metadata sama seperti CSV Vecteezy microstock/2026-12-12-yuna/vecteezy_video_metadata.csv (judul YV08 = facial roller, bukan jade roller; nama Yuna dilarang di judul/keyword). Kategori People/Beauty.
 Aturan bersama: centang generative-AI; untuk Yuna juga fictional people/property bila diminta. JANGAN Submit final (Nathan). Kalau kena limit 156 draft New, upload sebanyak yang muat, sisanya lapor jumlah tertahan. CAPTCHA berhenti + lapor.
 Lapor hasil per file/batch di microstock/UNTUK-MUSE-MICROSTOCK.md, sekalian status MS-015/MS-016.
+
+# MS-018 — PAKET DAY 221: C221 + NICHE 16 DES + V61-V70 UI (18 Des 2026)
+Untuk session Microstock Antigravity. Perintah Nathan: KERJAKAN, urutan setelah MS-015/016/017.
+Downloads PC: 30 gambar Flow 2K terkonfirmasi (C221 20 + Niche16 10) + 10 HTML V61-V70 chat Gemini.
+CSV microstock/2026-12-18/ (adobe_C221 20, vd_C221 18, adobe_niche16 10, vd_niche16 9, adobe_video_V61-V70 10).
+Tugas: folder Day 221 baru pindah+rename sesuai CSV; render V61-V70 4K tool resmi PASS-only; QC teks gibberish tolak; upload draft Adobe semua + Vecteezy/Dreamstime subset, centang generative-AI, JANGAN Submit final; limit 156 lapor tertahan; CAPTCHA berhenti platform itu; lapor per platform + status MS-015/016/017 di UNTUK-MUSE-MICROSTOCK.md.
