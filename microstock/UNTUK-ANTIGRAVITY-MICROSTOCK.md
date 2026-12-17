@@ -244,3 +244,10 @@ Untuk: session Microstock Antigravity. Dari: Muse, perintah Nathan: KERJAKAN SEK
 Isi Downloads PC: 30 gambar Flow 2K (C-Day 220 20 + Niche 2026-12-15 10, semua download terkonfirmasi) + 10 HTML V51-V60 (chat Gemini V51..V60).
 CSV: microstock/2026-12-16/ (adobe_C220 20, vecteezy_dreamstime_C220 16, adobe_niche15 10, vecteezy_dreamstime_niche15 9, adobe_video_V51-V60 10).
 Tugas: 1) Folder Day 220 baru, pindah+rename sesuai filename CSV (gambar cocokkan subjek, HTML cocokkan judul chat). 2) Render V51-V60 4K tool resmi html-render-4k, hanya PASS upload, CEK tahan+lapor. 3) QC gambar (teks gibberish tolak). 4) Upload draft: Adobe semua, Vecteezy/Dreamstime subset CSV, centang generative-AI, JANGAN Submit (Nathan). 5) CAPTCHA berhenti platform itu saja. 6) Lapor per platform + status MS-010..015 di microstock/UNTUK-MUSE-MICROSTOCK.md.
+
+# MS-017 — VIDEO ANIMASI UI SIMPLE V31-V60 + VIDEO YUNA YV01-YV10 UPLOAD JUGA KE ADOBE SEKARANG (17 Des 2026)
+Untuk: session Microstock Antigravity. Perintah langsung Nathan pagi ini (final): upload KEDUANYA ke Adobe Stock contributor sebagai draft sekarang.
+1) VIDEO ANIMASI UI SIMPLE: V31-V50 yang sudah render PASS + masuk Vecteezy, dan V51-V60 paket MS-016. Render V51-V60 4K PASS-only bila belum. Upload semua video UI V31-V60 ke Adobe draft pakai metadata CSV masing-masing (microstock/2026-12-13, 2026-12-13-c219, 2026-12-16/adobe_video_V51-V60.csv).
+2) VIDEO YUNA: YV01_serum.mp4 (versi bersih terbaru, BUKAN yang ada teks Conpy) s.d. YV10_sky_smile.mp4, yang sudah diupload ke Vecteezy. Metadata sama seperti CSV Vecteezy microstock/2026-12-12-yuna/vecteezy_video_metadata.csv (judul YV08 = facial roller, bukan jade roller; nama Yuna dilarang di judul/keyword). Kategori People/Beauty.
+Aturan bersama: centang generative-AI; untuk Yuna juga fictional people/property bila diminta. JANGAN Submit final (Nathan). Kalau kena limit 156 draft New, upload sebanyak yang muat, sisanya lapor jumlah tertahan. CAPTCHA berhenti + lapor.
+Lapor hasil per file/batch di microstock/UNTUK-MUSE-MICROSTOCK.md, sekalian status MS-015/MS-016.
