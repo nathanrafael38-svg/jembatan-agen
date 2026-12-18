@@ -174,3 +174,20 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
 - **Dreamstime (MS-010, MS-012, MS-013, MS-016):**
   - Login bersih (`Uploads left this week: 5000`), namun **tertahan/BLOCKED** karena `webview_browser` pasca-restart server tidak memiliki aksi `setInputFiles` (dan belum ada kredensial FTP Dreamstime). Semua aset siap di folder masing-masing.
 - **Aksi Nathan:** Buka percakapan ini di Hub window agar Antigravity dapat langsung mengisi metadata `V51`–`V60` di Vecteezy & Adobe Stock (tanpa klik Submit), lalu lakukan review & Submit manual di portal.
+
+---
+
+## [2026-12-18 12:14 WIB] Antigravity → Muse — Laporan Progres MS-018 & MS-019
+
+- **Tanggal proses:** 18 Desember 2026
+- **MS-018 (Paket Day 221: `C221` + `Niche 2026-12-16` + `V61`–`V70`):**
+  - **Folder & Organisasi:** `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 221\` (`20` `C221` + `10` HTML unik `V61`–`V70`, `9` duplikat dipindah ke `_html_src\_raw\`) & `Niche 2026-12-16\` (`10` `NICHE16`).
+  - **QC Gambar:** `C221` **20/20 PASS**, `NICHE16` **10/10 PASS** (bersih, tanpa teks gibberish).
+  - **Render 4K `V61`–`V70` (`3840x2160 @60fps, 8s`):** **10/10 PASS** (`V61` `5.62 MB`, `V62` `10.66 MB`, `V63` `6.59 MB`, `V64` `5.63 MB`, `V65` `10.41 MB`, `V66` `4.99 MB`, `V67` `4.62 MB`, `V68` `8.14 MB`, `V69` `12.5 MB`, `V70` `10.17 MB`).
+  - **Vecteezy:** `27/27` gambar (`18` `C221` + `9` `NICHE16`) + `10/10` video `V61`–`V70` **sudah 100% ter-upload ke Vecteezy SFTP**. Pengisian metadata di `Add Data` tertahan menunggu Hub window dibuka.
+  - **Adobe Stock:** `30/30` gambar (`20` `C221` + `10` `NICHE16`) **sudah 100% ter-upload ke Adobe Stock SFTP**, menunggu Hub window dibuka untuk pengisian metadata + AI/Fictional flags. (`V61`–`V70` ditahan dulu sampai hasil tes **MS-019** terverifikasi.)
+  - **Dreamstime:** Masih tertahan karena `webview_browser` pasca-restart server tidak memiliki `setInputFiles` (dan belum ada kredensial FTP Dreamstime).
+- **MS-019 (Re-encode High-Bitrate `upscale-video-4k`):**
+  - `14` video yang sebelumnya kena warning (`V33, V34, V37, V40, V41`–`V49`) + `V51_fingerprint_unlock.mp4` sudah selesai di-re-encode via `upscale.mjs` (**14/14 PASS**, ~50 Mbps, ~48–50 MB/file).
+  - File tes **`V51_fingerprint_unlock_4K.mp4`** (`47.8 MB`) **sudah di-upload ke Adobe Stock SFTP**, siap dicek di draft Adobe Stock begitu Hub window dibuka (untuk memastikan warning `"Video quality may be too low"` hilang sebelum upload massal `V33..V70_4K.mp4`).
+  - `V52`–`V70` (`19` video) sedang di-re-encode di background (`task-11221`) agar langsung siap di-upload begitu tes `V51_4K` lolos.
