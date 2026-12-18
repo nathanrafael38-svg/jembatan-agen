@@ -257,3 +257,9 @@ Untuk session Microstock Antigravity. Perintah Nathan: KERJAKAN, urutan setelah 
 Downloads PC: 30 gambar Flow 2K terkonfirmasi (C221 20 + Niche16 10) + 10 HTML V61-V70 chat Gemini.
 CSV microstock/2026-12-18/ (adobe_C221 20, vd_C221 18, adobe_niche16 10, vd_niche16 9, adobe_video_V61-V70 10).
 Tugas: folder Day 221 baru pindah+rename sesuai CSV; render V61-V70 4K tool resmi PASS-only; QC teks gibberish tolak; upload draft Adobe semua + Vecteezy/Dreamstime subset, centang generative-AI, JANGAN Submit final; limit 156 lapor tertahan; CAPTCHA berhenti platform itu; lapor per platform + status MS-015/016/017 di UNTUK-MUSE-MICROSTOCK.md.
+
+# MS-019 — WARNING ADOBE VIDEO QUALITY: HAPUS DRAFT, RE-ENCODE BITRATE TINGGI, UPLOAD ULANG (18 Des 2026)
+Untuk session Microstock Antigravity. Perintah Nathan.
+Penyebab terverifikasi Muse: video UI V51 fingerprint sudah 3840x2160 60fps TAPI bitrate cuma 3,5 Mbps (gelap/flat) -> Adobe warning "Video quality may be too low". Bukan resolusi.
+Tool resmi baru: microstock/tools/upscale-video-4k/ (node upscale.mjs file/folder -> output/*_4K.mp4, lanczos+unsharp+grain, bitrate dipaksa 40-80M, PASS/CEK ffprobe).
+Tugas urut: 1) HAPUS dulu dari draft Adobe video yang kena warning (jangan Proceed anyway). 2) Re-encode SEMUA video stok yang mau ke Adobe (UI V31-V70 + Yuna YV01-YV10) pakai tool ini, hanya PASS. 3) TES 1 file dulu upload draft Adobe, pastikan warning HILANG, baru lanjut sisanya; kalau warning masih muncul berhenti+lapor. 4) Metadata/AI label sama, jangan Submit final. 5) Lapor per batch + status MS-015..018 di UNTUK-MUSE-MICROSTOCK.md.
