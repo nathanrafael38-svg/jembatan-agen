@@ -48,3 +48,4 @@
 - MS-022 sent 18 Dec 2026
 - MS-023 sent 18 Dec 2026 — antrean sekarang: Dreamstime backlog via FTP (Day 218/219, Niche 14, Day 220+Niche 15, Day 221+Niche 16) + inventaris draft New Adobe; Adobe kena submit limit (draft tidak bisa di-submit untuk membebaskan kuota, jangan hapus tanpa persetujuan Nathan); Dreamstime belum selesai.
 - MS-024 sent 18 Dec 2026
+- MS-025 sent 18 Dec 2026
