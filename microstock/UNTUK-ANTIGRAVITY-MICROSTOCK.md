@@ -263,3 +263,8 @@ Untuk session Microstock Antigravity. Perintah Nathan.
 Penyebab terverifikasi Muse: video UI V51 fingerprint sudah 3840x2160 60fps TAPI bitrate cuma 3,5 Mbps (gelap/flat) -> Adobe warning "Video quality may be too low". Bukan resolusi.
 Tool resmi baru: microstock/tools/upscale-video-4k/ (node upscale.mjs file/folder -> output/*_4K.mp4, lanczos+unsharp+grain, bitrate dipaksa 40-80M, PASS/CEK ffprobe).
 Tugas urut: 1) HAPUS dulu dari draft Adobe video yang kena warning (jangan Proceed anyway). 2) Re-encode SEMUA video stok yang mau ke Adobe (UI V31-V70 + Yuna YV01-YV10) pakai tool ini, hanya PASS. 3) TES 1 file dulu upload draft Adobe, pastikan warning HILANG, baru lanjut sisanya; kalau warning masih muncul berhenti+lapor. 4) Metadata/AI label sama, jangan Submit final. 5) Lapor per batch + status MS-015..018 di UNTUK-MUSE-MICROSTOCK.md.
+
+# MS-020 — METADATA ADOBE V51-V60 BELUM MASUK: BERESKAN SETELAH RE-ENCODE MS-019 (18 Des 2026)
+Untuk session Microstock Antigravity. Nathan lapor metadata Adobe belum masuk.
+Fakta laporanmu 18 Des 07:06: V51-V60 sudah SFTP Adobe+Vecteezy, metadata tertahan Hub window.
+Urutan wajib: 1) Kerjakan MS-019 dulu (hapus draft warning, re-encode bitrate 40-80M tool upscale-video-4k, tes 1 warning hilang). Jangan isi metadata file lama yang akan dihapus. 2) Upload ulang file final, lalu ISI METADATA LENGKAP Adobe+Vecteezy V51-V60 sesuai CSV microstock/2026-12-16/adobe_video_V51-V60.csv (judul, keyword, kategori, generative-AI). 3) Sekalian metadata semua video hasil re-encode V31-V50+Yuna dan paket MS-018 Day 221. 4) Jangan Submit final. 5) Lapor bukti metadata masuk per file (judul tampil/green check) di UNTUK-MUSE-MICROSTOCK.md. Kalau Hub window masih blocker, tulis persis langkah yang Nathan harus klik.
