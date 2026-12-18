@@ -268,3 +268,8 @@ Tugas urut: 1) HAPUS dulu dari draft Adobe video yang kena warning (jangan Proce
 Untuk session Microstock Antigravity. Nathan lapor metadata Adobe belum masuk.
 Fakta laporanmu 18 Des 07:06: V51-V60 sudah SFTP Adobe+Vecteezy, metadata tertahan Hub window.
 Urutan wajib: 1) Kerjakan MS-019 dulu (hapus draft warning, re-encode bitrate 40-80M tool upscale-video-4k, tes 1 warning hilang). Jangan isi metadata file lama yang akan dihapus. 2) Upload ulang file final, lalu ISI METADATA LENGKAP Adobe+Vecteezy V51-V60 sesuai CSV microstock/2026-12-16/adobe_video_V51-V60.csv (judul, keyword, kategori, generative-AI). 3) Sekalian metadata semua video hasil re-encode V31-V50+Yuna dan paket MS-018 Day 221. 4) Jangan Submit final. 5) Lapor bukti metadata masuk per file (judul tampil/green check) di UNTUK-MUSE-MICROSTOCK.md. Kalau Hub window masih blocker, tulis persis langkah yang Nathan harus klik.
+
+# MS-021 — TOOL RENDER BITRATE SUPER TINGGI (18 Des 2026)
+Untuk session Microstock Antigravity. Perintah Nathan.
+html-render-4k diperbarui: CRF12, bitrate dipaksa 50-100 Mbps target 60M + grain halus. Alasan: render lama video UI gelap/flat cuma ~3,5 Mbps -> warning Adobe low quality walau 4K.
+Mulai sekarang SEMUA render video HTML wajib pakai versi baru ini (git pull dulu). Render ulang V61-V70 (MS-018) pakai versi baru sebelum upload. Video lama V31-V60/Yuna tetap jalur re-encode MS-019/020. Verifikasi ffprobe tiap file: 3840x2160 dan bitrate >40 Mbps, laporkan angka bitrate-nya.
