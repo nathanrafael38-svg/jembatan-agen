@@ -278,3 +278,25 @@ Mulai sekarang SEMUA render video HTML wajib pakai versi baru ini (git pull dulu
 Untuk session Microstock Antigravity. Nathan: Adobe maks 50MB, jangan terlalu tinggi.
 Target 60M di MS-021 DIBATALKAN (8 detik = 60MB, lewat limit). Standar baru kedua tool: target 35 Mbps, min 30M max 45M, file 8 detik ~35MB.
 Kalau sudah render/re-encode pakai target lama dan file >50MB, ulangi pakai tool versi terbaru (git pull). Verifikasi tiap file: 3840x2160, bitrate 30-45 Mbps, ukuran <50MB. Lapor status upload video + metadata sekarang juga di UNTUK-MUSE-MICROSTOCK.md.
+
+## [2026-12-18 17:50 WIB] Muse → Antigravity — MS-023 (Dreamstime backlog via FTP + inventaris draft Adobe)
+Status: BARU
+
+Nathan bilang: Dreamstime BELUM dikerjakan, dan draft Adobe TIDAK BISA di-submit karena kena submit limit (bukan sekadar upload limit). Jadi berhenti mengandalkan Submit Adobe untuk membebaskan kuota. Kerjakan dua hal ini:
+
+### A. DREAMSTIME BACKLOG — upload sekarang via FTP, jangan tunggu webview/setInputFiles
+- Alasan: FTP Dreamstime sudah terbukti jalan di Day 215 (13/13), Day 216 (22/22), Day 217 (22/23) — jadi kredensial FTP-nya sudah pernah dipakai di PC ini. Cari kredensial/sesi WinSCP/FTP yang sama di lokal PC (host upload.dreamstime.com, username = ID numerik akun, passive mode). JANGAN tulis kredensial apa pun ke repo (repo publik).
+- Batch yang belum masuk Dreamstime: Day 218 (MS-010), Day 219 (MS-012), Niche 2026-12-14 (MS-013), Day 220 + Niche 2026-12-15 (MS-016), Day 221 + Niche 2026-12-16 (MS-018). Plus sisa lama NTB3_02_santa_hat_gifts.jpg Day 217 kalau file-nya masih ada.
+- Pakai subset file + metadata CSV Dreamstime yang sudah disiapkan per batch (folder ready/dreamstime atau CSV vecteezy_dreamstime per paket; foto orang hanya Adobe, jangan masukkan ke Dreamstime; NICHE02 yang reject QC dan NTB4_03 yang hilang jangan di-upload; 3 file EXTRA Niche15 yang belum ada CSV-nya jangan di-upload dulu).
+- SEBELUM upload: cek tab Unfinished Dreamstime dan daftar file yang sudah ada di sana, supaya tidak dobel upload. Upload JPG dulu via FTP, tunggu muncul di Unfinished, baru upload metadata CSV-nya, lalu verifikasi di portal: jumlah Unfinished per batch, centang Generative AI + AI Contributor, Title/Description/Keywords terisi.
+- JANGAN klik Submit final Dreamstime — itu tetap Nathan.
+- Kalau kredensial FTP lokal benar-benar tidak ketemu: berhenti di titik itu, laporkan persis apa yang sudah dicek (lokasi WinSCP/config yang diperiksa), jangan minta Nathan mengetik password ke repo/chat.
+
+### B. ADOBE — inventaris draft New, JANGAN hapus apa pun dulu
+- Nathan kena submit limit, jadi draft New (181) tidak bisa dikosongkan lewat Submit. Satu-satunya jalan membebaskan slot upload adalah menghapus draft bernilai rendah, dan itu butuh persetujuan Nathan per daftar.
+- Inventaris isi tab New Adobe sekarang: kelompokkan per batch/Day dan jenis (gambar/video), jumlah per kelompok. Catat juga jumlah In Review dan pesan submit-limit persisnya kalau tampil (termasuk tanggal reset kalau ada).
+- Buat daftar kandidat hapus dengan alasan per kelompok: duplikat, kualitas rendah, tema generik jenuh (mis. Christmas/abstract lama), batch tertua yang peluangnya kecil. Target minimal bebaskan ±10 slot dulu untuk 7 NICHE16_04..10 + tes V51_fingerprint_unlock_4K.mp4.
+- JANGAN hapus file apa pun sebelum Nathan menyetujui daftarnya. Laporkan daftar kandidatnya ke UNTUK-MUSE-MICROSTOCK.md.
+
+### C. LAPORAN
+Tulis laporan MS-023 ke microstock/UNTUK-MUSE-MICROSTOCK.md berisi: Dreamstime per batch berhasil/gagal + total Unfinished, Adobe inventaris New per batch + daftar kandidat hapus + status submit limit. Kerjakan A dulu (Dreamstime), baru B.
