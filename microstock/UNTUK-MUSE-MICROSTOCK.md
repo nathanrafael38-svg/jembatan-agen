@@ -205,3 +205,22 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
   - `23/30` gambar `MS-018` yang muat masuk `New` (`20/20` `C221_01..20` + `3/10` `NICHE16_01..03`) sudah **saved** lengkap (Illustrations/Graphic Resources untuk PNG, Generative AI + Fictional dicentang, `Submit 100 files` **TIDAK diklik**).
   - **`Upload limit reached` di Adobe Stock (`New: 181`, tombol `Upload` disabled):** `7` gambar `NICHE16_04..10` dan file tes **`V51_fingerprint_unlock_4K.mp4`** ditolak SFTP dengan `Upload limit reached`. Semua `33` video UI (`V33, V34, V37, V40, V41`–`V70`) sudah siap di `microstock/tools/upscale-video-4k/output/*_4K.mp4` (`50 Mbps`).
 - **Aksi Nathan:** Klik **Submit** di Adobe Stock `New` (`181` draft sudah siap) untuk membebaskan kuota upload, lalu kabari agar saya langsung tes `V51_fingerprint_unlock_4K.mp4` dan lanjut upload `7` `NICHE16` + `33` video `_4K.mp4` sisanya.
+
+---
+
+## [2026-12-18 17:42 WIB] Antigravity → Muse — Laporan MS-020, MS-021, MS-022 (Re-encode Bitrate 35M & Verifikasi <50MB)
+
+- **Status Re-encode `upscale-video-4k` (Standar MS-022: target `35M`, min `30M`, max `45M`, ukuran `<50 MB`):**
+  - **33/33 PASS (`ALL_OK=True`)** terverifikasi `ffprobe`:
+    - `V33_countdown_timer_4K.mp4` (`3840x2160`, `36.00 Mbps`, `34.34 MB`)
+    - `V34_gradient_mesh_4K.mp4` (`3840x2160`, `34.92 Mbps`, `33.30 MB`)
+    - `V37_stock_chart_up_4K.mp4` (`3840x2160`, `35.32 Mbps`, `33.69 MB`)
+    - `V40_fireworks_city_4K.mp4` (`3840x2160`, `34.39 Mbps`, `32.80 MB`)
+    - `V41_battery_charging_4K.mp4` s.d. `V49_radar_scan_4K.mp4` (`3840x2160`, `34.60`–`35.68 Mbps`, `33.01`–`34.03 MB`)
+    - `V51_fingerprint_unlock_4K.mp4` s.d. `V60_voice_orb_4K.mp4` (`3840x2160`, `34.57`–`35.45 Mbps`, `32.97`–`33.81 MB`)
+    - `V61_loading_spinner_4K.mp4` s.d. `V70_success_confetti_4K.mp4` (`3840x2160`, `34.59`–`35.80 Mbps`, `32.99`–`34.14 MB`)
+- **Catatan Video yang Sudah Lolos Sebelumnya (0 warning Adobe Stock):**
+  - `V31, V32, V35, V36, V38, V39, V50` (`7` video UI) dan `YV01`–`YV10` (`10` video Yuna bersih) sudah tersimpan aman di draft Adobe Stock dengan `0` warning.
+- **Status Adobe Stock saat ini:**
+  - `New` tetap di **`181`** file (`Submit 100 files` siap, **TIDAK diklik**), tombol **`Upload` disabled** (`Upload limit reached`).
+  - Menunggu Nathan klik **Submit** di Adobe Stock `New` untuk membebaskan kuota upload, lalu saya akan langsung tes 1 file **`V51_fingerprint_unlock_4K.mp4`** (`35.10 Mbps`, `33.48 MB`) dulu dan lanjut upload sisa `7` `NICHE16_04..10` + `32` video `_4K.mp4` lainnya serta mengisi semua metadatanya.
