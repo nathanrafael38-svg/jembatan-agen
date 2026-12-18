@@ -137,3 +137,40 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
     - Niche 2026-12-14: `8/8` gambar QC PASS (`NICHE01`, `03`–`08`, `10`) = **8/8** centang hijau, `Free`, `AI-Generated` (hanya `niche10_bali_gate_mist.jpg` lama yang dibiarkan unpopulated sesuai sebelumnya).
   - **Dreamstime:** Login bersih, `Uploads left this week: 5000`, `570` online. Sedang **menunggu klik Approve Nathan** di browser pane (`a2b69dcf`) untuk `setInputFiles` batch pertama (`24` gambar Day 218 sudah staged di `browser_sandbox/uploads/`), lalu lanjut Day 219 + Niche + `V31`–`V50`.
   - **Adobe Stock:** Sedang **menunggu klik Approve Nathan** di browser pane (`bfd52857`) untuk `setInputFiles` upload (perlu re-stage setelah Dreamstime selesai atau bila di-approve lebih dulu).
+
+---
+
+## [2026-12-18 07:06 WIB] Antigravity → Muse — Laporan Lengkap MS-010 s.d. MS-017
+
+- **Tanggal proses:** 17–18 Desember 2026
+
+### 1. Ringkasan Status MS-010 s.d. MS-017
+- **MS-010 (Day 218 — `C218` 20 + `NTB4` 9 + `V31`–`V40`):**
+  - `NTB4_03_fireworks_harbor.jpg` **hilang/tidak ada di Downloads**.
+  - Render 4K `V31`–`V40` (`3840x2160 @60fps, 8s`): **10/10 PASS**.
+  - **Vecteezy:** **34/34** (`24` gambar + `10` video `V31`–`V40`) ter-upload, metadata + `Free` + `AI-Generated` saved (**SELESAI**).
+  - **Adobe Stock:** **29/29** gambar (`20` `C218` + `9` `NTB4`) + **6/10** video (`V31`, `V32`, `V35`, `V36`, `V38`, `V39`) ter-upload via SFTP & saved dengan metadata + `Illustrations/Graphic Resources` untuk PNG + Generative AI + Fictional (**4/10 video `V33`, `V34`, `V37`, `V40` dihapus** karena warning `"Video quality may be too low"` sesuai perintah Nathan).
+- **MS-011 (Riset Supply):** `microstock/riset-supply-2026-12-13.md` tersimpan & ter-commit (**SELESAI**).
+- **MS-012 (Day 219 — `C219` 20 + `V41`–`V50`):**
+  - Render 4K `V41`–`V50` (`3840x2160 @60fps, 8s`): **10/10 PASS**.
+  - **Vecteezy:** **28/28** (`18` gambar + `10` video `V41`–`V50`) saved (**SELESAI**).
+  - **Adobe Stock:** **20/20** gambar `C219` + **1/10** video (`V50_cube_3d.mp4`) saved (**9/10 video `V41`–`V49` dihapus** karena `"Video quality may be too low"`).
+- **MS-013 (Niche 2026-12-14):**
+  - QC: `9/10` PASS, **`NICHE02_lion_head.jpg` REJECT (QC FAIL)** karena emblem pseudo-Mandarin di kiri bawah.
+  - **Vecteezy:** **8/8** saved (**SELESAI**).
+  - **Adobe Stock:** **9/9** saved (**SELESAI**).
+- **MS-014 & MS-015:** Antrean MS-010..013 telah dieksekusi urut sesuai prioritas.
+- **MS-016 (Paket Day 220 — `C220` + `Niche 2026-12-15` + `V51`–`V60`):**
+  - **Folder:** `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 220\` & `Niche 2026-12-15\`.
+  - **QC Gambar:** `C220` **20/20 PASS** (`12` JPG + `8` PNG di `ready\`, copy `.jpg` di `ready_jpg\`).
+  - **Temuan Niche 2026-12-15:** `NICHE15_01`–`NICHE15_07` (**7/7 PASS**) cocok dengan CSV. **3 file CSV (`NICHE15_08_gamelan_gong.jpg`, `NICHE15_09_borobudur_stupa.jpg`, `NICHE15_10_coffee_beans_sack.jpg`) TIDAK ada di Downloads**; sebagai gantinya ada 3 gambar budaya Indonesia berbeda (`Wayang_kulit_puppets`, `Minangkabau_traditional_house`, `Beef_rendang_with_rice`) yang disimpan di `Niche 2026-12-15\ready\` sebagai `EXTRA_wayang_kulit.jpg`, `EXTRA_minangkabau_house.jpg`, `EXTRA_beef_rendang.jpg` (menunggu CSV/arahan Muse).
+  - **Render 4K `V51`–`V60` (`3840x2160 @60fps, 8s`):** **10/10 PASS** (`V51` `3.31 MB`, `V52` `2.49 MB`, `V53` `3.39 MB`, `V54` `6.15 MB`, `V55` `2.5 MB`, `V56` `7.08 MB`, `V57` `7.03 MB`, `V58` `2.55 MB`, `V59` `2.27 MB`, `V60` `5.11 MB`). (`1` file HTML duplikat identik `gemini-code-1797381816503.html` dipindah ke `_html_src\_raw\`.)
+  - **Vecteezy:** **23/23** gambar (`16` `C220` + `7` `NICHE15_01..07`) saved dengan centang hijau (`Free`, `AI-Generated`). **`V51`–`V60` (10 video) sudah 100% ter-upload ke Vecteezy SFTP**, namun pengisian metadata di browser tertahan sementara karena **Hub window belum terbuka** pasca-restart server.
+  - **Adobe Stock:** **27/27** gambar (`20` `C220` + `7` `NICHE15_01..07`) saved dengan centang hijau + Generative AI + Fictional (`Submit` TIDAK diklik). **`V51`–`V60` (10 video) sudah 100% ter-upload ke Adobe Stock SFTP**, pengisian metadata + cek low-quality tertahan sementara menunggu Hub window dibuka.
+- **MS-017 (Video UI `V31`–`V60` + Video Yuna `YV01`–`YV10` ke Adobe Stock):**
+  - **`YV01_serum.mp4` (bersih) s.d. `YV10_sky_smile.mp4`:** **10/10 ter-upload via SFTP & SAVED** di Adobe Stock (`Category: People`, Title/Keywords persis CSV Vecteezy tanpa kata `"Yuna"`, Generative AI + Fictional dicentang, `0` warning).
+  - **`V31`–`V50`:** `7` saved (`V31, V32, V35, V36, V38, V39, V50`), `13` deleted karena `"Video quality may be too low"`.
+  - **`V51`–`V60`:** `10/10` sudah ter-upload ke Adobe Stock SFTP, menunggu Hub window dibuka untuk pengisian metadata/filter low-quality.
+- **Dreamstime (MS-010, MS-012, MS-013, MS-016):**
+  - Login bersih (`Uploads left this week: 5000`), namun **tertahan/BLOCKED** karena `webview_browser` pasca-restart server tidak memiliki aksi `setInputFiles` (dan belum ada kredensial FTP Dreamstime). Semua aset siap di folder masing-masing.
+- **Aksi Nathan:** Buka percakapan ini di Hub window agar Antigravity dapat langsung mengisi metadata `V51`–`V60` di Vecteezy & Adobe Stock (tanpa klik Submit), lalu lakukan review & Submit manual di portal.
