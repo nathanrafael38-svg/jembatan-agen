@@ -79,4 +79,4 @@ Jangan upload file berstatus `CEK` sebelum diperiksa manual.
 
 
 ## Bitrate (18 Des 2026)
-Render sekarang memaksa bitrate 50-100 Mbps (target 60M, CRF12). Alasan: video UI gelap/flat hasil render lama bitrate-nya cuma ~3,5 Mbps sehingga Adobe memberi warning "Video quality may be too low" walau resolusi 4K. Jangan turunkan bitrate ini.
+Render sekarang memaksa bitrate 30-45 Mbps (target 35M, CRF12) - file 8 detik ~35MB, di bawah limit Adobe 50MB. Alasan: video UI gelap/flat hasil render lama bitrate-nya cuma ~3,5 Mbps sehingga Adobe memberi warning "Video quality may be too low" walau resolusi 4K. Jangan turunkan bitrate ini.

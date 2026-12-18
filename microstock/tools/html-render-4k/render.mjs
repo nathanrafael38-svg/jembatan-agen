@@ -128,7 +128,7 @@ for (const file of files) {
   });
 
   const ff = spawn(FFMPEG, ['-y', '-f', 'image2pipe', '-vcodec', 'png', '-framerate', String(fps),
-    '-i', '-', '-an', '-vf', 'noise=alls=4:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-b:v', '60M', '-minrate', '50M', '-maxrate', '100M', '-bufsize', '200M',
+    '-i', '-', '-an', '-vf', 'noise=alls=4:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-b:v', '35M', '-minrate', '30M', '-maxrate', '45M', '-bufsize', '90M',
     '-pix_fmt', 'yuv420p', '-r', String(fps), '-movflags', '+faststart', outFile],
     { stdio: ['pipe', 'ignore', 'pipe'] });
   let ffErr = '';
