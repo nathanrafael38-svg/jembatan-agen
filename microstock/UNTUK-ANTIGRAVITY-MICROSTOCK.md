@@ -305,3 +305,8 @@ Tulis laporan MS-023 ke microstock/UNTUK-MUSE-MICROSTOCK.md berisi: Dreamstime p
 Untuk session Microstock Antigravity. Perintah Nathan.
 Kalau video animasi UI _4K (V31-V70 hasil re-encode 35M) tidak bisa upload ke Adobe nathanrafael38@gmail.com karena upload/submit limit New 181, upload saja ke Adobe Stock nathanrafael512@gmail.com. Jangan tunggu kuota 38 bebas.
 Syarat: cek dulu tidak dobel dengan yang sudah saved di 38 (yang sudah saved di 38 jangan diupload ulang ke 512); metadata lengkap sesuai CSV, label generative-AI dicentang, file <50MB bitrate 30-45M; jangan Submit final. Kalau 512 juga kena limit, berhenti dan lapor angkanya. Lapor per file masuk akun mana di UNTUK-MUSE-MICROSTOCK.md.
+
+# MS-025 — YUNA BATCH 2 FLOW 10 VIDEO (18 Des 2026)
+Untuk session Microstock Antigravity. Perintah Nathan.
+10 video YV11-YV20 sudah generate+download 1080p di Downloads PC ini (smiling teeth, touch cheek, hands hair, eyes closeup, sunscreen, toner pat, drink water, brush hair, laughing, clay mask). Saldo Flow 900->800.
+Tugas: rename sesuai CSV microstock/2026-12-18-yuna-batch2/vecteezy_video_metadata_batch2.csv, QC frame 2/4/6 detik (tulisan gibberish/wajah drift = tahan+lapor), re-encode upscale-video-4k target 35M <50MB, upload draft Vecteezy Free AI-generated + Adobe (38 kalau bisa, kalau limit lempar 512 sesuai MS-024), metadata lengkap tanpa nama Yuna, jangan Submit final. Lapor per file.
