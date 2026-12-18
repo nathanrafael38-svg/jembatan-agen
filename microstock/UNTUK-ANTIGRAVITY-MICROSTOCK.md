@@ -300,3 +300,8 @@ Nathan bilang: Dreamstime BELUM dikerjakan, dan draft Adobe TIDAK BISA di-submit
 
 ### C. LAPORAN
 Tulis laporan MS-023 ke microstock/UNTUK-MUSE-MICROSTOCK.md berisi: Dreamstime per batch berhasil/gagal + total Unfinished, Adobe inventaris New per batch + daftar kandidat hapus + status submit limit. Kerjakan A dulu (Dreamstime), baru B.
+
+# MS-024 — VIDEO ANIMASI UI: ADOBE 38 MENTOK -> LEMPAR KE ADOBE 512 (18 Des 2026)
+Untuk session Microstock Antigravity. Perintah Nathan.
+Kalau video animasi UI _4K (V31-V70 hasil re-encode 35M) tidak bisa upload ke Adobe nathanrafael38@gmail.com karena upload/submit limit New 181, upload saja ke Adobe Stock nathanrafael512@gmail.com. Jangan tunggu kuota 38 bebas.
+Syarat: cek dulu tidak dobel dengan yang sudah saved di 38 (yang sudah saved di 38 jangan diupload ulang ke 512); metadata lengkap sesuai CSV, label generative-AI dicentang, file <50MB bitrate 30-45M; jangan Submit final. Kalau 512 juga kena limit, berhenti dan lapor angkanya. Lapor per file masuk akun mana di UNTUK-MUSE-MICROSTOCK.md.
