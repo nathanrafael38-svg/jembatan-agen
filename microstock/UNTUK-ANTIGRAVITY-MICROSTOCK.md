@@ -273,3 +273,8 @@ Urutan wajib: 1) Kerjakan MS-019 dulu (hapus draft warning, re-encode bitrate 40
 Untuk session Microstock Antigravity. Perintah Nathan.
 html-render-4k diperbarui: CRF12, bitrate dipaksa 50-100 Mbps target 60M + grain halus. Alasan: render lama video UI gelap/flat cuma ~3,5 Mbps -> warning Adobe low quality walau 4K.
 Mulai sekarang SEMUA render video HTML wajib pakai versi baru ini (git pull dulu). Render ulang V61-V70 (MS-018) pakai versi baru sebelum upload. Video lama V31-V60/Yuna tetap jalur re-encode MS-019/020. Verifikasi ffprobe tiap file: 3840x2160 dan bitrate >40 Mbps, laporkan angka bitrate-nya.
+
+# MS-022 — KOREKSI BITRATE: TARGET 35M, FILE WAJIB <50MB (18 Des 2026)
+Untuk session Microstock Antigravity. Nathan: Adobe maks 50MB, jangan terlalu tinggi.
+Target 60M di MS-021 DIBATALKAN (8 detik = 60MB, lewat limit). Standar baru kedua tool: target 35 Mbps, min 30M max 45M, file 8 detik ~35MB.
+Kalau sudah render/re-encode pakai target lama dan file >50MB, ulangi pakai tool versi terbaru (git pull). Verifikasi tiap file: 3840x2160, bitrate 30-45 Mbps, ukuran <50MB. Lapor status upload video + metadata sekarang juga di UNTUK-MUSE-MICROSTOCK.md.
