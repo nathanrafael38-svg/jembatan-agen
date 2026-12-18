@@ -54,7 +54,7 @@ Render satu folder penuh (batch — semua `.html` di dalamnya):
 node render.mjs "C:\path\folder-html"
 ```
 
-Opsi: `--duration 8` `--fps 60` `--width 3840` `--height 2160` `--crf 17` `--out output`
+Opsi: `--duration 8` `--fps 60` `--width 3840` `--height 2160` `--crf 12` `--out output`
 
 Hasil: file MP4 dengan nama yang sama seperti HTML-nya, di folder `output/`
 (atau folder `--out`), plus `render-report.json`.
@@ -76,3 +76,7 @@ Jangan upload file berstatus `CEK` sebelum diperiksa manual.
 - File HTML harus mandiri (single file, tanpa aset eksternal) — sesuai format
   output Gemini untuk pipeline ini.
 - Audio tidak dirender (motion graphics stok memang tanpa audio).
+
+
+## Bitrate (18 Des 2026)
+Render sekarang memaksa bitrate 50-100 Mbps (target 60M, CRF12). Alasan: video UI gelap/flat hasil render lama bitrate-nya cuma ~3,5 Mbps sehingga Adobe memberi warning "Video quality may be too low" walau resolusi 4K. Jangan turunkan bitrate ini.

@@ -10,7 +10,7 @@
 // Frame PNG dialirkan (pipe) ke ffmpeg dan di-encode H.264 kualitas tinggi.
 //
 // Pakai:
-//   node render.mjs <file.html> [--duration 8] [--fps 60] [--crf 17] [--out folder]
+//   node render.mjs <file.html> [--duration 8] [--fps 60] [--crf 12] [--out folder]
 //   node render.mjs <folder>     (render semua .html di folder itu, mode batch)
 // Prasyarat: Node.js 18+, `npm install` sekali, ffmpeg tersedia di PATH
 // (atau set env FFMPEG_PATH / FFPROBE_PATH ke lokasi ffmpeg.exe/ffprobe.exe).
@@ -23,7 +23,7 @@ import puppeteer from 'puppeteer';
 
 const args = process.argv.slice(2);
 if (args.length === 0 || args.includes('--help')) {
-  console.log('Pakai: node render.mjs <file.html|folder> [--duration 8] [--fps 60] [--width 3840] [--height 2160] [--crf 17] [--out folder]');
+  console.log('Pakai: node render.mjs <file.html|folder> [--duration 8] [--fps 60] [--width 3840] [--height 2160] [--crf 12] [--out folder]');
   process.exit(args.length === 0 ? 1 : 0);
 }
 const opt = (name, def) => {
@@ -35,7 +35,7 @@ const duration = parseFloat(opt('duration', '8'));
 const fps = parseInt(opt('fps', '60'), 10);
 const width = parseInt(opt('width', '3840'), 10);
 const height = parseInt(opt('height', '2160'), 10);
-const crf = opt('crf', '17');
+const crf = opt('crf', '12');
 const outDir = path.resolve(opt('out', 'output'));
 const FFMPEG = process.env.FFMPEG_PATH || 'ffmpeg';
 const FFPROBE = process.env.FFPROBE_PATH || 'ffprobe';
@@ -128,7 +128,7 @@ for (const file of files) {
   });
 
   const ff = spawn(FFMPEG, ['-y', '-f', 'image2pipe', '-vcodec', 'png', '-framerate', String(fps),
-    '-i', '-', '-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf),
+    '-i', '-', '-an', '-vf', 'noise=alls=4:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-b:v', '60M', '-minrate', '50M', '-maxrate', '100M', '-bufsize', '200M',
     '-pix_fmt', 'yuv420p', '-r', String(fps), '-movflags', '+faststart', outFile],
     { stdio: ['pipe', 'ignore', 'pipe'] });
   let ffErr = '';
