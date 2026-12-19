@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Riset Microstock — MVP</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #121826;
+      --panel-2: #182032;
+      --border: #263147;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #3b82f6;
+      --green: #10b981;
+      --yellow: #f59e0b;
+      --red: #ef4444;
+      --purple: #8b5cf6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.45;
+    }
+    header {
+      padding: 18px 24px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between;
+      background: var(--panel);
+    }
+    h1 { margin: 0; font-size: 18px; font-weight: 700; }
+    .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .stats { display: flex; gap: 12px; flex-wrap: wrap; }
+    .stat {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 8px; padding: 6px 12px; font-size: 12px;
+    }
+    .stat b { font-size: 14px; color: #fff; margin-right: 4px; }
+    .container {
+      display: grid; grid-template-columns: 1fr 380px; gap: 16px;
+      padding: 16px 24px; max-width: 1600px; margin: 0 auto;
+    }
+    @media (max-width: 1100px) { .container { grid-template-columns: 1fr; } }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;
+      background: var(--panel); padding: 12px; border-radius: 10px; border: 1px solid var(--border);
+      align-items: center;
+    }
+    select, input, button, textarea {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 7px; padding: 7px 10px; font-size: 13px; outline: none;
+    }
+    select:focus, input:focus, textarea:focus { border-color: var(--accent); }
+    button { cursor: pointer; font-weight: 600; transition: 0.15s; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    button.primary:hover { filter: brightness(1.1); }
+    button.ghost:hover { border-color: var(--muted); }
+    .table-wrap {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      overflow: auto; max-height: calc(100vh - 200px);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    th {
+      position: sticky; top: 0; background: #151d2e; color: var(--muted);
+      font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+      cursor: pointer; user-select: none;
+    }
+    tr { cursor: pointer; }
+    tbody tr:hover { background: rgba(59, 130, 246, 0.08); }
+    tbody tr.active { background: rgba(59, 130, 246, 0.16); }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    }
+    .s5 { background: rgba(16,185,129,0.18); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
+    .s4 { background: rgba(59,130,246,0.18); color: #60a5fa; border: 1px solid rgba(59,130,246,0.35); }
+    .s3 { background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
+    .s2, .s1 { background: rgba(239,68,68,0.16); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
+    .tag {
+      display: inline-block; padding: 2px 6px; border-radius: 5px; font-size: 11px;
+      background: var(--panel-2); border: 1px solid var(--border); color: var(--muted);
+    }
+    .side {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+      padding: 16px; height: fit-content; position: sticky; top: 16px;
+    }
+    .side h2 { margin: 0 0 8px; font-size: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 4px; text-transform: uppercase; }
+    .prompt-box {
+      background: #0b101b; border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px; font-family: ui-monospace, monospace; font-size: 12px;
+      white-space: pre-wrap; color: #cbd5e1;
+    }
+    .row-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.65); display: none;
+      align-items: center; justify-content: center; z-index: 50;
+    }
+    .modal {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; width: min(500px, 92vw);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Data Riset Microstock — MVP</h1>
+      <div class="sub">Filter Platform / Kategori / Skor Peluang (1–5) + Routing & Prompt Flow Siap Pakai</div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="container">
+    <div>
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="Cari keyword / momen / catatan..." style="min-width:210px;flex:1" />
+        <select id="fPlatform">
+          <option value="">Platform: Semua</option>
+          <option value="Adobe">Adobe</option>
+          <option value="Vecteezy">Vecteezy</option>
+          <option value="Dreamstime">Dreamstime</option>
+        </select>
+        <select id="fCategory">
+          <option value="">Kategori: Semua</option>
+          <option value="Photo">Photo</option>
+          <option value="Video">Video</option>
+          <option value="Vector">Vector</option>
+          <option value="Illustration">Illustration</option>
+        </select>
+        <select id="fQuick">
+          <option value="">Filter Cepat: Semua</option>
+          <option value="empty">Supply Kosong (Perlu Cek)</option>
+          <option value="s5">Skor 5 (Prioritas)</option>
+          <option value="s4plus">Skor 4–5</option>
+          <option value="stop">Skor 1–2 (Stop Generik)</option>
+        </select>
+        <button class="primary" id="btnAdd">+ Keyword</button>
+        <button class="ghost" id="btnSaveCsv">Simpan ke CSV</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="skor">Skor</th>
+              <th data-sort="keyword">Keyword</th>
+              <th data-sort="adobe_supply">Supply Adobe</th>
+              <th data-sort="kategori">Kategori</th>
+              <th data-sort="momen">Momen</th>
+              <th>Routing</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <aside class="side" id="detail">
+      <div class="muted">Klik salah satu baris di tabel untuk melihat routing platform, rekomendasi produksi, prompt Flow, dan edit supply live.</div>
+    </aside>
+  </div>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <h2 style="margin-top:0">Tambah Keyword Riset</h2>
+      <div class="field"><label>Keyword</label><input id="nKw" style="width:100%" placeholder="contoh: indonesian batik craft" /></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="field"><label>Platform</label><input id="nPlat" style="width:100%" value="Adobe/Vecteezy/Dreamstime" /></div>
+        <div class="field"><label>Kategori</label><input id="nCat" style="width:100%" value="Video" /></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div class="field"><label>Supply Adobe</label><input id="nSup" type="number" style="width:100%" placeholder="kosongkan jika belum cek" /></div>
+        <div class="field"><label>Momen</label><input id="nMom" style="width:100%" value="evergreen" /></div>
+      </div>
+      <div class="field"><label>Routing</label><input id="nRoute" style="width:100%" value="B-roll 3 platform" /></div>
+      <div class="field"><label>Prompt Flow</label><textarea id="nPrompt" rows="2" style="width:100%"></textarea></div>
+      <div class="field"><label>Catatan</label><input id="nNote" style="width:100%" /></div>
+      <div class="row-actions" style="justify-content:flex-end">
+        <button class="ghost" id="btnCancelModal">Batal</button>
+        <button class="primary" id="btnSaveModal">Tambah</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let rows = [];
+    let selectedIdx = -1;
+    let sortKey = 'skor';
+    let sortAsc = false;
+
+    function parseCSV(text) {
+      const lines = text.replace(/\r\n/g, '\n').split('\n').filter(Boolean);
+      if (!lines.length) return [];
+      const parseLine = (line) => {
+        const out = []; let cur = ''; let inQ = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') {
+            if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+            else inQ = !inQ;
+          } else if (ch === ',' && !inQ) {
+            out.push(cur); cur = '';
+          } else cur += ch;
+        }
+        out.push(cur);
+        return out;
+      };
+      const headers = parseLine(lines[0]).map(h => h.trim());
+      return lines.slice(1).map((l, idx) => {
+        const vals = parseLine(l);
+        const obj = { _id: idx };
+        headers.forEach((h, i) => obj[h] = (vals[i] ?? '').trim());
+        return obj;
+      });
+    }
+
+    function toCSV(data) {
+      const headers = ['keyword','adobe_supply','freepik_supply','momen','skor_peluang','catatan','platform','kategori','routing','prompt_flow','sumber'];
+      const esc = (v) => {
+        const s = String(v ?? '');
+        return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+      };
+      return [headers.join(','), ...data.map(r => headers.map(h => esc(r[h])).join(','))].join('\n');
+    }
+
+    function calcAutoScore(row, hasDemandProof = false) {
+      const sup = Number(row.adobe_supply);
+      if (!row.adobe_supply || Number.isNaN(sup)) return Number(row.skor_peluang) || 3;
+      const momen = (row.momen || '').toLowerCase();
+      const kw = (row.keyword || '').toLowerCase();
+      const isNicheOrSeasonal = /indonesia|jakarta|bali|imlek|2027|eid|ramadan|umkm|qris/.test(momen + ' ' + kw);
+      let score = 3;
+      if (sup < 100000) score = isNicheOrSeasonal ? 5 : 4;
+      else if (sup <= 800000) score = 4;
+      else if (sup <= 2500000) score = 3;
+      else score = sup > 7000000 ? 1 : 2;
+      if (hasDemandProof && score < 5) score += 1;
+      return score;
+    }
+
+    function fmtNum(v) {
+      if (!v) return '<span class="tag">Belum cek</span>';
+      const n = Number(v);
+      return Number.isNaN(n) ? v : n.toLocaleString('id-ID');
+    }
+
+    function rekomendasi(skor) {
+      const s = Number(skor);
+      if (s >= 5) return 'GAS PRIORITAS — produksi & upload 2-3 bulan sebelum momen / niche lokal.';
+      if (s === 4) return 'PRODUKSI — evergreen kuat / supply menengah-rendah.';
+      if (s === 3) return 'SELEKTIF — wajib sudut lokal Indonesia / unik, jangan generik.';
+      return 'STOP — pasar jenuh (>2,5 jt), hindari tema generik.';
+    }
+
+    function renderStats() {
+      const total = rows.length;
+      const empty = rows.filter(r => !r.adobe_supply).length;
+      const s5 = rows.filter(r => Number(r.skor_peluang) === 5).length;
+      const stop = rows.filter(r => Number(r.skor_peluang) <= 2).length;
+      document.getElementById('stats').innerHTML = `
+        <div class="stat"><b>${total}</b>Total Tema</div>
+        <div class="stat"><b>${s5}</b>Skor 5</div>
+        <div class="stat"><b>${empty}</b>Supply Kosong</div>
+        <div class="stat"><b>${stop}</b>Stop (1–2)</div>
+      `;
+    }
+
+    function getFiltered() {
+      const q = document.getElementById('q').value.toLowerCase();
+      const plat = document.getElementById('fPlatform').value.toLowerCase();
+      const cat = document.getElementById('fCategory').value.toLowerCase();
+      const quick = document.getElementById('fQuick').value;
+
+      return rows.filter(r => {
+        if (q && !`${r.keyword} ${r.momen} ${r.catatan} ${r.routing}`.toLowerCase().includes(q)) return false;
+        if (plat && !`${r.platform} ${r.routing}`.toLowerCase().includes(plat)) return false;
+        if (cat && !r.kategori.toLowerCase().includes(cat)) return false;
+        if (quick === 'empty' && r.adobe_supply) return false;
+        if (quick === 's5' && Number(r.skor_peluang) !== 5) return false;
+        if (quick === 's4plus' && Number(r.skor_peluang) < 4) return false;
+        if (quick === 'stop' && Number(r.skor_peluang) > 2) return false;
+        return true;
+      }).sort((a, b) => {
+        let va, vb;
+        if (sortKey === 'skor') { va = Number(a.skor_peluang) || 0; vb = Number(b.skor_peluang) || 0; }
+        else if (sortKey === 'adobe_supply') { va = Number(a.adobe_supply) || 9e12; vb = Number(b.adobe_supply) || 9e12; }
+        else { va = (a[sortKey] || '').toLowerCase(); vb = (b[sortKey] || '').toLowerCase(); }
+        if (va < vb) return sortAsc ? -1 : 1;
+        if (va > vb) return sortAsc ? 1 : -1;
+        return 0;
+      });
+    }
+
+    function renderTable() {
+      renderStats();
+      const list = getFiltered();
+      const tbody = document.getElementById('tbody');
+      tbody.innerHTML = list.map(r => {
+        const s = Number(r.skor_peluang) || 1;
+        const active = r._id === selectedIdx ? 'active' : '';
+        return `<tr class="${active}" data-id="${r._id}">
+          <td><span class="badge s${s}">${s}</span></td>
+          <td><b>${r.keyword}</b><div class="muted">${r.catatan || ''}</div></td>
+          <td>${fmtNum(r.adobe_supply)}</td>
+          <td><span class="tag">${r.kategori || '-'}</span></td>
+          <td>${r.momen || '-'}</td>
+          <td><span class="tag">${r.routing || '-'}</span></td>
+        </tr>`;
+      }).join('');
+
+      tbody.querySelectorAll('tr').forEach(tr => {
+        tr.onclick = () => selectRow(Number(tr.dataset.id));
+      });
+    }
+
+    function selectRow(id) {
+      selectedIdx = id;
+      renderTable();
+      const r = rows.find(x => x._id === id);
+      if (!r) return;
+      const enc = encodeURIComponent(r.keyword);
+      document.getElementById('detail').innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+          <h2>${r.keyword}</h2>
+          <span class="badge s${r.skor_peluang}">Skor ${r.skor_peluang}</span>
+        </div>
+        <div class="muted" style="margin-bottom:12px">${rekomendasi(r.skor_peluang)}</div>
+
+        <div class="field">
+          <label>Routing Platform</label>
+          <div><span class="tag">${r.routing || '-'}</span> <span class="tag">Label Generative AI: Wajib</span></div>
+        </div>
+
+        <div class="field">
+          <label>Cek Supply Publik</label>
+          <div class="row-actions">
+            <a href="https://stock.adobe.com/search/video?k=${enc}" target="_blank"><button class="ghost" type="button">Adobe Video</button></a>
+            <a href="https://www.vecteezy.com/free-videos/${enc}" target="_blank"><button class="ghost" type="button">Vecteezy</button></a>
+            <a href="https://www.dreamstime.com/stock-video-footage/${enc}.html" target="_blank"><button class="ghost" type="button">Dreamstime</button></a>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Prompt Flow Siap Pakai</label>
+          <div class="prompt-box" id="pBox">${r.prompt_flow || '(Belum ada prompt khusus di seed — gunakan template riset 19 Des)'}</div>
+          ${r.prompt_flow ? '<div class="row-actions"><button class="ghost" id="btnCopyPrompt" type="button">Copy Prompt</button></div>' : ''}
+        </div>
+
+        <hr style="border:0;border-top:1px solid var(--border);margin:14px 0" />
+
+        <div class="field">
+          <label>Update Supply Adobe Live</label>
+          <input id="eSup" type="number" style="width:100%" value="${r.adobe_supply}" placeholder="Masukkan angka hasil pencarian" />
+        </div>
+        <div class="field">
+          <label><input id="eDemand" type="checkbox" /> Ada bukti demand (autocomplete/trending/penjualan) (+1 skor)</label>
+        </div>
+        <div class="field">
+          <label>Catatan + Tanggal Cek</label>
+          <textarea id="eNote" rows="2" style="width:100%">${r.catatan}</textarea>
+        </div>
+        <div class="row-actions">
+          <button class="primary" id="btnApplyRow" type="button">Hitung Ulang & Update</button>
+        </div>
+      `;
+
+      const cp = document.getElementById('btnCopyPrompt');
+      if (cp) cp.onclick = () => navigator.clipboard.writeText(r.prompt_flow);
+
+      document.getElementById('btnApplyRow').onclick = () => {
+        r.adobe_supply = document.getElementById('eSup').value.trim();
+        r.catatan = document.getElementById('eNote').value.trim();
+        const proof = document.getElementById('eDemand').checked;
+        r.skor_peluang = String(calcAutoScore(r, proof));
+        selectRow(id);
+      };
+    }
+
+    document.querySelectorAll('th[data-sort]').forEach(th => {
+      th.onclick = () => {
+        const k = th.dataset.sort;
+        if (sortKey === k) sortAsc = !sortAsc;
+        else { sortKey = k; sortAsc = false; }
+        renderTable();
+      };
+    });
+
+    ['q', 'fPlatform', 'fCategory', 'fQuick'].forEach(id => {
+      document.getElementById(id).oninput = renderTable;
+    });
+
+    document.getElementById('btnAdd').onclick = () => { document.getElementById('modalBg').style.display = 'flex'; };
+    document.getElementById('btnCancelModal').onclick = () => { document.getElementById('modalBg').style.display = 'none'; };
+    document.getElementById('btnSaveModal').onclick = () => {
+      const kw = document.getElementById('nKw').value.trim();
+      if (!kw) return;
+      const item = {
+        _id: rows.length ? Math.max(...rows.map(r => r._id)) + 1 : 0,
+        keyword: kw,
+        adobe_supply: document.getElementById('nSup').value.trim(),
+        freepik_supply: '',
+        momen: document.getElementById('nMom').value.trim(),
+        skor_peluang: '3',
+        catatan: document.getElementById('nNote').value.trim(),
+        platform: document.getElementById('nPlat').value.trim(),
+        kategori: document.getElementById('nCat').value.trim(),
+        routing: document.getElementById('nRoute').value.trim(),
+        prompt_flow: document.getElementById('nPrompt').value.trim(),
+        sumber: 'input manual'
+      };
+      item.skor_peluang = String(calcAutoScore(item, false));
+      rows.unshift(item);
+      document.getElementById('modalBg').style.display = 'none';
+      selectRow(item._id);
+    };
+
+    document.getElementById('btnSaveCsv').onclick = async () => {
+      const csv = toCSV(rows);
+      try {
+        const res = await fetch('/api/save.csv', { method: 'POST', body: csv });
+        if (res.ok) alert('Tersimpan ke seed-data-riset.csv!');
+        else alert('Gagal simpan ke server.');
+      } catch {
+        const blob = new Blob([csv], { type: 'text/csv' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'seed-data-riset.csv';
+        a.click();
+      }
+    };
+
+    fetch('/api/seed.csv')
+      .then(r => r.text())
+      .then(txt => {
+        rows = parseCSV(txt);
+        renderTable();
+      })
+      .catch(err => {
+        document.getElementById('detail').innerHTML = '<div class="muted">Gagal memuat /api/seed.csv: ' + err.message + '</div>';
+      });
+  </script>
+</body>
+</html>

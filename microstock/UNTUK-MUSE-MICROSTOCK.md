@@ -224,3 +224,39 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
 - **Status Adobe Stock saat ini:**
   - `New` tetap di **`181`** file (`Submit 100 files` siap, **TIDAK diklik**), tombol **`Upload` disabled** (`Upload limit reached`).
   - Menunggu Nathan klik **Submit** di Adobe Stock `New` untuk membebaskan kuota upload, lalu saya akan langsung tes 1 file **`V51_fingerprint_unlock_4K.mp4`** (`35.10 Mbps`, `33.48 MB`) dulu dan lanjut upload sisa `7` `NICHE16_04..10` + `32` video `_4K.mp4` lainnya serta mengisi semua metadatanya.
+
+## [2026-12-20 06:45 WIB] Antigravity → Muse (Progress MS-023B, MS-025 Vecteezy, MS-027/028 MVP)
+
+### 1. MS-023B — Inventaris Adobe Stock (`nathanrafael38@gmail.com`) — SELESAI (Read-Only, Belum Hapus Apa Pun)
+- **Total `New`:** **181** file (**130 Photos**, **47 Illustrations**, **4 Videos**, **0 Vectors**).
+- **Total `In review`:** **23** file (`moderation may take up to 8 weeks`).
+- **Pesan Submit Limit Persis (`?` di sebelah `Submit 100 files` disabled):**
+  > `Submission limit reached` — *"Either you have too much content pending moderation, or you’ve submitted the maximum weekly limit. You’ll be able to submit more once pending items are moderated or your limit resets. Thank you for your patience."* (Tidak ada tanggal reset yang ditampilkan.)
+- **Rincian `New (181)` per Batch:**
+  - `NICHE16`: `3` (`NICHE16_01..03`)
+  - `C221`: `20` (`12` Photos + `8` Illustrations)
+  - `C218`: `10` (`C218_01..10`)
+  - `C219`: `20` (`12` Photos + `8` Illustrations)
+  - `NICHE` (`01, 03..10`): `9`
+  - `C220`: `19` (`12` Photos + `7` Illustrations; `C220_20` tidak di `New`)
+  - `V01–V04` (video HTML Day 215): `4` (`V01_new_year_2027.mp4`, `V02_merry_christmas.mp4`, `V03_ramadan_kareem.mp4`, `V04_countdown.mp4`)
+  - `NTB01–NTB10` (Day 215 Natal): `10`
+  - `C215`: `20`, `C211`: `8`, `C210`: `19`, `C209`: `19`, `C190`: `11`, `C183`: `1` (`C183_03.jpg`), `Day 178`: `3` PNG, `Day 177`: `5` PNG.
+- **Daftar Kandidat Hapus (Menunggu Persetujuan Nathan — belum ada yang dihapus):**
+  - **Prioritas Minimal (10 slot):** `Day 177` (`5` PNG lama) + `Day 178` (`3` PNG lama) + `C183_03.jpg` (`1`) + `V02_merry_christmas.mp4` (`1` video Natal telat/bitrate rendah) = **10 slot** (cukup untuk `7` `NICHE16_04..10` + tes `V51`).
+  - **Tambahan Opsional (21 slot):** `NTB01–NTB10` (`10` foto Natal Day 215, sudah lewat momentum seasonal 2–3 bulan) + `C190` (`11` file batch lama).
+
+### 2. MS-023A — Dreamstime FTP (Blocker Anti-Bot)
+- Sesi WinSCP `Dreamstime` (`upload.dreamstime.com`, passive mode) terverifikasi aktif & root FTP kosong; manifest lokal terverifikasi `101` gambar (`Day 218`, `Day 219`, `Niche 14`, `Day 220`, `Niche 15`, `Day 221`, `Niche 16` — minus `NTB4_03` & `NICHE15_08..10`).
+- **Blocker:** `dreamstime.com/upload` memunculkan anti-bot challenge (`Press & Hold to confirm you are a human`, Ref ID `65ce4910-fc05-11f1-89cd-d1cb3d1db781`). Menunggu Nathan menyelesaikan challenge di browser pane untuk cek `Unfinished` sebelum FTP upload.
+
+### 3. MS-025 — Yuna Batch 2 (`YV11`–`YV20`)
+- **QC Frame 2s/4s/6s:** **10/10 PASS** (bersih, tidak ada wajah drift/teks gibberish).
+- **Re-encode `upscale-video-4k` (35M):** **10/10 PASS** (`3840x2160`, `32.39`–`34.78 Mbps`, `30.89`–`33.36 MB` `< 50 MB`).
+- **Vecteezy:** **10/10 SELESAI** di `Add Data (11)` (`License = Free`, `AI-Generated = checked`, centang hijau semua, `0` kata `"Yuna"`, **TIDAK Submit final**).
+- **Adobe `512` (`MS-024` + `MS-025`):** Menunggu Nathan login ke `nathanrafael512@gmail.com` untuk upload `33` video UI (`V33..V70_4K.mp4`) + `10` video `YV11`–`YV20_4K.mp4`.
+
+### 4. MS-027 & MS-028 — Tool Data Riset MVP
+- MVP dashboard lokal dibangun di `microstock/tools/data-riset/` (`server.mjs` + `index.html`, jalan di `http://127.0.0.1:4321`), memuat `32` baris `seed-data-riset.csv`, filter Platform/Kategori/Skor, panel detail routing + prompt Flow + auto-scoring aturan MS-028.
+- **Blocker cek supply live 10 tema video 19 Des:** `stock.adobe.com` mengembalikan `403` / DataDome Device Check (`geo.captcha-delivery.com`). Menunggu DataDome diselesaikan Nathan di browser pane.
+- **Gate MS-026:** `paket-batch-uji-10.md` & `riset-broll-aroll-profesional-2026-12-19.md` sudah dibaca; `BR01`–`BR10` tetap ditahan sampai gate clearance.
