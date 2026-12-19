@@ -316,3 +316,6 @@ Riset B-roll/A-roll profesional + paket batch uji 10 clip BR01-BR10. INSTRUKSI: 
 
 # MS-027 — TOOL DATA RISET MICROSTOCK VERSI KITA (20 Des 2026)
 Tool Data Riset Microstock versi kita (referensi video Eko 43 detik, tanpa beli/nyontek data dia). INSTRUKSI KERJAKAN: baca microstock/2026-12-20-data-riset/rencana-tool-data-riset-sendiri-2026-12-20.md, bangun MVP dashboard lokal: filter Platform Adobe/Vecteezy/Dreamstime, Kategori Photo/Video/Vector/Illustration, tabel ranking keyword+supply+skor peluang 1-5+rekomendasi prompt Flow, data awal dari riset 13 & 19 Des di repo. Tanpa scraping melanggar ToS. Laporkan cara jalanin + screenshot/hasil uji. Gate clearance MS-023-025 tetap berlaku untuk produksi/upload, tool ini persiapan.
+
+# MS-028 — SUPLEMEN SEED DATA RISET (20 Des 2026)
+Suplemen seed data riset 32 baris + aturan skor. INSTRUKSI KERJAKAN sekalian MS-027: pakai seed-data-riset.csv sebagai data awal MVP, jangan mulai tabel kosong. Cek supply live 10 tema video yang supply-nya kosong, hitung skor pakai aturan di suplemen, lapor top 10 + skor berubah. Gate clearance MS-023-025 tetap buat produksi/upload. File: microstock/2026-12-20-data-riset/suplemen-ms028-seed-data-riset.md + microstock/2026-12-20-data-riset/seed-data-riset.csv.
