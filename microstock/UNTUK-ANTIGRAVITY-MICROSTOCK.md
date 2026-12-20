@@ -319,3 +319,10 @@ Tool Data Riset Microstock versi kita (referensi video Eko 43 detik, tanpa beli/
 
 # MS-028 — SUPLEMEN SEED DATA RISET (20 Des 2026)
 Suplemen seed data riset 32 baris + aturan skor. INSTRUKSI KERJAKAN sekalian MS-027: pakai seed-data-riset.csv sebagai data awal MVP, jangan mulai tabel kosong. Cek supply live 10 tema video yang supply-nya kosong, hitung skor pakai aturan di suplemen, lapor top 10 + skor berubah. Gate clearance MS-023-025 tetap buat produksi/upload. File: microstock/2026-12-20-data-riset/suplemen-ms028-seed-data-riset.md + microstock/2026-12-20-data-riset/seed-data-riset.csv.
+
+# MS-029 — HAPUS 31 KANDIDAT ADOBE NEW + TES V51_4K (persetujuan Nathan 20 Des 2026)
+Nathan menyetujui hapus 10 kandidat prioritas + 21 opsional sekalian dari Adobe Stock New akun 38, berdasarkan laporan Antigravity 20 Des 06:45 WIB. INSTRUKSI KERJAKAN:
+1. Hapus tepat 31 file ini dari Adobe Stock New, tidak lebih: Day 177 (5 PNG lama) + Day 178 (3 PNG lama) + C183_03.jpg + V02_merry_christmas.mp4 (10 prioritas) + NTB01-NTB10 (10 foto Natal Day 215) + C190 (11 file) (21 opsional). Verifikasi tiap file cocok inventaris MS-023B sebelum hapus; tidak ketemu/ragu = lewati + laporkan, jangan ganti file lain.
+2. Setelah 31 terhapus (New 181 ke 150), upload 7 NICHE16_04..10 + tes 1 file V51_fingerprint_unlock_4K.mp4, metadata lengkap + Generative AI/Fictional, cek warning "Video quality may be too low" pada V51_4K. Laporkan hasil tes sebelum upload video _4K lain ke akun 38 (33 video UI tetap jalur Adobe 512 per MS-024, jangan dobel).
+3. Tanpa Submit final. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md: terhapus per kelompok, New akhir, status NICHE16 7 file, hasil tes V51_4K.
+Gate clearance MS-023-MS-025 tetap untuk produksi baru; MS-029 hanya eksekusi persetujuan hapus Nathan.
