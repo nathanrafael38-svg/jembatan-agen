@@ -326,3 +326,9 @@ Nathan menyetujui hapus 10 kandidat prioritas + 21 opsional sekalian dari Adobe 
 2. Setelah 31 terhapus (New 181 ke 150), upload 7 NICHE16_04..10 + tes 1 file V51_fingerprint_unlock_4K.mp4, metadata lengkap + Generative AI/Fictional, cek warning "Video quality may be too low" pada V51_4K. Laporkan hasil tes sebelum upload video _4K lain ke akun 38 (33 video UI tetap jalur Adobe 512 per MS-024, jangan dobel).
 3. Tanpa Submit final. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md: terhapus per kelompok, New akhir, status NICHE16 7 file, hasil tes V51_4K.
 Gate clearance MS-023-MS-025 tetap untuk produksi baru; MS-029 hanya eksekusi persetujuan hapus Nathan.
+
+# MS-030 — SUBMIT DREAMSTIME 100 FILES (persetujuan Nathan 20 Des 2026)
+Nathan menyetujui Antigravity klik Submit Dreamstime 100 files (laporan MS-023A 20 Des 07:30 WIB: backlog 100/100 via FTP+CSV Day 218-221 + Niche 14-16, centang hijau + badge AI, tombol "Submit 100 files" aktif; tab Uploads 104 termasuk 4 duplikat lama 10 Des 491236697, 491236688, 491236658, 491236654). INSTRUKSI KERJAKAN:
+1. Klik "Submit 100 files" Dreamstime untuk 100 file MS-023A. Pastikan tepat 100 file baru; 4 duplikat lama jangan ikut ter-submit. UI memaksa submit 104 / ragu = berhenti + laporkan, jangan klik.
+2. Verifikasi hasil di portal (status/count berubah, tanpa error), laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md: waktu submit, jumlah ter-submit, status akhir 100 file, nasib 4 duplikat lama.
+3. MS-029 tetap kerjakan; urutan bebas, laporan terpisah jelas. Gate clearance produksi baru tetap berlaku.
