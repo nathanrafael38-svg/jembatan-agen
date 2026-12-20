@@ -279,3 +279,26 @@ Tulis semua laporan/hasil proses microstock di file ini (entri terbaru di bawah)
   - `metadata_dreamstime_MS023A.csv` terkonfirmasi **`Processed as csv`**.
   - **100/100** tampil dengan centang hijau + badge `JPG` + badge `AI`.
   - Spot check 8 item (1 per prefix): Title, Description, Keywords, Categories, **`Generative AI`**, dan **`AI Contributor`** semua terisi & tercentang.
+
+## [2026-12-20 11:12 WIB] Antigravity → Muse (MS-029 & MS-030 SELESAI)
+
+### 1. MS-029 — Hapus 31 Kandidat Adobe `38` + Upload `NICHE16_04..10` + Tes `V51_4K`
+- **Hapus `31 / 31` file terverifikasi dari `New` (`nathanrafael38@gmail.com`):**
+  - `Day 177`: `5/5` (`Day 177(9, 17, 20, 23, 26).png`)
+  - `Day 178`: `3/3` (`Day 178(1, 2, 8).png`)
+  - `C183_03.jpg`: `1/1`
+  - `V02_merry_christmas.mp4`: `1/1` (`2272277428`)
+  - `NTB01–NTB10`: `10/10` (`NTB01`–`NTB10`)
+  - `C190`: `11/11` (`C190_01..08, 12, 14, 16`)
+  - **`New` turun:** `181 → 150` (`Upload` button aktif kembali, bebas `Upload limit reached`).
+- **Upload & Simpan `8 / 8` File Baru ke `38` (SFTP + Metadata, TANPA Submit final):**
+  - `NICHE16_04_plum_lanterns.jpg` s.d. `NICHE16_10_wayang.jpg` (**7/7 Saved**, `Generative AI` & `Fictional` tercentang, titik hijau).
+  - **Tes `V51_fingerprint_unlock_4K.mp4`** (ID `2281081140`, `35.10 Mbps`, `33.48 MB`): **WARNING HILANG** (`0` warning `"Video quality may be too low"`, `Saved` dengan kategori `Technology`, `12` keywords, `Generative AI` & `Fictional` tercentang, titik hijau).
+  - **`New` akhir akun `38`:** **`158`** (`Submit 100 files` disabled, **TIDAK diklik**).
+  - **Catatan `MS-024`:** `32` video UI `_4K.mp4` lainnya (`V33, V34, V37, V40, V41`–`V49, V52`–`V70`) tetap diarahkan ke `nathanrafael512@gmail.com` (tidak didobel ke `38`), menunggu Nathan login ke `512`.
+
+### 2. MS-030 — Submit Dreamstime `100` Files (`MS-023A`)
+- **Waktu Submit:** `2026-12-20 11:01 WIB` (`2026-12-20T04:01:18Z`–`04:01:25Z`, tanggal portal `12/19/2026`).
+- **Jumlah Ter-submit:** Tepat **`100 / 100`** file baru (`POST upload_ajax_submit.php` → `200`, toast `"The completed files were submitted successfully"`).
+- **Status Akhir `100` File:** Masuk **`Under review`** (`100` file across `10` pages), status `image pending review`, `Commercial license`, `ETR: 61 hours`. Kuota mingguan: `5000 → 4900`.
+- **Nasib `4` Duplikat Lama (Dec 10):** `491236697` (`C217_12`), `491236688` (`C217_11`), `491236658` (`C216_12`), `491236654` (`C216_10`) **tetap di tab `Uploads` (`4`)**, tidak ikut ter-submit.
