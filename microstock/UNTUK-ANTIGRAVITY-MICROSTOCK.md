@@ -342,3 +342,6 @@ Nathan memerintahkan video yang tidak bisa masuk Adobe 38 karena limit upload di
 
 # MS-032 — FOKUS ADOBE 512: VECTOR + VIDEO (keputusan Nathan 21 Des 2026)
 Akun Adobe nathanrafael512@gmail.com fokusnya vector dan video yang sudah kita buat. Artinya: video UI _4K overflow MS-031 + Yuna Batch 2 video masuk 512, batch vector C-Vector tetap 512 Adobe saja. Foto/raster C-Day tetap akun 38. Jangan campur foto raster ke 512. Metode Eko batch 512 menyesuaikan fokus ini: riset vector + video. Laporkan pemisahan ini di laporan MS-031.
+
+# MS-033 — PAKET MOTION ILUSTRASI STOK + CERITASUDUTKAMAR (21 Des 2026)
+Referensi format Reel @motionformat, isi original ceritasudutkamar. File: microstock/2026-12-21-motion/paket-motion-ilustrasi-ceritasudutkamar-2026-12-21.md. INSTRUKSI: baca paketnya, siapkan folder + metadata draft 10 prompt vertikal. Generate batch uji hanya setelah gate clearance lepas / aba-aba Nathan-Muse. Versi stok tanpa teks ke Adobe 512 (fokus video), versi teks+Kartu komentar buat Instagram ceritasudutkamar, jangan posting IG tanpa persetujuan Nathan. Laporkan kesiapan + yang kurang.
