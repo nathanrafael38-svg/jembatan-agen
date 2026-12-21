@@ -332,3 +332,10 @@ Nathan menyetujui Antigravity klik Submit Dreamstime 100 files (laporan MS-023A 
 1. Klik "Submit 100 files" Dreamstime untuk 100 file MS-023A. Pastikan tepat 100 file baru; 4 duplikat lama jangan ikut ter-submit. UI memaksa submit 104 / ragu = berhenti + laporkan, jangan klik.
 2. Verifikasi hasil di portal (status/count berubah, tanpa error), laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md: waktu submit, jumlah ter-submit, status akhir 100 file, nasib 4 duplikat lama.
 3. MS-029 tetap kerjakan; urutan bebas, laporan terpisah jelas. Gate clearance produksi baru tetap berlaku.
+
+# MS-031 — VIDEO UI _4K OVERFLOW KE ADOBE 512, EKSEKUSI SEKARANG (perintah Nathan 21 Des 2026)
+Nathan memerintahkan video yang tidak bisa masuk Adobe 38 karena limit upload dilempar ke Adobe nathanrafael512@gmail.com. Ini eksekusi MS-024. INSTRUKSI KERJAKAN:
+1. Hitung ulang live video UI _4K yang belum saved di Adobe 38 (laporan menyebut 32 dan 33, pakai hitungan live), dedupe yang sudah saved di 38 termasuk V51_4K tes MS-029.
+2. Upload sisanya ke Adobe 512: metadata lengkap, Generative AI/Fictional, bitrate 35M <50MB, tanpa Submit final. Login 512: kalau butuh Nathan login/OTP/CAPTCHA, berhenti di titik itu dan laporkan persis yang dibutuhkan, jangan tebak password.
+3. Sekalian 10 Yuna Batch 2 (MS-025) bila belum masuk Adobe: jalur sama Adobe 512 bila 38 limit, Vecteezy Add Data yang sudah ada jangan didobel, tanpa Submit final.
+4. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per file: akun tujuan, saved/gagal + alasan, New akhir tiap akun. Ini pintu terakhir gate clearance; laporkan jelas kalau clearance sudah lepas.
