@@ -339,3 +339,6 @@ Nathan memerintahkan video yang tidak bisa masuk Adobe 38 karena limit upload di
 2. Upload sisanya ke Adobe 512: metadata lengkap, Generative AI/Fictional, bitrate 35M <50MB, tanpa Submit final. Login 512: kalau butuh Nathan login/OTP/CAPTCHA, berhenti di titik itu dan laporkan persis yang dibutuhkan, jangan tebak password.
 3. Sekalian 10 Yuna Batch 2 (MS-025) bila belum masuk Adobe: jalur sama Adobe 512 bila 38 limit, Vecteezy Add Data yang sudah ada jangan didobel, tanpa Submit final.
 4. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per file: akun tujuan, saved/gagal + alasan, New akhir tiap akun. Ini pintu terakhir gate clearance; laporkan jelas kalau clearance sudah lepas.
+
+# MS-032 — FOKUS ADOBE 512: VECTOR + VIDEO (keputusan Nathan 21 Des 2026)
+Akun Adobe nathanrafael512@gmail.com fokusnya vector dan video yang sudah kita buat. Artinya: video UI _4K overflow MS-031 + Yuna Batch 2 video masuk 512, batch vector C-Vector tetap 512 Adobe saja. Foto/raster C-Day tetap akun 38. Jangan campur foto raster ke 512. Metode Eko batch 512 menyesuaikan fokus ini: riset vector + video. Laporkan pemisahan ini di laporan MS-031.
