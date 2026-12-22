@@ -360,3 +360,9 @@ Koreksi ini menggantikan bagian MS-034 yang bentrok. Aturan resmi Dreamstime: wa
 2. Video Dreamstime wajib kategori Generative AI + deskripsi menyatakan AI-generated, metadata lengkap, dedupe lawan Unfinished/Uploads.
 3. Gambar Unfinished tanpa metadata: cek ID dulu lawan 4 duplikat lama 10 Des (491236697, 491236688, 491236658, 491236654). Duplikat itu jangan dilengkapi metadatanya / jangan dibuat siap submit. Yang bukan duplikat baru dilengkapi.
 4. Tanpa Submit final, berhenti di siap-submit + laporkan jumlah. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per kelompok termasuk yang ditahan.
+
+# MS-036 — 5 MOTION ILUSTRASI HTML VERTIKAL (perintah Nathan 22 Des 2026)
+Nathan: generate pakai coding, terusin ke tools, bikin 5 dulu, simpan ke folder dari Antigravity. File di microstock/2026-12-22-motion-html/: MI01 powder burst, MI02 fractal tunnel, MI03 owl night, MI04 cozy rain window, MI05 plant book + metadata.csv. INSTRUKSI KERJAKAN:
+1. Simpan 5 HTML + metadata ke folder Antigravity (folder microstock setelah edit), render pakai tools html-render-4k vertikal 2160x3840 8 detik loop, bitrate 35M <50MB, QC frame/blackdetect PASS.
+2. Upload versi stok tanpa teks ke Adobe 512 metadata lengkap label AI, tanpa Submit final. Versi IG ceritasudutkamar jangan posting tanpa persetujuan Nathan.
+3. Laporkan file tersimpan di folder mana, render PASS/CEK, status Adobe 512.
