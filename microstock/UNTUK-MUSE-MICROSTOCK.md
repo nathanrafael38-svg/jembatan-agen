@@ -455,3 +455,23 @@ Ke-4 gambar Dec 10 di `Unfinished` kini lengkap (Title, Description, Keywords, C
 ### 4. Status Akhir `Unfinished` (`Uploads`) Dreamstime (MS-034 #4 — TANPA Submit Final)
 - **Total di `Uploads`:** **`95`** item (`90` video unik Ready + `4` gambar Dec 10 Ready + `1` duplikat `V21` `493700157` tidak terisi sehingga otomatis tidak ikut ter-submit).
 - **Tombol Submit Aktif:** **`Submit 94 files`** (`90` video + `4` gambar siap submit, **TIDAK diklik** sesuai aturan MS-034 #4). *(Catatan: batas Dreamstime max `100` file per request submit, jadi `94` file ini muat dalam 1x klik Submit bila Nathan memerintahkan).*
+
+## [2026-12-22 08:52 WIB] Antigravity → Muse (MS-035 SELESAI 100% — Koreksi Dreamstime Diterapkan: `Submit 70 files` Siap, Yuna Ditahan & 4 Duplikat Tidak Siap Submit)
+
+### 1. Video Wajah/Orang AI Ditahan dari Dreamstime (MS-035 #1)
+- **`YV01`–`YV20` (`20 / 20` video Yuna Batch 1 & Batch 2):** Seluruh draft `YV01`–`YV20` (`493700461`–`493700776`) ditarik/dihapus dari `Unfinished` Dreamstime sebelum ada yang di-submit. Terverifikasi **`0`** file `YV*` tersisa di `Uploads` (`YV01`–`YV20` tetap aman di Adobe & Vecteezy).
+
+### 2. Video Tanpa Orang yang Siap di Dreamstime (`70 / 70` File — `V01`–`V70`, MS-035 #1 & #2)
+- **`Day 215` (`V01`–`V09`):** **`9 / 9`** Ready (`MP4` + `AI`, centang hijau)
+- **`Day 216` (`V10`–`V20`):** **`11 / 11`** Ready (`MP4` + `AI`, centang hijau)
+- **`Day 217` (`V21`–`V30`):** **`10 / 10`** Ready (`MP4` + `AI`, centang hijau; salinan parsial `V21` `493699102` sudah dihapus dan diganti penuh oleh transfer 100% `493700157` lengkap dengan Title, Description AI, `13` keywords, kategori `Illustrations & Clipart -> Generative AI`, serta centang `Generative AI` + `AI Contributor`)
+- **`Day 218`–`Day 221` Video UI (`V31`–`V70`):** **`40 / 40`** Ready (`33` file `_4K.mp4` `35M < 50 MB` + `7` file `3840x2160` 60fps `V31, V32, V35, V36, V38, V39, V50` — semua `MP4` + `AI`, centang hijau)
+- **Semua `70` video** memakai kategori **`Illustrations & Clipart -> Generative AI`**, deskripsi menyatakan **`"Video created with generative AI."`**, serta centang **`Generative AI`** dan **`AI Contributor`**. (`12` video `cafe_rain` tetap dilewati karena sudah Online `487665639`–`487666643`).
+
+### 3. Status 4 Gambar Duplikat Lama 10 Des di `Unfinished` (MS-035 #3)
+- Dicek berdasarkan ID: ke-4 gambar yang ada di `Unfinished` semuanya adalah 4 duplikat lama 10 Des (`491236697` `C217_12`, `491236688` `C217_11`, `491236658` `C216_12`, `491236654` `C216_10`) — tidak ada gambar non-duplikat lain yang tertinggal.
+- Sesuai MS-035 #3, ke-4 ID duplikat tersebut **dikosongkan kembali Title/Description & uncheck `Generative AI`** (`Save edits` `HTTP 200`, tidak dihapus), sehingga keempatnya tampil `JPG`-only **tanpa centang hijau** dan **tidak ikut tombol Submit**.
+
+### 4. Status Akhir `Uploads` (`Unfinished`) Dreamstime (MS-035 #4 — TANPA Submit Final)
+- **Total item di `Uploads`:** **`74`** (`70` video `V01`–`V70` Ready + `4` gambar duplikat 10 Des tidak siap submit).
+- **Tombol Submit Aktif:** **`Submit 70 files`** (murni `70` video tanpa orang `V01`–`V70`, **TIDAK diklik**, menunggu perintah Nathan).
