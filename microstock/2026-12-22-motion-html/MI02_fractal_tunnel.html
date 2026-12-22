@@ -1,5 +1,5 @@
-<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0;box-sizing:border-box}body{width:2160px;height:3840px;overflow:hidden;background:#0b1026;font-family:Arial}canvas{width:2160px;height:3840px}</style></head><body><canvas id=c width=2160 height=3840></canvas><script>
-const x=document.getElementById('c').getContext('2d');const W=2160,H=3840;
-function loop(t){const s=(t%8000)/8000;draw(s);requestAnimationFrame(loop)}requestAnimationFrame(loop);
-function draw(s){x.fillStyle='#07031a';x.fillRect(0,0,W,H);for(let i=0;i<90;i++){const p=((i/90+s)%1),r=30+p*p*1700;x.strokeStyle=`hsl(${180+p*160},95%,${45+p*25}%)`;x.lineWidth=6+p*36;x.beginPath();x.arc(W/2+Math.cos(i)*90,H/2+Math.sin(i*1.3)*140,r,i,i+4.4);x.stroke()}}
+<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}body{width:2160px;height:3840px;overflow:hidden;background:#0b1026}canvas{width:2160px;height:3840px}</style></head><body><canvas id=c width=2160 height=3840></canvas><script>
+const x=document.getElementById('c').getContext('2d'),W=2160,H=3840;let seed=7;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+function loop(t){seed=7;draw((t%8000)/8000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+function draw(s){x.fillStyle='#05010f';x.fillRect(0,0,W,H);for(let i=0;i<160;i++){let p=((i/160+s)%1),r=20+p*p*1900;x.strokeStyle=`hsla(${170+p*190},100%,${40+p*35}%,${.25+p*.75})`;x.lineWidth=3+p*54;x.beginPath();x.arc(1080+Math.cos(i*2.4)*130,1920+Math.sin(i*1.7)*220,r,i,i+4.8);x.stroke()}for(let i=0;i<700;i++){x.fillStyle='#fff';x.globalAlpha=R()*.8;x.fillRect(R()*W,R()*H,4,4)}x.globalAlpha=1}
 </script></body></html>

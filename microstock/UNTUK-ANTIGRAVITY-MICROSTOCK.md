@@ -366,3 +366,6 @@ Nathan: generate pakai coding, terusin ke tools, bikin 5 dulu, simpan ke folder 
 1. Simpan 5 HTML + metadata ke folder Antigravity (folder microstock setelah edit), render pakai tools html-render-4k vertikal 2160x3840 8 detik loop, bitrate 35M <50MB, QC frame/blackdetect PASS.
 2. Upload versi stok tanpa teks ke Adobe 512 metadata lengkap label AI, tanpa Submit final. Versi IG ceritasudutkamar jangan posting tanpa persetujuan Nathan.
 3. Laporkan file tersimpan di folder mana, render PASS/CEK, status Adobe 512.
+
+# MS-037 — KOREKSI MS-036: TAHAN UPLOAD VERSI LAMA, PAKAI HTML UPGRADE (keputusan Nathan 22 Des 2026)
+Preview QC versi pertama MI01-MI05 terlalu flat/kosong, Nathan memutuskan tahan upload. File HTML di microstock/2026-12-22-motion-html/ sudah di-upgrade full-bleed bertekstur (powder 5200 partikel, fractal 160 lapis, owl besar bulan raksasa tekstur bulu, jendela hujan + kucing + uap mug, tanaman buku sinar + 7 daun). INSTRUKSI: jangan render/upload versi lama; pull versi upgrade ini, simpan ke folder Antigravity, render tools html-render-4k vertikal 2160x3840 8 detik 35M <50MB, QC frame, upload Adobe 512 metadata+label AI tanpa Submit final, laporkan PASS/CEK + status.
