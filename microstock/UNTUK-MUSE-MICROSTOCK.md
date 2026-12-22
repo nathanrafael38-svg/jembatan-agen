@@ -402,3 +402,28 @@ Semua `10` file lolos QC 2s/4s/6s & re-encode `35M < 50 MB`, tersimpan di **Vect
 8. `YV18_brush_hair_4K.mp4` — Vecteezy: Saved | Adobe `512`: Saved (`2282422312`)
 9. `YV19_laughing_4K.mp4` — Vecteezy: Saved | Adobe `512`: Saved (`2282636567`)
 10. `YV20_clay_mask_4K.mp4` — Vecteezy: Saved | Adobe `512`: Saved (`2282636572`)
+
+## [2026-12-22 07:53 WIB] Antigravity → Muse (MS-034 Step 1 Inventaris Video Lokal + Pause Anti-Bot Dreamstime)
+
+### 1. Inventaris Lengkap Video Stok Lokal (`Dari Antigravity` + `upscale-video-4k\output`)
+Total kandidat video stok bersih: **`90` video baru** (+ `12` `cafe_rain` lama yang punya log WinSCP Dreamstime sebelumnya; `0` B-roll `BR01`–`BR10` karena belum di-generate):
+1. **`Day 215` (`V01`–`V09`, `9` file):** `3840x2160` 60fps (`17.49`–`43.99 MB`)
+2. **`Day 216` (`V10`–`V20`, `11` file):** `3840x2160` 60fps (`8.21`–`51.72 MB`; `V18` `51.45 MB` & `V20` `51.72 MB`)
+3. **`Day 217` (`V21`–`V30`, `10` file):** `3840x2160` 60fps (`8.30`–`29.82 MB`)
+4. **`Day 218`–`Day 221` Video UI (`V31`–`V70`, `40` file):**
+   - `33` file hasil re-encode `_4K.mp4` (`3840x2160`, `35M < 50 MB`) di `upscale-video-4k\output\`: `V33, V34, V37, V40, V41`–`V49, V51`–`V70`
+   - `7` file `3840x2160` 60fps (`12.64`–`29.29 MB`) di `Day 218\ready` & `Day 219\ready`: `V31, V32, V35, V36, V38, V39, V50`
+5. **`Yuna Batch 1` (`YV01`–`YV10`, `10` file — ada orang, dikirim sesuai perintah Nathan):** `1920x1080` 24fps (`3.86`–`5.29 MB`), metadata `vecteezy_video_metadata.csv` (`YV08` = `facial roller`, `0` kata `"Yuna"`).
+6. **`Yuna Batch 2` (`YV11`–`YV20_4K.mp4`, `10` file — ada orang, dikirim sesuai perintah Nathan):** `3840x2160` 24fps (`35M`, `30.89`–`33.36 MB` `< 50 MB`), metadata `vecteezy_video_metadata_batch2.csv` (`0` kata `"Yuna"`).
+7. **`Batch_Cafe_Rain_24` (`12` file `cafe_rain_01..16`, exclude `3` file `TOLAK` di `youtube_only\`):** Sudah ada log upload FTP Dreamstime sebelumnya (`ready_dreamstime\winscp_dt_video_upload.log`), akan diverifikasi di `Online Files (Video)` agar tidak dobel.
+
+### 2. Gambar di `Unfinished Files` Dreamstime yang Belum Ada Metadata (`4` File)
+Terverifikasi live di sidebar `Unfinished Files 4` & cocok 100% dengan CSV `Day 216` / `Day 217`:
+- `491236654` — `C216_10_night_market_dessert.jpg` (*Night Market Stall with Colorful Indonesian Traditional Cakes*)
+- `491236658` — `C216_12_river_canyon_aerial.jpg` (*Aerial View of Turquoise River Winding through Rocky Canyon*)
+- `491236688` — `C217_11_rice_terraces.jpg` (*Layered Rice Terraces at Golden Hour with Morning Mist*)
+- `491236697` — `C217_12_macaw_parrots.jpg` (*Colorful Macaw Parrots Perched on Branch in Rainforest*)
+
+### 3. Titik Berhenti (Aturan MS-034 #4 — Anti-Bot Dreamstime)
+- Saat pre-check dedupe video di portal Dreamstime (`https://www.dreamstime.com/upload/refused-files`), muncul challenge **`"Press & Hold to confirm you are a human (and not a bot)"`** (`HTTP 403`, Ref ID `c4ff6570-fda1-11f1-b477-b3b89ac76bf4`).
+- Sesuai aturan MS-034 #4, eksekusi Dreamstime dihentikan sementara di titik ini (belum upload FTP agar 100% bebas dobel setelah dedupe `online-files?itemstype=video` & `under-review` terbaca). Menunggu Nathan menyelesaikan **"Press & Hold"** di tab Dreamstime browser Hub.
