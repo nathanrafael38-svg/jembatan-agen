@@ -375,3 +375,6 @@ Nathan: v2 lolos semua, paketkan buat Adobe 512 tanpa Submit final. File MP4 v2 
 
 # MS-039 — KOREKSI MS-038: FILE DRIVE BELUM ADA, VERSI BENAR v2 (22 Des 2026)
 Upload Drive ditahan karena akun terhubung natan.gartac@gmail.com, bukan nathanrafael38. Folder Motion Ilustrasi Stok di Drive 38 BELUM ada. Nathan sedang mengganti koneksi Drive ke akun 38. INSTRUKSI: jangan cari file di Drive dulu, tunggu Muse push link folder terverifikasi. Versi benar MI06-MI10 adalah v2 (output-2d-v2), bukan v1. Setelah link folder masuk, upload 5 v2 ke Adobe 512 tanpa Submit final sesuai MS-038.
+
+# MS-040 — DRIVE TERVERIFIKASI, JALANKAN MS-038 (22 Des 2026)
+Folder Motion Ilustrasi Stok Drive nathanrafael38@gmail.com terverifikasi 23 file: https://drive.google.com/drive/folders/1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW (20 MP4 MI01-MI20, MI06-MI10 versi v2, + 3 metadata CSV). INSTRUKSI KERJAKAN MS-038 sekarang: ambil MI06-MI10 v2 dari folder itu, upload Adobe 512 metadata+label AI, tanpa Submit final, laporkan per file.
