@@ -372,3 +372,6 @@ Preview QC versi pertama MI01-MI05 terlalu flat/kosong, Nathan memutuskan tahan 
 
 # MS-038 — MI06-MI10 v2 LOLOS, UPLOAD ADOBE 512 (keputusan Nathan 22 Des 2026)
 Nathan: v2 lolos semua, paketkan buat Adobe 512 tanpa Submit final. File MP4 v2 MI06 robot gardener, MI07 volcano, MI08 giraffe, MI09 pendulum, MI10 bridge watercolor 1080x1920 60fps 8s 35-36MB ada di Google Drive folder Motion Ilustrasi Stok akun nathanrafael38@gmail.com (sedang di-upload Muse) + metadata di microstock/2026-12-22-motion-2d-v2/metadata.csv. INSTRUKSI KERJAKAN: ambil 5 MP4 v2 dari Drive, simpan folder Antigravity, upload Adobe 512 metadata lengkap label AI, TANPA Submit final, dedupe lawan New 512, laporkan per file statusnya ke microstock/UNTUK-MUSE-MICROSTOCK.md.
+
+# MS-039 — KOREKSI MS-038: FILE DRIVE BELUM ADA, VERSI BENAR v2 (22 Des 2026)
+Upload Drive ditahan karena akun terhubung natan.gartac@gmail.com, bukan nathanrafael38. Folder Motion Ilustrasi Stok di Drive 38 BELUM ada. Nathan sedang mengganti koneksi Drive ke akun 38. INSTRUKSI: jangan cari file di Drive dulu, tunggu Muse push link folder terverifikasi. Versi benar MI06-MI10 adalah v2 (output-2d-v2), bukan v1. Setelah link folder masuk, upload 5 v2 ke Adobe 512 tanpa Submit final sesuai MS-038.
