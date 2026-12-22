@@ -353,3 +353,10 @@ Nathan memerintahkan: kirim semua video stock yang ada di folder dari Antigravit
 3. Gambar di Unfinished files Dreamstime yang belum ada metadata: lengkapi judul+keyword+kategori+label AI dari CSV metadata kita, jangan ubah yang sudah lengkap, jangan hapus apa pun.
 4. Tanpa Submit final kecuali Nathan bilang lain; kalau tombol Submit muncul untuk batch ini, berhenti di situ dan laporkan jumlah siap submit. CAPTCHA/verifikasi = berhenti platform itu, laporkan titiknya.
 5. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per kelompok: video ter-upload, metadata gambar dilengkapi, yang gagal/dilewati + alasan, status Unfinished akhir.
+
+# MS-035 — KOREKSI MS-034 DREAMSTIME (keputusan Nathan 22 Des 2026)
+Koreksi ini menggantikan bagian MS-034 yang bentrok. Aturan resmi Dreamstime: wajah orang hasil AI tidak diterima (tidak bisa model release). INSTRUKSI:
+1. Yuna YV01-YV20 dan video wajah/orang AI lain TAHAN dari Dreamstime, jangan upload. Yang jalan ke Dreamstime hanya video UI/motion tanpa orang V31-V70 dan video tanpa orang lain di folder Antigravity.
+2. Video Dreamstime wajib kategori Generative AI + deskripsi menyatakan AI-generated, metadata lengkap, dedupe lawan Unfinished/Uploads.
+3. Gambar Unfinished tanpa metadata: cek ID dulu lawan 4 duplikat lama 10 Des (491236697, 491236688, 491236658, 491236654). Duplikat itu jangan dilengkapi metadatanya / jangan dibuat siap submit. Yang bukan duplikat baru dilengkapi.
+4. Tanpa Submit final, berhenti di siap-submit + laporkan jumlah. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per kelompok termasuk yang ditahan.
