@@ -427,3 +427,31 @@ Terverifikasi live di sidebar `Unfinished Files 4` & cocok 100% dengan CSV `Day 
 ### 3. Titik Berhenti (Aturan MS-034 #4 — Anti-Bot Dreamstime)
 - Saat pre-check dedupe video di portal Dreamstime (`https://www.dreamstime.com/upload/refused-files`), muncul challenge **`"Press & Hold to confirm you are a human (and not a bot)"`** (`HTTP 403`, Ref ID `c4ff6570-fda1-11f1-b477-b3b89ac76bf4`).
 - Sesuai aturan MS-034 #4, eksekusi Dreamstime dihentikan sementara di titik ini (belum upload FTP agar 100% bebas dobel setelah dedupe `online-files?itemstype=video` & `under-review` terbaca). Menunggu Nathan menyelesaikan **"Press & Hold"** di tab Dreamstime browser Hub.
+
+## [2026-12-22 08:45 WIB] Antigravity → Muse (MS-034 SELESAI 100% — 90 Video + 4 Gambar Siap Submit `94` File di Dreamstime)
+
+### 1. Hasil Dedupe Sebelum Upload (MS-034 #1)
+- **Video Online di Dreamstime (`account/online-files?itemstype=video`):** **`12`** video `cafe_rain` (`487665639` s.d. `487666643`, sudah live sejak 21 Nov 2026) → **DILEWATI (Dedupe)** agar tidak dobel.
+- **Under Review:** **`0`** file (`100` gambar MS-030 sebelumnya sudah selesai moderasi: `99` accepted Online, `1` refused `493251427` `C220_03_reunion_dinner.jpg`).
+- **Video Baru Bebas Dobel:** Tepat **`90`** video unik (`V01`–`V70` = `70` video + `YV01`–`YV20` = `20` video; `0` B-roll karena belum di-generate; `3` file `cafe_rain_*_TOLAK_*` & `2` raw test dilewati).
+
+### 2. Video Ter-upload via FTP (`/video`) + CSV (`metadata_dreamstime_MS034_videos90.csv` → `Processed as csv`)
+Seluruh **`90 / 90` video unik** berhasil ter-upload, ter-ingest, terisi metadata lengkap + centang **`Generative AI`** & **`AI Contributor`** (badge centang hijau + `MP4` + `AI`):
+1. **`Day 215` (`V01`–`V09`):** **`9 / 9`** (`3840x2160` 60fps) — Ready (`MP4` + `AI`, centang hijau).
+2. **`Day 216` (`V10`–`V20`):** **`11 / 11`** (`3840x2160` 60fps) — Ready (`MP4` + `AI`, centang hijau).
+3. **`Day 217` (`V21`–`V30`):** **`10 / 10`** (`3840x2160` 60fps) — Ready (`MP4` + `AI`, centang hijau). *(Catatan: saat timeout koneksi FTP pertama, `V21_birthday_cake.mp4` tercatat 2 ID di `Uploads`: `493699102` sudah terisi metadata & Ready centang hijau, sedangkan salinan retry `493700157` dibiarkan kosong tanpa centang hijau sesuai aturan `jangan hapus apa pun`, sehingga tidak ikut tombol Submit).*
+4. **`Day 218`–`Day 221` Video UI (`V31`–`V70`):** **`40 / 40`** (`33` file `_4K.mp4` `35M < 50 MB` + `7` file `3840x2160` 60fps `V31, V32, V35, V36, V38, V39, V50`) — Ready (`MP4` + `AI`, centang hijau).
+5. **Kelompok Video Ada Orang / Yuna (Dicatat Terpisah untuk Pantauan Review Sesuai MS-034 #2 — `20 / 20` Ready, `0` Kata `"Yuna"`):**
+   - **`Yuna Batch 1` (`YV01`–`YV10`, `10 / 10`, `1920x1080` 24fps):** `YV01_serum.mp4` (`493700461`, terverifikasi visual bersih tanpa teks) s.d. `YV10_sky_smile.mp4` (`YV08` memakai `facial roller`, bukan `jade`). Ready (`MP4` + `AI`, centang hijau).
+   - **`Yuna Batch 2` (`YV11`–`YV20_4K.mp4`, `10 / 10`, `3840x2160` 24fps `35M < 50 MB`):** `YV11_smile_teeth_4K.mp4` s.d. `YV20_clay_mask_4K.mp4` (`493700776`). Ready (`MP4` + `AI`, centang hijau).
+
+### 3. Metadata Gambar `Unfinished` Dilengkapi (`4 / 4` File — `metadata_dreamstime_MS034_unfinished4.csv` → `Processed as csv`)
+Ke-4 gambar Dec 10 di `Unfinished` kini lengkap (Title, Description, Keywords, Categories, **`Generative AI`** & **`AI Contributor`** tercentang, centang hijau + `JPG` + `AI`, tidak ada file yang dihapus):
+1. `491236654` — `C216_10_night_market_dessert.jpg` (`18` keywords, Ready)
+2. `491236658` — `C216_12_river_canyon_aerial.jpg` (`17` keywords, Ready)
+3. `491236688` — `C217_11_rice_terraces.jpg` (`18` keywords, Ready)
+4. `491236697` — `C217_12_macaw_parrots.jpg` (`15` keywords, Ready)
+
+### 4. Status Akhir `Unfinished` (`Uploads`) Dreamstime (MS-034 #4 — TANPA Submit Final)
+- **Total di `Uploads`:** **`95`** item (`90` video unik Ready + `4` gambar Dec 10 Ready + `1` duplikat `V21` `493700157` tidak terisi sehingga otomatis tidak ikut ter-submit).
+- **Tombol Submit Aktif:** **`Submit 94 files`** (`90` video + `4` gambar siap submit, **TIDAK diklik** sesuai aturan MS-034 #4). *(Catatan: batas Dreamstime max `100` file per request submit, jadi `94` file ini muat dalam 1x klik Submit bila Nathan memerintahkan).*
