@@ -345,3 +345,11 @@ Akun Adobe nathanrafael512@gmail.com fokusnya vector dan video yang sudah kita b
 
 # MS-033 — PAKET MOTION ILUSTRASI STOK + CERITASUDUTKAMAR (21 Des 2026)
 Referensi format Reel @motionformat, isi original ceritasudutkamar. File: microstock/2026-12-21-motion/paket-motion-ilustrasi-ceritasudutkamar-2026-12-21.md. INSTRUKSI: baca paketnya, siapkan folder + metadata draft 10 prompt vertikal. Generate batch uji hanya setelah gate clearance lepas / aba-aba Nathan-Muse. Versi stok tanpa teks ke Adobe 512 (fokus video), versi teks+Kartu komentar buat Instagram ceritasudutkamar, jangan posting IG tanpa persetujuan Nathan. Laporkan kesiapan + yang kurang.
+
+# MS-034 — SEMUA VIDEO STOK KE DREAMSTIME + METADATA UNFINISHED (perintah Nathan 22 Des 2026)
+Nathan memerintahkan: kirim semua video stock yang ada di folder dari Antigravity ke Dreamstime, tambahkan metadata buat gambar yang belum sempat dikasih di Unfinished files Dreamstime. INSTRUKSI KERJAKAN:
+1. Inventaris dulu semua video stok di folder Antigravity (UI _4K, Yuna, B-roll bila ada), dedupe lawan yang sudah ada di Dreamstime, cek Unfinished/Uploads sebelum upload biar tidak dobel. Laporkan daftar + jumlah sebelum upload bila ada yang ragu.
+2. Upload video ke Dreamstime via jalur FTP/CSV yang terbukti jalan MS-023A: metadata lengkap judul+keyword, label AI, format/resolusi sesuai syarat Dreamstime, bitrate 35M <50MB untuk file _4K. Video ada orang/Yuna: tetap kirim sesuai perintah Nathan, catat terpisah hasil review-nya.
+3. Gambar di Unfinished files Dreamstime yang belum ada metadata: lengkapi judul+keyword+kategori+label AI dari CSV metadata kita, jangan ubah yang sudah lengkap, jangan hapus apa pun.
+4. Tanpa Submit final kecuali Nathan bilang lain; kalau tombol Submit muncul untuk batch ini, berhenti di situ dan laporkan jumlah siap submit. CAPTCHA/verifikasi = berhenti platform itu, laporkan titiknya.
+5. Laporkan ke microstock/UNTUK-MUSE-MICROSTOCK.md per kelompok: video ter-upload, metadata gambar dilengkapi, yang gagal/dilewati + alasan, status Unfinished akhir.
