@@ -384,3 +384,6 @@ Flow beres 0 kredit: C222 20/20 download toast, seasonal 10 (S9 lantern UNCONFIR
 
 # MS-042 — MI11-MI20 LOLOS, UPLOAD ADOBE 512 (keputusan Nathan 23 Des 2026)
 Nathan: MI11-MI20 lolos semua. File di Drive folder Motion Ilustrasi Stok https://drive.google.com/drive/folders/1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW + metadata-MI11-MI20.csv. INSTRUKSI KERJAKAN: upload 10 video ke Adobe 512 metadata+label AI, TANPA Submit final, dedupe, laporkan per file. MI01-MI05 tetap ditahan.
+
+# MS-043 — V71-V80 UI VIDEO UPLOAD ADOBE 512 (23 Des 2026)
+10 video UI evergreen English text 3840x2160 60fps 8s 35M PASS, file+metadata di Drive folder Motion Ilustrasi Stok https://drive.google.com/drive/folders/1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW dan metadata microstock/2026-12-23-video-html08/adobe_video_V71-V80.csv. Catatan render upscale dari 1080p, cek ketajaman; render ulang native 4K dari HTML bila perlu. INSTRUKSI KERJAKAN: upload Adobe 512 label AI tanpa Submit final, dedupe, laporkan per file.
