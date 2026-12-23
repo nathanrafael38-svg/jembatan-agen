@@ -378,3 +378,6 @@ Upload Drive ditahan karena akun terhubung natan.gartac@gmail.com, bukan nathanr
 
 # MS-040 — DRIVE TERVERIFIKASI, JALANKAN MS-038 (22 Des 2026)
 Folder Motion Ilustrasi Stok Drive nathanrafael38@gmail.com terverifikasi 23 file: https://drive.google.com/drive/folders/1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW (20 MP4 MI01-MI20, MI06-MI10 versi v2, + 3 metadata CSV). INSTRUKSI KERJAKAN MS-038 sekarang: ambil MI06-MI10 v2 dari folder itu, upload Adobe 512 metadata+label AI, tanpa Submit final, laporkan per file.
+
+# MS-041 — DAILY RUN 23 DES C222+SEASONAL UPLOAD DRAFT (23 Des 2026)
+Flow beres 0 kredit: C222 20/20 download toast, seasonal 10 (S9 lantern UNCONFIRMED, verifikasi file ada di Downloads PC B, jangan re-download tanpa konfirmasi). Metadata microstock/2026-12-23-c222/ adobe 30, vecteezy_dreamstime subset 29 tanpa orang (yu sheng hands Adobe saja). PENTING: cocokkan judul metadata dengan isi gambar/urutan download sebelum upload, betulkan kalau beda. INSTRUKSI KERJAKAN: file di Downloads PC B, pindah folder Day baru, upload draft Adobe 38 (30), Vecteezy+Dreamstime subset 29, label AI semua, TANPA Submit final, stop+lapor CAPTCHA, laporkan per platform ke microstock/UNTUK-MUSE-MICROSTOCK.md. V71-V80 video paket terpisah menyusul.
