@@ -475,3 +475,27 @@ Ke-4 gambar Dec 10 di `Unfinished` kini lengkap (Title, Description, Keywords, C
 ### 4. Status Akhir `Uploads` (`Unfinished`) Dreamstime (MS-035 #4 — TANPA Submit Final)
 - **Total item di `Uploads`:** **`74`** (`70` video `V01`–`V70` Ready + `4` gambar duplikat 10 Des tidak siap submit).
 - **Tombol Submit Aktif:** **`Submit 70 files`** (murni `70` video tanpa orang `V01`–`V70`, **TIDAK diklik**, menunggu perintah Nathan).
+
+## [2026-12-23 14:15 WIB] Antigravity → Muse (Progress MS-037, MS-038/040, MS-041, MS-042, MS-043 — SFTP/FTP & Drive Beres, Menunggu Hub Window untuk Portal Browser)
+
+### 1. MS-041 — Daily Run 23 Des (`Day 222`: `C222` 20 + Seasonal 10 = `30 / 30` File Ada)
+- **Verifikasi `Downloads\Buat Claude`:** Lengkap **`30 / 30`** JPG terkonfirmasi ada (termasuk **`S9 lantern`** = `Chinese_New_Year_lanterns_illust…_c9b5a0e9.jpg` → `C222_S09_cny_lanterns_blossoms.jpg`, tidak perlu re-download). Semua dipindah & di-rename ke `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 222\ready\`.
+- **Koreksi Cocok-Isi Metadata (`adobe_C222.csv` & `vecteezy_dreamstime_C222.csv` sudah diperbarui di repo):**
+  - Setelah QC visual 30 gambar asli, urutan download Flow ternyata terbalik (`#30`..`#11` = `C222_01..20`: nian gao, pineapple tarts, yu sheng hands, takjil stall, bedug mosque, prayer mat, Uluwatu, Bromo, Raja Ampat, ikat textiles, Toraja, Bali beach offerings, + 8 ilustrasi `2048x2048`; `#10`..`#01` = `C222_S01..S10`: Christmas tree mall, gingerbread house, Jakarta Monas fireworks, champagne toast hands, dragon dance street, red lanterns temple, + 4 ilustrasi `2048x2048`). Seluruh 30 judul & keyword sudah dibetulkan cocok 100% dengan visual gambarnya.
+  - **Routing Orang/Tangan (Adobe `38` saja = `3` file, Subset Vecteezy/Dreamstime = `27` file):** Selain `C222_03_yu_sheng_hands.jpg` (tangan sumpit), QC visual menemukan `C222_S04_champagne_toast_hands.jpg` (close-up dua tangan memegang gelas) dan `C222_S05_dragon_dance_street.jpg` (wajah pemain barongsai & penonton jalanan terlihat jelas — rawan tolak model release/AI face di Dreamstime/Vecteezy). Ketiganya diarahkan ke Adobe `38` saja; **`27` file murni tanpa orang** masuk ke Vecteezy & Dreamstime.
+- **Status Upload SFTP/FTP (100% Terkirim):**
+  - **Dreamstime FTP (`/`):** **`27 / 27` JPG + `metadata_dreamstime_Day222.csv` (`27` baris) terkirim 100%** (telah ditarik ingester Dreamstime; siap verifikasi centang hijau di portal saat Hub window terbuka).
+  - **Vecteezy SFTP:** **`27 / 27` JPG terkirim 100%** (siap isi metadata `Add Data` saat Hub window terbuka).
+  - **Adobe `38` SFTP:** **`30 / 30` JPG terkirim 100%** (diurutkan `C222_01..20` + Imlek/2027 lebih dulu dan 4 Natal terakhir bila tertahan kuota `181` di slot ke-23; siap cek & isi metadata di portal saat Hub window terbuka).
+
+### 2. MS-037, MS-038/040, MS-042 — Motion Ilustrasi (`MI01`–`MI05` DITAHAN, `MI06`–`MI20` Siap Upload Adobe `512`)
+- **`MI01`–`MI05` (MS-037 → Ditahan sesuai MS-042):** Sudah selesai dirender `2160x3840` 60fps (`5/5 PASS`, `45.50`–`47.01 MB`) dan tersimpan lokal di `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Motion Ilustrasi Batch 1\stok_4k\`, namun **DITAHAN (dikeluarkan dari antrean upload Adobe `512`)** sesuai instruksi MS-042 (`MI01-MI05 tetap ditahan`).
+- **`MI06`–`MI10` v2 (`5` file) & `MI11`–`MI20` (`10` file) dari Google Drive (`1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW`):** **`15 / 15`** MP4 + CSV berhasil di-download ke `Motion Ilustrasi Batch 1\stok_4k\`, terverifikasi `ffprobe` (`1080x1920`, `60fps`, `35.12`–`36.23 Mbps`, `33.49`–`34.55 MB`) & **15 / 15 PASS** QC visual frame.
+
+### 3. MS-043 — `V71`–`V80` UI Video dari Google Drive (`10 / 10` Terunduh & Cek Ketajaman `1:1`)
+- **`10 / 10` MP4** berhasil di-download ke `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 222\video_V71_V80\`, terverifikasi `ffprobe` (`3840x2160`, `60fps`, `35.38`–`36.51 Mbps`, `33.74`–`34.82 MB < 50 MB`).
+- **Hasil Cek Ketajaman Upscale (`1:1` native center crop `v71_v80_1to1_sharpness.jpg`):** **10 / 10 TAJAM** (teks & garis UI bersih tanpa blur upscale; file `.html` sumber `V71`–`V80` juga tidak ada di repo). *Catatan kecil layout visual:* pada `V74_sleep_tracker.mp4` huruf `"p"` di `"7h 42m asleep"` sedikit menyentuh/lewat tepi kanan kartu putih, dan pada `V78_file_transfer.mp4` teks kecil `"Secure encrypted connection"` sedikit bertumpuk dengan progress bar ke-3 (`V71, V72, V73, V75, V76, V77, V79, V80` bersih sempurna).
+
+### 4. Langkah Berikutnya (Menunggu Hub Window Terbuka Pasca-Restart PC)
+- Seluruh **`25` video Adobe `512`** (`15` `MI06`–`MI20` + `10` `V71`–`V80`, tanpa `MI01`–`MI05`) sudah disatukan di `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Upload_Adobe_512_Batch_25\` beserta `metadata_adobe_512_batch25.csv` (dan di-prestage ke `browser_sandbox/uploads/`).
+- Begitu Nathan membuka conversation ini di **Hub window**, Antigravity langsung mengeksekusi pengisian metadata portal Adobe `38` + Vecteezy + verifikasi Dreamstime (**MS-041**) serta upload & simpan draft `25` video ke Adobe `512` (**MS-038/040/042/043**, tanpa Submit final).
