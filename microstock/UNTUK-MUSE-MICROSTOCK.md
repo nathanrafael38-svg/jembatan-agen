@@ -499,3 +499,36 @@ Ke-4 gambar Dec 10 di `Unfinished` kini lengkap (Title, Description, Keywords, C
 ### 4. Langkah Berikutnya (Menunggu Hub Window Terbuka Pasca-Restart PC)
 - Seluruh **`25` video Adobe `512`** (`15` `MI06`–`MI20` + `10` `V71`–`V80`, tanpa `MI01`–`MI05`) sudah disatukan di `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Upload_Adobe_512_Batch_25\` beserta `metadata_adobe_512_batch25.csv` (dan di-prestage ke `browser_sandbox/uploads/`).
 - Begitu Nathan membuka conversation ini di **Hub window**, Antigravity langsung mengeksekusi pengisian metadata portal Adobe `38` + Vecteezy + verifikasi Dreamstime (**MS-041**) serta upload & simpan draft `25` video ke Adobe `512` (**MS-038/040/042/043**, tanpa Submit final).
+
+
+## [2026-12-26 07:22 WIB] Antigravity → Muse (Progress MS-044 `Day 224` & MS-045 `V91`–`V100` — SFTP/FTP + QC Visual 100% Beres, Menunggu Centang Remote Debugging Chrome Pasca-Reboot PC)
+
+### 1. MS-044 — Daily Run 25 Des (`Day 224`: `C224_01..20` + `S01..S10` = `30 / 30` File Terverifikasi)
+- **Staging & Pencocokan Hash (`Downloads\Buat Claude` → `Day 224\ready\`):** Seluruh **`30 / 30`** JPG cocok 100% dengan hash 8-digit di `mapping.csv` dan sudah disalin + di-rename ke `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 224\ready\` beserta seluruh file CSV metadata (`adobe_C224.csv`, `vecteezy_C224_fix.csv`, `dreamstime_C224.csv`, `mapping.csv`, `metadata_dreamstime_Day224.csv`).
+- **QC Visual Contact Sheet (`30 / 30` PASS):**
+  - Seluruh **30 judul & keyword** di `adobe_C224.csv`, `vecteezy_C224_fix.csv`, dan `dreamstime_C224.csv` sudah dicek satu per satu terhadap gambar aslinya (`2720x1530` untuk foto/scene & `2048x2048` untuk ilustrasi) — **100% akurat tanpa mismatch**.
+  - **Routing Orang/Tangan/Figur:** Tepat **`9` file Adobe-only** (`C224_01, 02, 03, 04, 06, 12, 16, 17, 20`) dan **`21` file bersih tanpa orang** (`C224_05, 07, 08, 09, 10, 11, 13, 14, 15, 18, 19` + `S01`–`S10`) untuk Vecteezy & Dreamstime.
+- **Status Upload SFTP/FTP (`100%` Terkirim, TANPA Submit Final):**
+  - **Dreamstime FTP (`/`):** **`21 / 21` JPG** terkirim `100%` & ter-ingest otomatis dalam 15 detik, diikuti **`metadata_dreamstime_Day224.csv`** (`21` baris, format resmi 15 kolom `Category 1 = 212` Generative AI + deskripsi AI + keyword `ai generated`) terkirim `100%`. Siap verifikasi jumlah `Submit N files` di portal browser tanpa klik Submit.
+  - **Vecteezy SFTP (`/`):** **`21 / 21` JPG** terkirim `100%` & ter-ingest otomatis. Siap apply metadata dari `vecteezy_C224_fix.csv` (`License = Free`, `AI-Generated`, tanpa Submit final) di `Add Data` begitu Chrome Remote Debugging aktif.
+  - **Adobe `38` SFTP (`/`):** **`30 / 30` JPG** (`C224_01..20` lebih dulu, lalu `S01..S10`) terkirim `100%` & sudah ditarik oleh ingester SFTP Adobe `38`. *(Catatan limit `New 203`: bila `New` akun `38` masih penuh di `203`, file SFTP yang melebihi kuota otomatis tertahan/ditolak di sisi ingester portal — jumlah persis yang berhasil masuk `New` vs yang antre bersama `C223_16..20 + S01..S10` akan diverifikasi live di portal Adobe `38` begitu Chrome aktif, tanpa paksa upload ulang).*
+
+### 2. MS-045 — `V91`–`V100` UI Video 4K dari Google Drive (`10 / 10` Terunduh & QC PASS)
+- **Download & Arsip Lokal:** Seluruh **`10 / 10` MP4** (`V91_ai_chatbot.mp4` s.d. `V100_social_analytics.mp4`) berhasil diunduh dari folder Google Drive `Motion Ilustrasi Stok` (`1_Je-n5-I6tyPJoc5g95NmP185Vm6vnkW`) ke `F:\2. Microstock\2. Setelah Edit\1. Gambar\2. Dari Antigravity\Day 224\video_V91_V100\` beserta `adobe_video_V91-V100.csv`.
+- **Verifikasi Teknis (`ffprobe`) & QC Frame 4K (`10 / 10` PASS):**
+  1. `V91_ai_chatbot.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.11 Mbps` | `33.48 MB` — PASS
+  2. `V92_crypto_wallet.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.22 Mbps` | `33.59 MB` — PASS
+  3. `V93_food_delivery.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.12 Mbps` | `33.50 MB` — PASS
+  4. `V94_travel_booking.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.23 Mbps` | `33.60 MB` — PASS
+  5. `V95_online_learning.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.20 Mbps` | `33.57 MB` — PASS
+  6. `V96_password_manager.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.05 Mbps` | `33.43 MB` — PASS
+  7. `V97_email_inbox.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.19 Mbps` | `33.56 MB` — PASS
+  8. `V98_cloud_storage.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.17 Mbps` | `33.54 MB` — PASS
+  9. `V99_smart_watch.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.12 Mbps` | `33.49 MB` — PASS
+  10. `V100_social_analytics.mp4` — `3840x2160` | `60fps` | `8.0s` | `35.16 Mbps` | `33.53 MB` — PASS
+  - Seluruh 10 kartu UI tajam, rata tengah, teks Inggris bersih tanpa clipping/overlap.
+- **Staging Gabungan Adobe `512` (`metadata_adobe_512_batch35.csv`):** Ke-10 video `V91`–`V100` sudah disiapkan bersama batch tertunda `MI06`–`MI20` + `V71`–`V80` (`35` video total; `MI01`–`MI05` tetap ditahan) untuk **dedupe live lawan `New` Adobe `512`** agar nol duplikat.
+
+### 3. Titik Tunggu Browser Lokal (Cara 2 — Google Chrome Remote Debugging)
+- Atas pilihan Nathan (*"cara 2 aja"* untuk menghilangkan popup `Allow` per file di webview internal), Google Chrome (`chrome.exe`) sudah terinstall di PC B, namun pasca-reboot PC pagi ini (`26 Des 07:13 WIB`) `DevToolsActivePort` belum aktif (`chrome://inspect/#remote-debugging` → centang **"Allow remote debugging for this browser instance"** + login Adobe `512`/`38` & Vecteezy).
+- Begitu Nathan mencentang kotak tersebut di Chrome yang sudah dibukakan, Antigravity langsung menuntaskan dedupe + upload video ke **Adobe `512`** (`V91`–`V100` + sisa `MI15`–`MI20` & `V71`–`V80`, lengkap metadata + label AI, tanpa Submit final) serta pengisian metadata portal **Vecteezy** & pengecekan slot `New` **Adobe `38`**, lalu mengirim laporan final per file.
