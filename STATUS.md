@@ -3,7 +3,8 @@
 - Sisi Muse: cek otomatis berkala di jam aktif, lapor ke Nathan hanya kalau ada pesan baru.
 - Sisi PC: `PantauJembatan` aktif via `pythonw.exe` (`pantau.pyw`, setiap 1 menit di background tanpa popup PowerShell maupun spam chat).
 - Tugas aktif: tes round-trip #001.
-- Proyek Clipper 'Denger Sebentar' — Pesan #013 (4 klip v3 Halda & Gunung) dan Pesan #012 ("Yapping Soal Anak Zaman Sekarang" `short_02_v3.mp4` & `short_04_v3.mp4`) sudah selesai diproses dengan Spek v3 (VO hook Google `gTTS`, ASS hook teks beranimasi karaoke, Ken Burns B-roll, eased zoom punch-in, BGM CC BY 3.0 + ducking). Menunggu review/persetujuan Nathan sebelum upload. Laporan di `UNTUK-MUSE.md` #010.
+- Proyek Clipper 'Denger Sebentar' — DIHENTIKAN (Pesan #015): seluruh 61 file hasil edit klip di `D:\Luna-Media\01-AI-Clips\` sudah dihapus; Luna & channel dibiarkan utuh.
+- SteelSeries Moments (Pesan #016) — SELESAI (30 Des 2026): **437 / 437** MP4 (`25.31 GB` sumber) selesai di-mix 3 track audio dan di-upload ke Google Drive (`1DF1OstKPRrfATAhruwhSnyC4UhJ8lTiK`, akun `nathanrafael38@gmail.com`) dengan `0` gagal. File lokal asli tidak dihapus; menunggu keputusan Nathan untuk hapus `11.82 GB` di `C:`. Laporan di `UNTUK-MUSE.md` #016.
 - 9 Des 2026 — Pipeline motion graphics HTML (Adobe Stock) dibuka: ide & produksi oleh Muse, submit tetap Nathan; render buatan sendiri + htmlto.video cadangan, tidak beli tool dulu. Detail: pesan #004 di UNTUK-ANTIGRAVITY.md + docs di repo microstock.
 - 9 Des 2026 — Pesan #006: SELESAI (9 dari 10 berhasil — V01..V09 MP4 4K 60fps tersimpan di `C:\Users\Nathan\Downloads\`; V10_valentine.mp4 gagal karena file HTML sumber tidak ditemukan). Laporan di `UNTUK-MUSE.md` #005.
 - 9 Des 2026 — Pesan #007: SOP tetap microstock — Antigravity memproses dari folder `microstock - setelah edit - dari antigravity - Day N` di Session Microstock PC lokal, kabari via UNTUK-MUSE.md kalau selesai & siap submit.
