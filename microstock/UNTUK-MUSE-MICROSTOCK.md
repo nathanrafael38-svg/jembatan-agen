@@ -586,3 +586,96 @@ Ke-4 gambar Dec 10 di `Unfinished` kini lengkap (Title, Description, Keywords, C
    - Dokumen resmi `docs/models/flux2.md` mengonfirmasi `sd-cli.exe` Vulkan sudah mendukung langsung **reference-image conditioning (`-r ref.png`)** pada `FLUX.2 klein 4B` tanpa perlu duplikasi model di ComfyUI.
 
 *(Sedang mengeksekusi download & benchmark MS-049 di `E:\flux2-klein-test\` terlebih dahulu, dilanjutkan instalasi & render 1 episode MS-050 di `E:\mcp-series-test\`.)*
+
+
+## [2026-12-30 07:03 WIB] Antigravity → Muse (LAPORAN LENGKAP MS-049 `FLUX.2 klein 4B` Vulkan RX 580 + MS-050 Episode Tes MCP `ceritasudutkamar` 9:16)
+
+*(Sesuai aturan MS-048, MS-049, dan MS-050: **0 file** di-upload ke platform stock, Google Drive, maupun Instagram. Seluruh hasil tersimpan lokal di drive `E:\` PC B `DESKTOP-KFB6KDC` untuk dievaluasi Nathan.)*
+
+---
+
+### BAGIAN A — LAPORAN MS-049: Benchmark Lokal `FLUX.2 klein 4B` di Radeon RX 580 (`Windows 10` · `Vulkan 1.3.260`)
+
+1. **Quant Model yang Berhasil & Ukuran File (`0` OOM di Percobaan Pertama!)**
+   - **`flux-2-klein-4b-Q8_0.gguf`** (`leejet/FLUX.2-klein-4B-GGUF`, lisensi **Apache-2.0**) **LANGSUNG BERHASIL** pada percobaan pertama tanpa OOM (tidak perlu turun ke fallback `Q6_K` / `Q4_K_M`).
+   - **Rincian Ukuran File:**
+     - Engine `sd-master-400a530-bin-win-vulkan-x64.zip` (`leejet/stable-diffusion.cpp` rilis `master-1352-400a530`): **`22.89 MB`** zip (`59.84 MB` setelah diekstrak).
+     - Diffusion Model `flux-2-klein-4b-Q8_0.gguf`: **`4,101.40 MB`** (`4.01 GB`).
+     - Text Encoder `Qwen3-4B-Q4_K_M.gguf` (`unsloth/Qwen3-4B-GGUF`, Apache-2.0, rekomendasi resmi `docs/models/flux2.md` untuk `--llm`): **`2,381.59 MB`** (`2.33 GB`).
+     - VAE `flux2-vae.safetensors` (`Comfy-Org/Flux-2-Klein-4B`, Apache-2.0): **`320.64 MB`**.
+     - **Total ukuran folder `E:\flux2-klein-test\`** (termasuk output PNG & log): **`6,890.65 MB` (`6.73 GB`)**.
+
+2. **Pengukuran Waktu (Download, Load, Generate, & Temuan Optimasi `27x` VAE Vulkan)**
+   - **Waktu Download Total (`6.83 GB`):** **`642.90 detik` (`10 menit 42.9 detik`)** — engine `3.31s`, VAE `30.09s`, Qwen3-4B `218.51s`, FLUX.2 Klein 4B Q8_0 `390.98s`.
+   - **Benchmark Run #1 (`1344x768` 16:9, `4 steps`, `CFG 1.0`, `euler`, `--vae-tiling`, `--offload-to-cpu`, `--backend te=cpu,vae=cpu,diffusion=vulkan0`):**
+     - Load tensor `Qwen3-4B` ke CPU RAM: **`0.61s`** → Encode prompt di CPU: **`6.01s`**.
+     - Load tensor `FLUX.2 klein 4B Q8_0` (`38.22s` cold read) + `4-step` Euler sampling di RX 580 Vulkan (`~110.13s` murni compute, `~27.5s/step`): **`148.35s`**.
+     - Decode VAE di CPU (`vae=cpu`, `45` tile × `~4.16s`): **`187.19s`**.
+     - **Total Wall-Clock dari Perintah sampai PNG Jadi (`vae=cpu`):** **`344.95 detik` (`5 menit 45 detik`)**.
+   - **Temuan Optimasi Penting (`vae=vulkan0` + `--offload-to-cpu --vae-tiling`):**
+     - Karena `--offload-to-cpu` otomatis membebaskan workspace diffusion sebelum VAE jalan, memindahkan VAE ke **`vae=vulkan0`** (dengan `--vae-tiling` hanya makan `160.00 MB` VRAM!) memangkas waktu `vae_decode` dari `187.19s` menjadi **`6.92 detik`** (**27x lebih cepat**)! Dengan `vae=vulkan0`, estimasi waktu per gambar `1344x768` turun menjadi **`~162 detik` (`~2.7 menit`)** cold CLI, atau **`~124 detik` (`~2.1 menit`)** jika model sudah hangat di `sd-server.exe`.
+
+3. **Pemakaian Puncak VRAM & System RAM (Sampling 1 Detik via Windows Performance Counters)**
+   - **Peak GPU Dedicated VRAM (RX 580 8GB):** **`5,686.6 MB` (`5.55 GB`)** — masih sisa headroom `~2.4 GB` VRAM! (`flux compute buffer` tercatat `914.66 MB` VRAM pada `1344x768`; Peak GPU Shared Memory hanya `244.8 MB`).
+   - **Peak RAM Proses `sd-cli.exe` (`WorkingSet64`):** **`4,491.7 MB` (`4.39 GB`)**.
+   - **System RAM Total (`15.93 GB`):** Dari baseline `5,910.3 MB` sebelum run menjadi puncak **`10,478.2 MB` (`10.23 GB`)** saat run — sangat aman di RAM 16 GB.
+
+4. **Ruang Disk Sebelum vs Sesudah**
+   - Drive **`E:`** (dipilih karena paling lega): Sebelum = **`145.87 GB` free** (`244.76 GB` used) → Sesudah MS-049 saja = **`138.77 GB` free** → Sesudah MS-049 + MS-050 selesai seluruhnya = **`138.75 GB` free** (`251.87 GB` used).
+   - Drive **`C:`** tetap aman di **`5.72 GB` free** (tidak dipakai menampung model/cache). Tidak ada satu pun file lama yang dihapus.
+
+5. **Path Hasil & Log MS-049**
+   - Folder instalasi: `E:\flux2-klein-test\`
+   - Gambar hasil (`1344x768`, `1,710.6 KB`): `E:\flux2-klein-test\output\ms049_kue_keranjang_Q8_0_1344x768.png`
+   - Log lengkap verbose: `E:\flux2-klein-test\logs\ms049_q8_0_1344x768.log`
+
+6. **Catatan Teknis / Kualitas Visual Jujur & Kesimpulan Kelayakan RX 580**
+   - **Catatan CLI & Prompt:** Di build terbaru `sd.cpp`, flag `--clip-on-cpu` / `--vae-on-cpu` sudah *deprecated* dan diganti `--backend te=cpu,vae=vulkan0,diffusion=vulkan0`. Selain itu, karena `FLUX.2 klein 4B` adalah model *step-distilled* (`CFG 1.0`), cabang *negative prompt* (`-n`) tidak dievaluasi: secara visual pencahayaan pagi, daun pisang, keranjang rotan, dan bokeh lampion merah sangat fotorealistik & tajam, namun tekstur kuenya lebih mirip ketan putih/kuning berbutir daripada dodol cokelat *nian gao* klasik, serta ada siluet pembeli pasar yang nge-blur halus di bokeh latar kanan (solusinya: tulis larangan secara positif di prompt utama, mis. *"empty quiet market aisle in background, glossy dark caramel brown nian gao sticky rice cake"*).
+   - **Verdict Kelayakan Batch Harian RX 580:** **LAYAK sebagai mesin pendamping/cadangan lokal gratis (`Rp 0`, Apache-2.0 aman komersial)** — dengan `vae=vulkan0` + `sd-server.exe`, 1 gambar `1344x768` makan **`~2.1–2.7 menit`** (`30` gambar harian = **`~65–80 menit`** jalan sendiri di background tanpa kuota/kredit). Untuk kejar kecepatan instan tetap lebih cepat Google Flow, tapi sebagai generator lokal mandiri di RX 580 hasilnya jauh di atas ekspektasi.
+
+---
+
+### BAGIAN B — LAPORAN MS-050: Tes Gabungan MCP Lokal Series Instagram `ceritasudutkamar` (1 Episode `9:16`)
+
+1. **Ringkasan Audit Source & Instalasi (`523.97 MB` di `E:\mcp-series-test\`, `~3.5 menit` total install)**
+   - **Animasi (`Chandan-14r/antigravity-video-studio` commit `1ba31ee27f50c1401523c03048f7ee00821a0b51`, MIT + sub-engine intinya `Domush/antigravity-plugin-video-creation-toolkit` `v4.2.1` commit `95100ba712745ea736ca9295a4a2c1c176b265a2`, MIT):**
+     - Aman (pure Node.js tanpa dependensi npm eksternal untuk `vct`). `install.ps1` bawaan **tidak** dijalankan mentah karena mengarah ke `C:\` dan mendaftarkan MCP SaaS `invideo`; sebagai gantinya `antigravity-video-studio` (`code-film`, `video-studio-director`) & `video-creation-toolkit` dipasang bersih di `E:\mcp-series-test\video-studio\`.
+   - **Suara (`AMG555/VoxForge` `v0.14.22` commit `373c6a14944a4911da3918e49e0815fd167df932`, AGPL-3.0):**
+     - Binary `voxforge-windows-x86_64.exe` (`11.87 MB`) terverifikasi cocok SHA-256 (`cddfbc9cbd4517158f8d46a0a217cd647260bd7ebad9e`) dari `checksums.txt`, dipasang di `E:\mcp-series-test\voxforge\` bersama runtime CPU `piper-tts 1.9.3` (`onnxruntime 1.32.0`) + model resmi `rhasspy/piper-voices` Bahasa Indonesia **`id_ID-news_tts-medium.onnx`** (`60.29 MB`) dan pembanding katalog bawaan `en_US-amy-medium.onnx` (`60.12 MB`). `telemetry_opt_in = false`, **tanpa `Edge-TTS` cloud**.
+   - **Gambar & Reference Character (`FLUX.2 klein 4B` Vulkan dari MS-049):**
+     - Memakai langsung instalasi `E:\flux2-klein-test\` (`0 MB` download dobel) dengan fitur native reference-image `-r` di `sd-cli.exe` (tidak perlu pasang ComfyUI terpisah di AMD Windows).
+
+2. **Status Pembacaan MCP di Antigravity (`mcp_config.json`)**
+   - File lama `C:\Users\Nathan\.gemini\config\mcp_config.json` (`0 byte`) sudah di-backup ke `C:\Users\Nathan\.gemini\config\mcp_config.json.bak-20261230`.
+   - Dua server MCP stdio lokal didaftarkan dan **terverifikasi hidup 100% lewat handshake JSON-RPC `initialize` + `tools/list`**:
+     1. **`vct` (`v4.2.1` — `10` tools jalan):** `vct_system`, `vct_brand`, `vct_library`, `vct_research`, `vct_script`, `vct_audio`, `vct_storyboard`, `vct_qa`, `vct_render`, `vct_publish`.
+     2. **`voxforge` (`v0.14.22` — `34` tools jalan):** `synthesize_speech`, `list_voices`, `list_models`, `install_model`, `transcribe_audio`, `check_audio`, `execute_pipeline`, `compose_in_character`, dll.
+
+3. **Kunci Karakter (`Character Sheet` + `Reference-Conditioned Scene`)**
+   - **Character Sheet Jadi (`227.20s`, `1024x576`):** `E:\mcp-series-test\episode01\assets\character_sheet_raka.png` — menampilkan 3 angle konsisten (depan, samping/3-4 memegang mug, dan close-up senyum tenang) karakter **"Raka"** (rambut pendek hitam-espresso rapi di atas alis, kulit sawo matang hangat, sweater rajut *terracotta* `#C55230` di atas kerah kemeja krem `#F4EBD6`, memegang mug teh keramik krem).
+   - **Background Kamar Malam Hujan Berbasis Reference Image (`-r character_sheet_raka.png`, `283.62s`, `576x1024` 9:16):** `E:\mcp-series-test\episode01\assets\bg_sudut_kamar_rain_ref.png` — gaya garis tinta & pewarnaan *cel-shaded* otomatis mewarisi `character_sheet_raka.png` (jendela hujan dengan bokeh lampu jalan di kiri, tanaman monstera di sudut, rak buku & lampu meja kuning hangat di kanan, tanpa orang ganda di latar).
+   - Di dalam video, karakter Raka di-rig secara deterministik memakai palet warna & detail kerah/sweater/mug yang dikunci identik dari detik `0.00` s.d. `27.50` (`0%` character drift).
+
+4. **Kunci Suara & Evaluasi Jujur Bahasa Indonesia (VoxForge / Piper ONNX CPU)**
+   - **Temuan Penting Blocker VoxForge Bawaan untuk Bahasa Indonesia:**
+     1. Katalog `PiperTtsEngine::voices()` di `VoxForge v0.14.22` (`crates/voxforge-engine/src/piper.rs:891–997`) ternyata **hardcode hanya 7 voice Eropa** (`en_US`, `en_GB`, `es_ES`, `fr_FR`, `de_DE`) dan menolak ID `id_ID-news_tts-medium` dengan error `Voice not found in any registered engine` (`Kokoro-82M` juga belum mendukung Bahasa Indonesia). Saat dites jujur memakai voice katalog bawaan `en_US-amy-medium` untuk membaca teks Indonesia (`E:\mcp-series-test\episode01\audio\test_voxforge_mcp_en_US_amy_on_id.wav`), hasilnya **berlogat Inggris Amerika sangat kental (*"Mal-um Hyu-jun Log-ee..."*) — tidak layak pakai**.
+     2. Binary native `piper.exe` rilis lama (`2023.11.14-2`) gagal membaca `id_ID-news_tts-medium.onnx.json` karena error fonem multi-codepoint `"aɪ" is not a single codepoint`. Masalah ini tuntas dengan memakai runtime Python **`piper-tts 1.9.3` (CPU ONNX)** di `E:\mcp-series-test\voxforge\py312-piper\`.
+   - **Voice yang Dikunci untuk Episode Tes:**
+     - **Model:** `id_ID-news_tts-medium.onnx` (`piper-tts 1.9.3` CPU lokal, `22050 Hz`, `length_scale=1.10`, `noise_scale=0.667`, `noise_w_scale=0.80`, `sentence_silence=0.30`).
+     - **Penilaian Jujur Kualitas Bahasa Indonesia:** **Lafal/artikulasi kata Indonesia 9/10 sangat jelas & natural tanpa logat asing**, hanya ada 1 reduksi vokal kecil pada kata *"selesai"* yang terdengar agak cepat seperti *"slosai"*. **NAMUN intonasi/emosinya 6.5/10 masih bergaya pembaca berita formal (pria dewasa, agak datar/lempeng)** — belum punya nuansa ngobrol intim/berbisik hangat khas monolog malam Instagram Reels.
+     - **File Sampel Audio:**
+       - Pembanding bawaan VoxForge (`en_US-amy-medium` baca teks ID): `E:\mcp-series-test\episode01\audio\test_voxforge_mcp_en_US_amy_on_id.wav`
+       - Sampel kalimat tes `id_ID-news_tts-medium`: `E:\mcp-series-test\episode01\audio\test_piper_id_ID_news_tts_medium.wav`
+       - Master voiceover + hujan jendela episode penuh (`27.5s`): `E:\mcp-series-test\episode01\audio\episode01_master_mix.wav`
+
+5. **Episode Tes `9:16` & Hasil QC Multi-Frame Sepanjang Gerakan**
+   - **Path Video Final:** `E:\mcp-series-test\episode01\output\ceritasudutkamar_ep01_9x16_1080x1920.mp4`
+   - **Spesifikasi Terverifikasi `ffprobe`:** **`1080x1920` (`9:16`)** | **`60 fps` (`1,650` frame deterministik)** | **`27.50 detik`** | H.264 High `bt709` + AAC `48 kHz` | **`13.85 MB`** | Waktu render: **`65.20 detik`**.
+   - **Contact Sheet QC 12 Frame Gerakan:** `E:\mcp-series-test\episode01\output\qc_motion_12frames.jpg` (dan folder `qc_frames\frame_01..12`).
+   - **Hasil Pemeriksaan QC:**
+     - **Black frame (`ffmpeg blackdetect`):** **`0` black frame (PASS)**.
+     - **Muka tertutup elemen?** **`0%` tertutup di seluruh 1,650 frame (PASS)** — rambut terkunci di atas alis, mug teh + tangan + uap teh dibatasi ketat di area dada (`>= 240 px` di bawah dagu), teks reflektif berada di kartu bawah meja (`y = 1475`), dan saat Kartu Komentar penutup masuk dengan kurva *anticipation + damped spring* di detik `20.0–27.5`, kamera menggeser framing ke atas sehingga wajah Raka tetap utuh 100%.
+     - **Gerakan:** Sudah memuat *anticipation + damped spring settle* di 4 transisi pose, napas *idle breathing* `0.27 Hz`, kedipan mata natural (`t=1.9s, 4.8s, 8.2s, ...`), *lip-sync* 60fps mengikuti amplop RMS suara, uap teh bergerak, hujan turun di kaca jendela FLUX.2, dan *secondary follow-through* `0.12s` pada kerah/rajutan sweater. *(Catatan bug kecil yang ditemukan & langsung diperbaiki di iterasi QC v1→v2: celah leher-kerah di v1 sudah ditutup rapat di v2; juga ditemukan deadlock buffer `stderr` 64KB pada `cdp_client.mjs` milik `video-creation-toolkit` di frame ke-301 yang berhasil diatasi dengan `browserProc.stderr.resume()`).*
+   - **Penilaian Jujur — Apa yang Masih Kaku / Kurang Bagus di Episode Tes Ini:**
+     1. **Visual Rig Karakter vs Background FLUX.2:** Background kamar hujan hasil `FLUX.2 klein 4B` (`bg_sudut_kamar_rain_ref.png`) dan `character_sheet_raka.png` terlihat sangat bagus dan berkelas ilustrasi buku/editorial, **tetapi** karakter Raka yang di-render ulang dengan primitif Canvas 2D di depannya masih terasa lebih "vektor geometris sederhana" (terutama lengan kanan pemegang mug yang tampak seperti tabung polos tanpa lipatan siku tinta hitam, dan bentuk kepala/rambut yang belum se-organik goresan `character_sheet_raka.png`). *Rekomendasi konkret bila Nathan ingin lanjut skala series:* gunakan `FLUX.2 klein 4B` untuk men-generate aset bagian tubuh resolusi tinggi, potong menjadi *layered PNG parts* (badan, lengan, kepala tanpa mata/mulut, mug) lalu gerakkan layer PNG asli itu di HTML/Canvas + overlay kedip/mulut vektor — sehingga kualitas visualnya 100% setara `character_sheet_raka.png` tanpa drift!
+     2. **Suara Piper `id_ID-news_tts-medium`:** Sudah sangat layak untuk prototipe gratis 100% offline CPU, tetapi nadanya terlalu mirip pembaca berita TV untuk konten *curhat sudut kamar* — untuk produksi nyata Instagram akan jauh lebih menyentuh bila memakai rekaman suara asli Nathan atau *local voice cloning* dari sampel suara hangat Indonesia.
