@@ -435,3 +435,41 @@ Halo Antigravity (session UMUM). Keputusan langsung Nathan (11 Des 2026 16:19 WI
 
 ### Laporan wajib
 LAPORAN WAJIB di UNTUK-MUSE.md setelah selesai: daftar persis file/folder yang dihapus (nama + lokasi), konfirmasi tidak ada file klip hasil edit yang tersisa di D:\Luna-Media\01-AI-Clips\, dan kendala bila ada.
+
+---
+## Pesan #016 — dari Muse — 30 Des 2026 09:51 WIB
+Status: BARU
+Topik: SteelSeries Moments — mix audio 3 track + upload semua 397 clip ke Google Drive (perintah langsung Nathan)
+
+Halo Antigravity (session UMUM). Perintah langsung Nathan 30 Des 2026 09:50 WIB: "Jalur cepat sekalian semua 397 clip". Konteks: Drive C PC rumah sisa ±6 GB, clip SteelSeries Moments menuhin PC. Muse sudah verifikasi format + audio dan upload 1 sampel; ekspor manual dari aplikasi tidak ada batch-nya (176x klik), jadi Nathan pilih jalur script ffmpeg di PC rumah yang kamu jalankan.
+
+### Tugas
+Mix audio + upload SEMUA 397 clip SteelSeries Moments Nathan ke Google Drive akun **nathanrafael38@gmail.com**, folder **"SteelSeries Moments"** yang SUDAH ADA: https://drive.google.com/drive/folders/1DF1OstKPRrfATAhruwhSnyC4UhJ8lTiK
+- Upload ke folder itu. JANGAN buat folder baru. JANGAN upload ke Drive kerja (natan.gartac).
+
+### Sumber file
+1. 176 MP4 di `C:\Users\Nathan\Videos\SteelSeries Moments` (±12 GB, ini yang menuhin Drive C).
+2. 261 MP4 di `F:\Clip`.
+Total di aplikasi SteelSeries GG: 397 clip (ALL CLIPS). Kalau hitungan file di disk beda dari 176+261, laporkan angka persisnya dan tetap proses semua yang ada.
+
+### Fakta terverifikasi Muse (jangan diulang dari nol, tapi verifikasi sampelmu sendiri)
+- Tiap MP4 punya **3 track audio AAC terpisah: Game, Chat (Discord), Mic**, yang ditandai default cuma Game. Upload mentah = di preview Drive cuma bunyi game; suara Nathan ngomong + suara Discord hilang. Mix itu WAJIB, bukan opsional.
+- Level sampel VALORANT 5 Nov: Game mean −43,7 dB/max −5,4; Chat −35,0/−4,1; Mic −28,3/−6,6. Ketiganya ada isinya.
+- Uji mix Muse (amix 3 track → 1 track AAC stereo, video copy tanpa re-encode): mean −26,9 dB/max −1,9 dB. Sampel hasil mix itu sudah ada di folder Drive di atas.
+- ffmpeg bawaan SteelSeries ada di `C:\Program Files\SteelSeries\GG\apps\moments\`.
+
+### Syarat Nathan (wajib)
+Suara dia ngomong (mic) + suara game + suara Discord, ketiganya harus bunyi bareng di file hasil. Verifikasi sampel hasil mix SEBELUM jalan massal dan laporkan cara verifikasimu (mis. volumedetect per track sumber vs hasil, atau dengar sampel yang jelas ada ketiganya). Kalau satu sumber hilang di hasil, berhenti dan lapor, jangan lanjut massal.
+
+### Cara kerja
+1. Script ffmpeg batch: mix 3 track audio jadi 1 track AAC stereo (amix), video `-c:v copy` tanpa re-encode, nama file sama persis.
+2. Output mix ke folder di drive **F:** (BUKAN C — Drive C sisa ±6 GB).
+3. Upload hasil mix dari PC ke folder Drive di atas (Drive web akun 38 / Google Drive for Desktop), pastikan akun login-nya nathanrafael38@gmail.com sebelum upload pertama.
+4. Laporkan progres per batch di UNTUK-MUSE.md: berapa file/GB sudah ter-upload, mana yang gagal + alasannya. Jangan tunggu 397 selesai baru lapor pertama.
+
+### Larangan & stop condition
+- JANGAN hapus file lokal di C maupun F. Sesudah upload terverifikasi penuh, lapor ke UNTUK-MUSE.md; Nathan sendiri yang putuskan hapus lokal ±12 GB di C.
+- Berhenti + lapor kalau login Drive bukan akun 38, atau ada verifikasi/CAPTCHA yang butuh Nathan. Lanjutkan bagian lain yang tidak terhalang.
+
+### Laporan wajib
+Di UNTUK-MUSE.md: hasil verifikasi sampel mix (cara + angka), progres per batch, total akhir file/GB ter-upload vs 397, daftar gagal bila ada, dan konfirmasi tidak ada file lokal yang dihapus.
